@@ -117,11 +117,11 @@ Before running the project, make sure you have:
 
 **1. Clone the repository**
 
-`git clone https://github.com/USERNAME/jade-moon.git`
+`git clone https://github.com/BlastTea/JadeMoon.git`
 
 **2. Navigate to the project directory**
 
-`cd jade-moon`
+`cd JadeMoon`
 
 **3. Open the project in Godot**
 
@@ -133,8 +133,6 @@ Before running the project, make sure you have:
 **4. Run the game**
 
 Press **F5** or click the **Run Project** button in the Godot editor.
-
-> Replace `USERNAME` with the actual GitHub username or organization.
 
 ## 🤝 Contributing
 
