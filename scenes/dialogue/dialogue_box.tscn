@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://drl0dh5sic7e5"]
+
+[ext_resource type="Script" uid="uid://dlwieu5nlkfhg" path="res://scripts/dialogue/dialogue_box.gd" id="1_wkhp2"]
+
+[node name="DialogueBox" type="PanelContainer" unique_id=712244997]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -93.0
+offset_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+script = ExtResource("1_wkhp2")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=960563276]
+custom_minimum_size = Vector2(-16, -16)
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=293403267]
+layout_mode = 2
+
+[node name="NameLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=347993531]
+layout_mode = 2
+
+[node name="DialogueText" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=460165195]
+layout_mode = 2
+size_flags_vertical = 3
+fit_content = true
+
+[node name="NextButton" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1911448168]
+layout_mode = 2
+text = "Continue"
+
+[node name="ChoicesContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=82304828]
+layout_mode = 2

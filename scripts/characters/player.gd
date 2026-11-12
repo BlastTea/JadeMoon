@@ -7,6 +7,11 @@ extends CharacterBody2D
 var facing_direction: Vector2 = Vector2.DOWN
 
 func _physics_process(_delta: float) -> void:
+	if DialogueManager.is_active:
+		velocity = Vector2.ZERO
+		_update_animation("idle")
+		return
+
 	var input_direction := Input.get_vector(
 		"move_left",
 		"move_right",

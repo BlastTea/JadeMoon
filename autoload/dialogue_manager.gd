@@ -1,0 +1,118 @@
+extends Node
+
+signal dialogue_started
+signal dialogue_ended
+
+var is_active: bool = false
+var current_id: String = ""
+
+var story_nodes: Dictionary = {}
+var flags: Dictionary = {}
+
+var dialogue_box: DialogueBox
+
+func register_ui(box: DialogueBox) -> void:
+	dialogue_box = box
+
+	if not dialogue_box.next_requested.is_connected(_on_next_requested):
+		dialogue_box.next_requested.connect(_on_next_requested)
+
+	if not dialogue_box.choice_selected.is_connected(_on_choice_selected):
+		dialogue_box.choice_selected.connect(_on_choice_selected)
+
+func start_dialogue(path: String) -> void:
+	if is_active:
+		return
+
+	if not is_instance_valid(dialogue_box):
+		push_error("Dialogue UI is not registered.")
+		return
+
+	var file := FileAccess.open(path, FileAccess.READ)
+
+	if file == null:
+		push_error("Cannot open dialogue: " + path)
+		return
+
+	var data: Variant = JSON.parse_string(file.get_as_text())
+
+	if not data is Dictionary:
+		push_error("Invalid dialogue JSON: " + path)
+		return
+
+	var nodes: Variant = data.get("nodes", {})
+
+	if not nodes is Dictionary:
+		push_error("Dialogue nodes must be a Dictionary.")
+		return
+
+	var start_id := str(data.get("start", ""))
+
+	if not nodes.has(start_id):
+		push_error("Dialogue start node not found.")
+		return
+
+	story_nodes = nodes
+	is_active = true
+
+	dialogue_started.emit()
+	_show_node(start_id)
+
+func _show_node(id: String) -> void:
+	if id.is_empty():
+		end_dialogue()
+		return
+
+	if not story_nodes.has(id):
+		push_error("Dialogue node not found: " + id)
+		end_dialogue()
+		return
+
+	current_id = id
+
+	var node_data: Dictionary = story_nodes[id]
+	var choices: Array = node_data.get("choices", [])
+
+	dialogue_box.show_line(
+		str(node_data.get("speaker", "")),
+		str(node_data.get("text", "")),
+		choices
+	)
+
+	#choice_menu.hide()
+	#
+	#if not choices.is_empty():
+		#choice_menu.show_choices(choices)
+
+func _on_next_requested() -> void:
+	if not is_active:
+		return
+
+	var node_data: Dictionary = story_nodes[current_id]
+
+	var next_id := str(node_data.get("next", ""))
+
+	_show_node(next_id)
+
+func _on_choice_selected(choice: Dictionary) -> void:
+	if not is_active:
+		return
+
+	if choice.has("set_flag"):
+		var flag_name := str(choice["set_flag"])
+		flags[flag_name] = true
+
+	var next_id := str(choice.get("next", ""))
+
+	_show_node(next_id)
+
+func end_dialogue() -> void:
+	if not is_active:
+		return
+
+	is_active = false
+	current_id = ""
+
+	dialogue_box.hide()
+
+	dialogue_ended.emit()

@@ -1,0 +1,51 @@
+{
+	"start": "intro_01",
+	"nodes": {
+		"intro_01": {
+			"speaker": "Luna",
+			"text": "Aluca! Look at all these beautiful lanterns!",
+			"next": "intro_02"
+		},
+		"intro_02": {
+			"speaker": "Aluca",
+			"text": "Zhong Hua Harbor looks wonderful during the festival.",
+			"next": "intro_03"
+		},
+		"intro_03": {
+			"speaker": "Luna",
+			"text": "Hey, look! There's a mineral competition! What should we do?",
+			"choices": [
+				{
+					"text": "Let's check out the competition",
+					"next": "competition_01",
+					"set_flag": "visited_competition"
+				},
+				{
+					"text": "Let's enjoy the festival first.",
+					"next": "festival_01",
+					"set_flag": "explored_festival"
+				}
+			]
+		},
+		"competition_01": {
+			"speaker": "Aluca",
+			"text": "A mineral competition? That sounds interesting.",
+			"next": "competition_02"
+		},
+		"competition_02": {
+			"speaker": "Luna",
+			"text": "I heard the winner receives a rare gemstone!",
+			"next": ""
+		},
+		"festival_01": {
+			"speaker": "Aluca",
+			"text": "We came here for the festival. Let's explore first.",
+			"next": "festival_02"
+		},
+		"festival_02": {
+			"speaker": "Luna",
+			"text": "Alright! but don't forget about the competition!",
+			"next": ""
+		}
+	}
+}
