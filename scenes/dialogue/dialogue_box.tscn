@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://drl0dh5sic7e5"]
 
 [ext_resource type="Script" uid="uid://dlwieu5nlkfhg" path="res://scripts/dialogue/dialogue_box.gd" id="1_wkhp2"]
+[ext_resource type="AudioStream" uid="uid://2ol04d2bhgqo" path="res://assets/audio/sfx/ui/dialogue_typewriter.ogg" id="2_tp52r"]
 
 [node name="DialogueBox" type="CanvasLayer" unique_id=1227338844]
 script = ExtResource("1_wkhp2")
@@ -55,3 +56,6 @@ grow_vertical = 0
 mouse_filter = 2
 expand_mode = 1
 stretch_mode = 5
+
+[node name="TypingSound" type="AudioStreamPlayer" parent="." unique_id=1101013030]
+stream = ExtResource("2_tp52r")

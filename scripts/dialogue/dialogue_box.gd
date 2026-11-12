@@ -31,6 +31,7 @@ var colon_delay: float = 0.18
 @onready var next_button: Button = $PanelContainer/MarginContainer/VBoxContainer/NextButton
 @onready var choices_container: VBoxContainer = $PanelContainer/MarginContainer/VBoxContainer/ChoicesContainer
 @onready var character_portraits: TextureRect = $CharacterPortraits
+@onready var typing_sound: AudioStreamPlayer = $TypingSound
 
 var is_typing = false
 var total_characters: int = 0
@@ -64,6 +65,11 @@ func _process(delta: float) -> void:
 			break
 
 		var current_character := parsed_text.substr(visible_count - 1, 1)
+
+		if visible_count % 2 == 0:
+			if current_character not in [" ", "\n", ".", ",", "!", "?", ":", ";", "..."]:
+				typing_sound.pitch_scale = randf_range(0.94, 1.06)
+				typing_sound.play()
 
 		var delay := 1.0 / characters_per_second
 		delay += _get_punctuation_delay(current_character)
