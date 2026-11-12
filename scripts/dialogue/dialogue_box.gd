@@ -1,22 +1,30 @@
 class_name DialogueBox
-extends PanelContainer
+extends CanvasLayer
 
 signal next_requested
 signal choice_selected(choice: Dictionary)
 
-@onready var name_label: Label = $MarginContainer/VBoxContainer/NameLabel
-@onready var dialogue_text: RichTextLabel = $MarginContainer/VBoxContainer/DialogueText
-@onready var next_button: Button = $MarginContainer/VBoxContainer/NextButton
-@onready var choices_container: VBoxContainer = $MarginContainer/VBoxContainer/ChoicesContainer
+@onready var name_label: Label = $PanelContainer/MarginContainer/VBoxContainer/NameLabel
+@onready var dialogue_text: RichTextLabel = $PanelContainer/MarginContainer/VBoxContainer/DialogueText
+@onready var next_button: Button = $PanelContainer/MarginContainer/VBoxContainer/NextButton
+@onready var choices_container: VBoxContainer = $PanelContainer/MarginContainer/VBoxContainer/ChoicesContainer
+@onready var character_portraits: TextureRect = $CharacterPortraits
 
 func _ready() -> void:
+	DialogueManager.register_ui(self)
 	next_button.pressed.connect(_on_next_pressed)
 	hide()
 
-func show_line(speaker: String, text: String, choices: Array) -> void:
+func show_line(speaker: String, text: String, choices: Array, portrait: Texture2D = null) -> void:
 	name_label.text = speaker
 	dialogue_text.text = text
+
+	clear_choices_buttons()
+	choices_container.visible = not choices.is_empty()
 	next_button.visible = choices.is_empty()
+
+	character_portraits.texture = portrait
+	character_portraits.visible = portrait != null
 
 	if not choices.is_empty():
 		show_choices(choices)

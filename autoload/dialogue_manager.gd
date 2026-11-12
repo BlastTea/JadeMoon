@@ -1,5 +1,26 @@
 extends Node
 
+const PORTRAITS: Dictionary = {
+	"aluca": {
+		"neutral": preload("res://assets/characters/aluca/portraits/neutral.png"),
+	},
+	"luna": {
+		"neutral": preload("res://assets/characters/luna/portraits/neutral.png"),
+	},
+	"yin hua": {
+		"neutral": preload("res://assets/characters/yin_hua/portraits/neutral.png"),
+	},
+	"yixiao": {
+		"neutral": preload("res://assets/characters/yixiao/portraits/neutral.png"),
+	},
+	"zenith": {
+		"neutral": preload("res://assets/characters/zenith/portraits/neutral.png"),
+	},
+	"zephyr": {
+		"neutral": preload("res://assets/characters/zephyr/portraits/neutral.png"),
+	},
+}
+
 signal dialogue_started
 signal dialogue_ended
 
@@ -58,6 +79,19 @@ func start_dialogue(path: String) -> void:
 	dialogue_started.emit()
 	_show_node(start_id)
 
+func get_portrait(character: String, expression: String = "neutral") -> Texture2D:
+	var character_id := character.to_lower()
+
+	if not PORTRAITS.has(character_id):
+		return null
+
+	var character_portraits: Dictionary = PORTRAITS[character_id]
+
+	if character_portraits.has(expression):
+		return character_portraits[expression]
+
+	return character_portraits.get("neutral", null)
+
 func _show_node(id: String) -> void:
 	if id.is_empty():
 		end_dialogue()
@@ -73,10 +107,16 @@ func _show_node(id: String) -> void:
 	var node_data: Dictionary = story_nodes[id]
 	var choices: Array = node_data.get("choices", [])
 
+	var speaker = str(node_data.get("speaker", ""))
+	var expression := str(node_data.get("expression", "neutral"))
+
+	var portrait := get_portrait(speaker, expression)
+
 	dialogue_box.show_line(
-		str(node_data.get("speaker", "")),
+		speaker,
 		str(node_data.get("text", "")),
-		choices
+		choices,
+		portrait,
 	)
 
 	#choice_menu.hide()

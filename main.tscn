@@ -4,7 +4,7 @@
 [ext_resource type="Script" uid="uid://cylual4ye6e8b" path="res://main.gd" id="1_lquwl"]
 [ext_resource type="Script" uid="uid://csc4tnjcf3npk" path="res://scripts/ground.gd" id="2_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://bo610be30td20" path="res://scenes/characters/player/player.tscn" id="2_h2yge"]
-[ext_resource type="PackedScene" uid="uid://c6tuyeyq76bsd" path="res://scenes/dialogue/dialogue_hud.tscn" id="4_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://drl0dh5sic7e5" path="res://scenes/dialogue/dialogue_box.tscn" id="5_lquwl"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1bvp3"]
 texture = ExtResource("1_0xm2m")
@@ -39,4 +39,4 @@ target = NodePath("../Player")
 
 [node name="Player" parent="." unique_id=625075539 instance=ExtResource("2_h2yge")]
 
-[node name="DialogueHUD" parent="." unique_id=120976286 instance=ExtResource("4_1bvp3")]
+[node name="DialogueBox" parent="." unique_id=1227338844 instance=ExtResource("5_lquwl")]
