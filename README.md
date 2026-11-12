@@ -178,7 +178,7 @@ Create a Pull Request on GitHub to merge your changes into the `master` branch a
 - Coordinate before modifying shared scenes or resources.
 - Use descriptive commit messages.
 - Test your changes before submitting a Pull Request.
-- Do not push unfinished or experimental features directly to `main`.
+- Do not push unfinished or experimental features directly to `master`.
 
 ### Commit Message Convention
 
