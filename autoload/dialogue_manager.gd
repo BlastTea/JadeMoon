@@ -32,6 +32,18 @@ var flags: Dictionary = {}
 
 var dialogue_box: DialogueBox
 
+func _ready() -> void:
+	SettingsManager.language_changed.connect(_on_language_changed)
+
+func _on_language_changed(_locale: String) -> void:
+	if not is_active:
+		return
+
+	if not is_instance_valid(dialogue_box):
+		return
+
+	_show_node(current_id)
+
 func register_ui(box: DialogueBox) -> void:
 	dialogue_box = box
 
@@ -110,11 +122,17 @@ func _show_node(id: String) -> void:
 	var speaker = str(node_data.get("speaker", ""))
 	var expression := str(node_data.get("expression", "neutral"))
 
+	var dialogue_text := str(node_data.get("text", ""))
+
+	# Translate text if a translation key exists
+	if node_data.has("text_key"):
+		dialogue_text = tr(str(node_data["text_key"]))
+
 	var portrait := get_portrait(speaker, expression)
 
 	dialogue_box.show_line(
 		speaker,
-		str(node_data.get("text", "")),
+		dialogue_text,
 		choices,
 		portrait,
 	)

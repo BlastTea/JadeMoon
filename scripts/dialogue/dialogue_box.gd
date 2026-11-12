@@ -127,7 +127,7 @@ func show_line(speaker: String, text: String, choices: Array, portrait: Texture2
 	choices_container.hide()
 
 	# Show skip button while typing
-	next_button.text = "Skip"
+	next_button.text = tr("UI_SKIP")
 	next_button.show()
 
 	show()
@@ -141,7 +141,7 @@ func finish_typing() -> void:
 	# Reveal all remaining characters
 	dialogue_text.visible_characters = -1
 
-	next_button.text = "Continue"
+	next_button.text = tr("UI_CONTINUE")
 
 	# Show choices only after typing finishes
 	if not pending_choices.is_empty():
@@ -165,7 +165,9 @@ func show_choices(options: Array) -> void:
 			continue
 
 		var button := Button.new()
-		button.text = str(option.get("text", "Continue"))
+		var text_key := str(option.get("text_key", option.get("text", "Continue")))
+
+		button.text = tr(text_key)
 
 		button.pressed.connect(_on_choice_pressed.bind(option))
 
