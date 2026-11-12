@@ -4,8 +4,27 @@ extends CanvasLayer
 signal next_requested
 signal choice_selected(choice: Dictionary)
 
+@export_group("Typewriter Settings")
+
 @export_range(1.0, 120.0, 1.0)
 var characters_per_second: float = 35.0
+
+@export_group("Punctuation Delay")
+
+@export_range(0.0, 1.0, 0.01)
+var comma_delay: float = 0.12
+
+@export_range(0.0, 1.0, 0.01)
+var period_delay: float = 0.30
+
+@export_range(0.0, 1.0, 0.01)
+var question_delay: float = 0.35
+
+@export_range(0.0, 1.0, 0.01)
+var exclamation_delay: float = 0.25
+
+@export_range(0.0, 1.0, 0.01)
+var colon_delay: float = 0.18
 
 @onready var name_label: Label = $PanelContainer/MarginContainer/VBoxContainer/NameLabel
 @onready var dialogue_text: RichTextLabel = $PanelContainer/MarginContainer/VBoxContainer/DialogueText
@@ -14,8 +33,11 @@ var characters_per_second: float = 35.0
 @onready var character_portraits: TextureRect = $CharacterPortraits
 
 var is_typing = false
-var typing_progress: float = 0.0
 var total_characters: int = 0
+var visible_count: int = 0
+var time_until_next_character: float = 0.0
+var parsed_text: String = ""
+
 var pending_choices: Array = []
 
 func _ready() -> void:
@@ -30,14 +52,47 @@ func _process(delta: float) -> void:
 	if not is_typing:
 		return
 
-	typing_progress += characters_per_second * delta
+	time_until_next_character -= delta
 
-	var visible_count := mini(int(typing_progress), total_characters)
+	while time_until_next_character <= 0.0 and is_typing:
+		visible_count += 1
 
-	dialogue_text.visible_characters = visible_count
+		dialogue_text.visible_characters = visible_count
 
-	if visible_count >= total_characters:
-		finish_typing()
+		if visible_count >= total_characters:
+			finish_typing()
+			break
+
+		var current_character := parsed_text.substr(visible_count - 1, 1)
+
+		var delay := 1.0 / characters_per_second
+		delay += _get_punctuation_delay(current_character)
+
+		time_until_next_character += delay
+
+func _get_punctuation_delay(character: String) -> float:
+	match character:
+		",":
+			return comma_delay
+		".":
+			# Avoid multiple pauses in "..."
+			if visible_count < total_characters:
+				var next_char := parsed_text.substr(visible_count, 1)
+
+				if next_char == ".":
+					return 0.0
+
+			return period_delay
+		"?":
+			return question_delay
+		"!":
+			return exclamation_delay
+		":", ";":
+			return colon_delay
+		"...":
+			return 0.45
+		_:
+			return 0.0
 
 func show_line(speaker: String, text: String, choices: Array, portrait: Texture2D = null) -> void:
 	name_label.text = speaker
@@ -47,8 +102,11 @@ func show_line(speaker: String, text: String, choices: Array, portrait: Texture2
 	dialogue_text.visible_characters = 0
 
 	# Reset typewriter state
-	typing_progress = 0.0
+	parsed_text = dialogue_text.get_parsed_text()
 	total_characters = dialogue_text.get_total_character_count()
+
+	visible_count = 0
+	time_until_next_character = 0.0
 	is_typing = total_characters > 0
 
 	# Store choices until the text is fully revealed
