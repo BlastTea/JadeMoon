@@ -71,4 +71,5 @@ layout_mode = 1
 [node name="MenuMusic" type="AudioStreamPlayer" parent="." unique_id=518356603]
 stream = ExtResource("3_c7ldt")
 autoplay = true
+bus = &"BGM"
 parameters/looping = true

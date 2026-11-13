@@ -59,3 +59,4 @@ stretch_mode = 5
 
 [node name="TypingSound" type="AudioStreamPlayer" parent="." unique_id=1101013030]
 stream = ExtResource("2_tp52r")
+bus = &"SFX"

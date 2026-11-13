@@ -8,6 +8,16 @@ UI_CONTINUE_GAME,Continue,Lanjutkan Permainan
 UI_NEW_GAME,New Game,Permainan Baru
 UI_LOAD_GAME,Load Game,Muat Permainan
 UI_QUIT,Quit,Keluar
+UI_AUDIO,Audio,Audio
+UI_VIDEO,Video,Video
+UI_MASTER_VOLUME,Master Volume,Volume Utama
+UI_BGM_VOLUME,Music Volume,Volume Musik
+UI_SFX_VOLUME,Sound Effect Volume,Volume Efek Suara
+UI_DISPLAY_MODE,Display Mode,Mode Tampilan
+UI_WINDOWED,Windowed,Mode Jendela
+UI_FULLSCREEN,Fullscreen,Layar Penuh
+UI_RESOLUTION,Resolution,Resolusi
+UI_VSYNC,Enable VSync,Aktifkan VSync
 ACT01_INTRO_01,Aluca! Look at all these beautiful lanterns!,Aluca! Lihat semua lentera yang indah ini!
 ACT01_INTRO_02,Zhong Hua Harbor looks wonderful during the festival.,Zhong Hua Harbor terlihat begitu indah selama festival.
 ACT01_INTRO_03,"Hey, look! There's mineral competition! What should we do?","Hei, lihat! Ada kompetisi mineral! Kita harus bagaimana?"
