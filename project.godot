@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="JadeMoon"
-run/main_scene="uid://xuppwbna2c3v"
+run/main_scene="uid://dke2djqhimveg"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 

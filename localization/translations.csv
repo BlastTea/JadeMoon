@@ -4,6 +4,7 @@ UI_LANGUAGE,Language,Bahasa
 UI_CONTINUE,Continue,Lanjutkan
 UI_SKIP,Skip,Lewati
 UI_BACK,Back,Kembali
+UI_CONTINUE_GAME,Continue,Lanjutkan Permainan
 UI_NEW_GAME,New Game,Permainan Baru
 UI_LOAD_GAME,Load Game,Muat Permainan
 UI_QUIT,Quit,Keluar
