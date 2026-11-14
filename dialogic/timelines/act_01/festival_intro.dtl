@@ -1,0 +1,13 @@
+join luna left
+join aluca right
+luna: ACT01_INTRO_01
+aluca: ACT01_INTRO_02
+luna: ACT01_INTRO_03
+- ACT01_CHOICE_COMPETITION
+	set {Story.visited_competition} = true
+	aluca: ACT01_COMPETITION_01
+	luna: ACT01_COMPETITION_02
+- ACT01_CHOICE_FESTIVAL
+	set {Story.explored_festival} = true
+	aluca: ACT01_FESTIVAL_01
+	luna: ACT01_FESTIVAL_02

@@ -2,7 +2,7 @@ extends Control
 
 # NB: The main.tscn could be temporary, the scene is just a test
 # TODO: maybe remove main.tscn in the future?
-const GAME_SCENE: String = "res://main.tscn"
+const GAME_SCENE: String = "res://scenes/core/main.tscn"
 
 @onready var menu_container: CenterContainer = $CenterContainer
 
@@ -31,8 +31,8 @@ func _ready() -> void:
 	new_game_button.grab_focus()
 
 func _on_new_game_pressed() -> void:
-	# Reset story decisions for a new game
-	DialogueManager.flags.clear()
+	# Reset all Dialogic variables to their default values
+	Dialogic.VAR.reset()
 
 	var error := get_tree().change_scene_to_file(GAME_SCENE)
 
