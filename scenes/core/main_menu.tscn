@@ -2,7 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://67ntnce76b1o" path="res://scenes/ui/settings.tscn" id="1_nh5pa"]
 [ext_resource type="Script" uid="uid://c8mstmpj6wpxc" path="res://scripts/core/main_menu.gd" id="1_r6wqj"]
-[ext_resource type="AudioStream" uid="uid://d1abwxpyetsvx" path="res://assets/audio/bgm/main_menu.ogg" id="3_c7ldt"]
+[ext_resource type="AudioStream" uid="uid://f20mea5phxen" path="res://assets/audio/bgm/main_menu.ogg" id="3_c7ldt"]
 
 [node name="MainMenu" type="Control" unique_id=2126735531]
 layout_mode = 3
