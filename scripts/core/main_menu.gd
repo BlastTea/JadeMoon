@@ -4,12 +4,12 @@ extends Control
 # TODO: maybe remove main.tscn in the future?
 const GAME_SCENE: String = "res://scenes/core/main.tscn"
 
-@onready var menu_container: CenterContainer = $CenterContainer
+@onready var menu_area: Control = $MenuArea
 
-@onready var continue_button: Button = $CenterContainer/VBoxContainer/ContinueButton
-@onready var new_game_button: Button = $CenterContainer/VBoxContainer/NewGameButton
-@onready var settings_button: Button = $CenterContainer/VBoxContainer/SettingsButton
-@onready var quit_button: Button = $CenterContainer/VBoxContainer/QuitButton
+@onready var continue_button: Button = $MenuArea/VBoxContainer/VBoxContainer/ContinueButton
+@onready var new_game_button: Button = $MenuArea/VBoxContainer/VBoxContainer/NewGameButton
+@onready var settings_button: Button = $MenuArea/VBoxContainer/VBoxContainer/SettingsButton
+@onready var quit_button: Button = $MenuArea/VBoxContainer/VBoxContainer/QuitButton
 
 @onready var settings_screen: Control = $SettingsScreen
 
@@ -40,12 +40,12 @@ func _on_new_game_pressed() -> void:
 		push_error("Failed to load game scene: %s" % error)
 
 func _on_settings_pressed() -> void:
-	menu_container.hide()
+	menu_area.hide()
 	settings_screen.show()
 
 func _on_settings_back_requested() -> void:
 	settings_screen.hide()
-	menu_container.show()
+	menu_area.show()
 
 	settings_button.grab_focus()
 

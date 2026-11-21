@@ -1,8 +1,27 @@
 [gd_scene format=3 uid="uid://dke2djqhimveg"]
 
+[ext_resource type="Theme" uid="uid://calr41c57f7x0" path="res://resources/themes/main_menu_theme.tres" id="1_4ncjt"]
 [ext_resource type="PackedScene" uid="uid://67ntnce76b1o" path="res://scenes/ui/settings.tscn" id="1_nh5pa"]
 [ext_resource type="Script" uid="uid://c8mstmpj6wpxc" path="res://scripts/core/main_menu.gd" id="1_r6wqj"]
+[ext_resource type="Texture2D" uid="uid://ds8j74wptn2fr" path="res://assets/ui/main_menu/base_background.png" id="2_wdlpg"]
 [ext_resource type="AudioStream" uid="uid://f20mea5phxen" path="res://assets/audio/bgm/main_menu.ogg" id="3_c7ldt"]
+[ext_resource type="Texture2D" uid="uid://c5v2lsjek7feg" path="res://assets/ui/main_menu/moon.png" id="3_p31qs"]
+[ext_resource type="Texture2D" uid="uid://dejrsj4n5l82y" path="res://assets/ui/main_menu/houses.png" id="4_pa3yt"]
+[ext_resource type="Shader" uid="uid://buuy886diqw28" path="res://assets/shaders/moon_glow.gdshader" id="4_xjnvu"]
+[ext_resource type="Shader" uid="uid://bm38212njawdv" path="res://assets/shaders/main_menu_gradient.gdshader" id="5_hkd7v"]
+[ext_resource type="FontFile" uid="uid://ccahhj31sty65" path="res://assets/fonts/averia_serif_libre/AveriaSerifLibre-Bold.ttf" id="7_xjnvu"]
+[ext_resource type="Script" uid="uid://cwg651e10ibut" path="res://scripts/ui/main_menu_lanterns.gd" id="7_ygnso"]
+[ext_resource type="Texture2D" uid="uid://dl5kpp0jwm6en" path="res://assets/ui/main_menu/lantern.png" id="8_eub2d"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ygnso"]
+shader = ExtResource("4_xjnvu")
+shader_parameter/glow_center = Vector2(0.68, 0.2)
+shader_parameter/glow_radius = Vector2(0.18, 0.31)
+shader_parameter/glow_color = Color(0.68, 0.95, 0.83, 0.38)
+shader_parameter/strength = 1.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_pa3yt"]
+shader = ExtResource("5_hkd7v")
 
 [node name="MainMenu" type="Control" unique_id=2126735531]
 layout_mode = 3
@@ -11,9 +30,10 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme = ExtResource("1_4ncjt")
 script = ExtResource("1_r6wqj")
 
-[node name="Background" type="TextureRect" parent="." unique_id=285273445]
+[node name="BackgroundLayers" type="Control" parent="." unique_id=1527733791]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -21,10 +41,63 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
+
+[node name="BaseBackground" type="TextureRect" parent="BackgroundLayers" unique_id=763958954]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_wdlpg")
+expand_mode = 1
+
+[node name="MoonGlow" type="ColorRect" parent="BackgroundLayers" unique_id=1487642829]
+material = SubResource("ShaderMaterial_ygnso")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Moon" type="TextureRect" parent="BackgroundLayers" unique_id=157251968]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("3_p31qs")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Lanterns" type="Control" parent="BackgroundLayers" unique_id=1752118998]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("7_ygnso")
+lantern_texture = ExtResource("8_eub2d")
+
+[node name="Houses" type="TextureRect" parent="BackgroundLayers" unique_id=1488271940]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("4_pa3yt")
 expand_mode = 1
 stretch_mode = 6
 
-[node name="DarkOverlay" type="ColorRect" parent="." unique_id=1392160280]
+[node name="DarkGradient" type="ColorRect" parent="BackgroundLayers" unique_id=1392160280]
+material = SubResource("ShaderMaterial_pa3yt")
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -32,36 +105,48 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-color = Color(0, 0, 0, 0.3529412)
+color = Color(0, 0, 0, 1)
 
-[node name="CenterContainer" type="CenterContainer" parent="." unique_id=78468778]
+[node name="MenuArea" type="Control" parent="." unique_id=228347876]
+layout_mode = 1
+anchor_left = 0.075
+anchor_top = 0.22
+anchor_right = 0.37
+anchor_bottom = 0.76
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MenuArea" unique_id=507336848]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_constants/separation = 48
 
-[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=1680647273]
+[node name="TitleLabel" type="Label" parent="MenuArea/VBoxContainer" unique_id=1545566959]
 layout_mode = 2
-theme_override_constants/separation = 16
-
-[node name="TitleLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1545566959]
-layout_mode = 2
-theme_override_font_sizes/font_size = 24
+theme_override_colors/font_color = Color(0.8509804, 0.7411765, 0.5254902, 1)
+theme_override_fonts/font = ExtResource("7_xjnvu")
+theme_override_font_sizes/font_size = 64
 text = "Jade Moon"
 horizontal_alignment = 1
 
-[node name="ContinueButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=118900577]
+[node name="VBoxContainer" type="VBoxContainer" parent="MenuArea/VBoxContainer" unique_id=1680647273]
+layout_mode = 2
+theme_override_constants/separation = 32
+
+[node name="ContinueButton" type="Button" parent="MenuArea/VBoxContainer/VBoxContainer" unique_id=118900577]
 layout_mode = 2
 
-[node name="NewGameButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=859244203]
+[node name="NewGameButton" type="Button" parent="MenuArea/VBoxContainer/VBoxContainer" unique_id=859244203]
 layout_mode = 2
 
-[node name="SettingsButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1905672354]
+[node name="SettingsButton" type="Button" parent="MenuArea/VBoxContainer/VBoxContainer" unique_id=1905672354]
 layout_mode = 2
 
-[node name="QuitButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1110904303]
+[node name="QuitButton" type="Button" parent="MenuArea/VBoxContainer/VBoxContainer" unique_id=1110904303]
 layout_mode = 2
 
 [node name="SettingsScreen" parent="." unique_id=943038553 instance=ExtResource("1_nh5pa")]
