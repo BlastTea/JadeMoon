@@ -1,13 +1,97 @@
+# ===============================================
+# JADE MOON - ACT 1
+# Scene 01: A Night Beneath the Jade Moon
+# Location: Zhong Hua Harbor
+# ===============================================
+
+[background arg="res://assets/backgrounds/zhong_hua_harbor/festival_harbor_night.png" fade="1.2"]
+audio music "res://assets/audio/bgm/lanterns_on_the_water.ogg" [volume="-12.0"]
+
+# Opening naration
+The night sky stretches above Zhong Hua Harbor, where hundreds of lanterns illuminate the waterfront.
+A gentle breeze carries the scent of blossoms and the distant sounds of the festival.
+
 join luna left
+
+luna: Aluca! Look at all these beautiful lanterns!
+
 join aluca right
-luna: ACT01_INTRO_01
-aluca: ACT01_INTRO_02
-luna: ACT01_INTRO_03
-- ACT01_CHOICE_COMPETITION
-	set {Story.visited_competition} = true
-	aluca: ACT01_COMPETITION_01
-	luna: ACT01_COMPETITION_02
-- ACT01_CHOICE_FESTIVAL
-	set {Story.explored_festival} = true
-	aluca: ACT01_FESTIVAL_01
-	luna: ACT01_FESTIVAL_02
+
+aluca: It's hard to tell where the stars end and the lanterns begin.
+
+luna: Hehe! That's what makes this festival so special!
+
+luna: They say if you make a wish beneath the Jade Moon, the moon will remember it.
+
+aluca: And does the moon grant those wishes?
+
+luna: Who knows? Maybe it just keeps them safe until we're ready.
+
+aluca: That's a rather convenient answer.
+
+luna: Hey! Some things are better left a mystery!
+
+# Festival atmosphere
+
+The harbor is filled with merchants, travelers, and families celebrating beneath the moonlight.
+
+Warm lights ripple across the water as another lantern rises into the sky.
+
+luna: Look at those stalls! There must be something interesting around here.
+
+aluca: As long as we don't end up spending all our money.
+
+luna: You worry too much, Aluca!
+
+aluca: Someone has to.
+
+# Introducing the competition
+
+luna: Oh? What's that crowd gathered around?
+
+aluca: Looks like some kind of announcement.
+
+luna: Wait... The Jade Moon Mineral Competition?
+
+aluca: Mineral competition?
+
+luna: It says the winner will receive a valuable prize!
+
+aluca: You seem especially interested in the word "prize".
+
+luna: Of course! But the competition sounds fun too!
+
+aluca: I barely know the difference between a precious gemstone and an ordinary rock.
+
+luna: Then perhaps this is your chance to learn!
+
+aluca: You make everything so simple.
+
+# First player choice
+
+luna: So, what do you think we should do?
+
+- Let's take a closer look at the competition.
+	set{Story.visited_competition} = true
+	aluca: Alright. Let's see what this competition is about.
+	luna: That's the spirit!
+	luna: Maybe we'll discover something extraordinary!
+
+- Let's enjoy the festival first.
+	set{Story.explored_festival} = true
+	aluca: We just arrived. I'd rather enjoy the festival for a little while.
+	luna: Fair enough! There are so many things to see!
+	luna: But promise me we won't forget about the competition.
+	aluca: No promises.
+
+# Both branches continue here
+
+A new wave of lanterns begins rising above the harbor.
+
+For a brief moment, the entire waterfront seems to glow beneath the Jade Moon.
+
+luna: Come on, Aluca! Our adventure is only beginning!
+
+aluca: Then lead the way.
+
+[end_timeline]

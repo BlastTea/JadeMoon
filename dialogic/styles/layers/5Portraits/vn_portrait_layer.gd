@@ -34,9 +34,9 @@ func _update_portrait_opacity() -> void:
 			continue
 
 		if character == active_speaker:
-			portrait.modulate.a = 1.0
+			portrait.modulate = Color.WHITE
 		else:
-			portrait.modulate.a = inactive_opacity
+			portrait.modulate = Color(0.55, 0.55, 0.55, 0.0)
 
 func _apply_export_overrides() -> void:
 	# apply portrait size
