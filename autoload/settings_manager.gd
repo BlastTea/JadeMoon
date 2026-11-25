@@ -13,7 +13,7 @@ var volume_levels: Dictionary = {
 	"SFX": 0.8
 }
 
-var window_mode: String = "windowed"
+var window_mode: String = "fullscreen"
 var resolution: Vector2i = Vector2i(1280, 720)
 var vsync_enabled: bool = true
 
@@ -49,10 +49,10 @@ func _ready() -> void:
 		_apply_bus_volume(str(bus_name), volume_levels[bus_name])
 
 	# Video
-	window_mode = str(_config.get_value("video", "window_mode", "windowed"))
+	window_mode = str(_config.get_value("video", "window_mode", "fullscreen"))
 
 	if window_mode not in ["windowed", "fullscreen"]:
-		window_mode = "windowed"
+		window_mode = "fullscreen"
 
 	resolution = Vector2i(
 		int(_config.get_value("video", "width", 1280)),
