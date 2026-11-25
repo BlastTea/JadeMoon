@@ -34,8 +34,6 @@ func _ready() -> void:
 	flicker_phase = randf() * TAU
 	start_x = global_position.x
 
-	glow.z_index = -1
-
 func _process(delta: float) -> void:
 	var t := Time.get_ticks_msec() / 1000.0
 
