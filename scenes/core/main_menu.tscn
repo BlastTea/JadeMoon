@@ -9,9 +9,9 @@
 [ext_resource type="Texture2D" uid="uid://dejrsj4n5l82y" path="res://assets/ui/main_menu/houses.png" id="4_pa3yt"]
 [ext_resource type="Shader" uid="uid://buuy886diqw28" path="res://assets/shaders/moon_glow.gdshader" id="4_xjnvu"]
 [ext_resource type="Shader" uid="uid://bm38212njawdv" path="res://assets/shaders/main_menu_gradient.gdshader" id="5_hkd7v"]
+[ext_resource type="Script" uid="uid://ck26pogyvm2d5" path="res://scripts/ui/lanterns.gd" id="6_ygnso"]
+[ext_resource type="PackedScene" uid="uid://38laabvcx2bv" path="res://scenes/ui/lantern_item.tscn" id="7_eub2d"]
 [ext_resource type="FontFile" uid="uid://ccahhj31sty65" path="res://assets/fonts/averia_serif_libre/AveriaSerifLibre-Bold.ttf" id="7_xjnvu"]
-[ext_resource type="Script" uid="uid://cwg651e10ibut" path="res://scripts/ui/main_menu_lanterns.gd" id="7_ygnso"]
-[ext_resource type="Texture2D" uid="uid://dl5kpp0jwm6en" path="res://assets/ui/main_menu/lantern.png" id="8_eub2d"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ygnso"]
 shader = ExtResource("4_xjnvu")
@@ -74,15 +74,9 @@ texture = ExtResource("3_p31qs")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="Lanterns" type="Control" parent="BackgroundLayers" unique_id=1752118998]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-script = ExtResource("7_ygnso")
-lantern_texture = ExtResource("8_eub2d")
+[node name="Lanterns" type="Node2D" parent="BackgroundLayers" unique_id=108472652]
+script = ExtResource("6_ygnso")
+lantern_scene = ExtResource("7_eub2d")
 
 [node name="Houses" type="TextureRect" parent="BackgroundLayers" unique_id=1488271940]
 layout_mode = 1

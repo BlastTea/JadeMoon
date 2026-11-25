@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://38laabvcx2bv"]
+
+[ext_resource type="Script" uid="uid://cwg651e10ibut" path="res://scripts/ui/lantern_item.gd" id="1_1q24l"]
+[ext_resource type="Texture2D" uid="uid://dl5kpp0jwm6en" path="res://assets/ui/main_menu/lantern.png" id="2_rfaf4"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_1lses"]
+blend_mode = 1
+
+[node name="LanternItem" type="Node2D" unique_id=1259534575]
+script = ExtResource("1_1q24l")
+
+[node name="LanternSprite" type="Sprite2D" parent="." unique_id=799865144]
+scale = Vector2(0.02, 0.02)
+texture = ExtResource("2_rfaf4")
+
+[node name="Glow" type="Sprite2D" parent="." unique_id=1072011384]
+material = SubResource("CanvasItemMaterial_1lses")
