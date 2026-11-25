@@ -3,13 +3,16 @@
 [ext_resource type="Script" uid="uid://cwg651e10ibut" path="res://scripts/ui/lantern_item.gd" id="1_1q24l"]
 [ext_resource type="Texture2D" uid="uid://dl5kpp0jwm6en" path="res://assets/ui/main_menu/lantern.png" id="2_rfaf4"]
 
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_1q24l"]
+blend_mode = 1
+
 [sub_resource type="Gradient" id="Gradient_1q24l"]
 colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_1q24l"]
 gradient = SubResource("Gradient_1q24l")
-width = 256
-height = 256
+width = 48
+height = 48
 fill = 1
 fill_from = Vector2(0.5, 0.5)
 fill_to = Vector2(1, 0.5)
@@ -19,6 +22,7 @@ script = ExtResource("1_1q24l")
 
 [node name="Glow" type="Sprite2D" parent="." unique_id=1072011384]
 modulate = Color(1, 0.74509805, 0.4509804, 1)
+material = SubResource("CanvasItemMaterial_1q24l")
 texture = SubResource("GradientTexture2D_1q24l")
 
 [node name="LanternSprite" type="Sprite2D" parent="." unique_id=799865144]
