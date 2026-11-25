@@ -72,13 +72,13 @@ aluca: You make everything so simple.
 luna: So, what do you think we should do?
 
 - Let's take a closer look at the competition.
-	set{Story.visited_competition} = true
+	set {Story.visited_competition} = true
 	aluca: Alright. Let's see what this competition is about.
 	luna: That's the spirit!
 	luna: Maybe we'll discover something extraordinary!
 
 - Let's enjoy the festival first.
-	set{Story.explored_festival} = true
+	set {Story.explored_festival} = true
 	aluca: We just arrived. I'd rather enjoy the festival for a little while.
 	luna: Fair enough! There are so many things to see!
 	luna: But promise me we won't forget about the competition.
