@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://b1o33jwounhln"]
+
+[ext_resource type="Script" uid="uid://d373j34gxs54" path="res://scripts/minigames/mineral_inspection/mineral_inspection.gd" id="1_cd46i"]
+[ext_resource type="Texture2D" uid="uid://700rp7bh5kp7" path="res://assets/minigames/mineral_inspection/levant_akademiya_workbench.png" id="1_fl7ej"]
+[ext_resource type="PackedScene" uid="uid://btcc0qj6ph1d6" path="res://scenes/minigames/mineral_inspection/gem_surface.tscn" id="3_43e5r"]
+[ext_resource type="PackedScene" uid="uid://comvbeiov6sj7" path="res://scenes/minigames/mineral_inspection/hardness_pick.tscn" id="3_gpivx"]
+[ext_resource type="PackedScene" uid="uid://o0ovogf2vrtn" path="res://scenes/minigames/mineral_inspection/magnifying_glass.tscn" id="4_1yu60"]
+[ext_resource type="PackedScene" uid="uid://c5j6qnb8rh84m" path="res://scenes/minigames/mineral_inspection/mineral_encyclopedia.tscn" id="6_44ouk"]
+
+[node name="MineralInspection" type="Control" unique_id=503268170]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_cd46i")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1359090258]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("1_fl7ej")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="DropArea" type="Polygon2D" parent="." unique_id=1634650427]
+position = Vector2(-0.13912107, 1.3582716)
+scale = Vector2(1.0040916, 0.988189)
+color = Color(0, 1, 0, 0)
+polygon = PackedVector2Array(69.85332, 639.1913, 80.808495, 644.25104, 95.74737, 646.27496, 1201.2242, 648.2988, 1224.1305, 641.2152, 1236.0817, 633.11957, 1245.0449, 621.9881, 1252.0165, 608.8327, 1254.0083, 338.64145, 1095.6563, 276.91235, 1065.7784, 236.43428, 1071.754, 194.94423, 1080.7173, 151.43028, 806, 152, 709, 115, 261.07092, 116.01196, 250.11575, 133.21515, 231.19318, 153.4542, 182, 166, 168, 181, 170, 207, 161.47842, 224.29085, 139.56807, 236.43428, 118.65365, 240.48209, 118, 262, 126.62105, 273.8765, 130.60474, 287.0319, 123.63327, 296.13947, 135.58437, 303.2231, 145.54362, 313.34265, 145.54362, 330.54584, 31.012232, 440.84863, 102.71885, 471.2072, 98.735146, 490.4343, 123.63327, 502.57773, 123.63327, 513.7092, 129.60881, 516.74506)
+
+[node name="NoDropZones" type="Node2D" parent="." unique_id=2075680546]
+
+[node name="BookZone" type="Polygon2D" parent="NoDropZones" unique_id=1072616224]
+position = Vector2(17.146118, -7.745697)
+scale = Vector2(0.9803371, 1.012931)
+color = Color(1, 1, 1, 0)
+polygon = PackedVector2Array(1228, 455, 1231.0602, 614.7958, 869.95984, 613.80853, 867.9197, 366.01282)
+
+[node name="Gem" parent="." unique_id=1745620022 instance=ExtResource("3_43e5r")]
+position = Vector2(567, 317)
+
+[node name="Encyclopedia" parent="." unique_id=2134137853 instance=ExtResource("6_44ouk")]
+position = Vector2(1048, 487.99997)
+scale = Vector2(0.72, 0.72)
+
+[node name="HardnessPick" parent="." unique_id=68180230 instance=ExtResource("3_gpivx")]
+position = Vector2(216, 482)
+
+[node name="MagnifyingGlass" parent="." unique_id=1650033088 instance=ExtResource("4_1yu60")]
+position = Vector2(948, 268)

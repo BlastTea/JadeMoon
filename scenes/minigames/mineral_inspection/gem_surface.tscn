@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://btcc0qj6ph1d6"]
+
+[ext_resource type="Script" uid="uid://d2qp7wlt7cty5" path="res://scripts/minigames/mineral_inspection/gem_surface.gd" id="1_i3ec1"]
+
+[node name="Gem" type="Node2D" unique_id=1745620022]
+script = ExtResource("1_i3ec1")

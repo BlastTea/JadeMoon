@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://o0ovogf2vrtn"]
+
+[ext_resource type="Script" uid="uid://bu72dobcvv1pq" path="res://scripts/minigames/mineral_inspection/magnifying_glass.gd" id="1_qset2"]
+[ext_resource type="Texture2D" uid="uid://csx1r77w4lp5q" path="res://assets/minigames/mineral_inspection/magnifying_glass.png" id="2_psxhl"]
+[ext_resource type="Shader" uid="uid://fmuvl3wmos7a" path="res://assets/shaders/magnifying_lens.gdshader" id="2_qiuje"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_qiuje"]
+shader = ExtResource("2_qiuje")
+shader_parameter/zoom = 2.5
+shader_parameter/lens_center_uv = Vector2(0.5, 0.5)
+
+[node name="MagnifyingGlass" type="Node2D" unique_id=1650033088]
+script = ExtResource("1_qset2")
+
+[node name="LensZoom" type="ColorRect" parent="." unique_id=1565972174]
+material = SubResource("ShaderMaterial_qiuje")
+offset_left = -47.0
+offset_top = -53.0
+offset_right = 12.0
+offset_bottom = 3.0
+mouse_filter = 2
+
+[node name="Frame" type="Sprite2D" parent="." unique_id=2064108724]
+scale = Vector2(0.23946786, 0.23946789)
+texture = ExtResource("2_psxhl")

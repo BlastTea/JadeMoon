@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://comvbeiov6sj7"]
+
+[ext_resource type="Script" uid="uid://dtws6wu4xvwyv" path="res://scripts/minigames/mineral_inspection/hardness_pick.gd" id="1_ww6ok"]
+[ext_resource type="Texture2D" uid="uid://ic5uq6y7vcxi" path="res://assets/minigames/mineral_inspection/hardness_pick_grip.png" id="2_jfhad"]
+[ext_resource type="Theme" uid="uid://calr41c57f7x0" path="res://resources/themes/main_menu_theme.tres" id="3_u32ei"]
+
+[node name="HardnessPick" type="Node2D" unique_id=68180230]
+script = ExtResource("1_ww6ok")
+
+[node name="ColorLabel" type="Polygon2D" parent="." unique_id=525942227]
+position = Vector2(0, 3.5527137e-15)
+scale = Vector2(1.5, 2.1666653)
+color = Color(1, 0, 0, 1)
+offset = Vector2(-0.09666649, -56.769222)
+polygon = PackedVector2Array(-3.9033334, 53.99999, -3.9033334, 59.538456, 4.0966663, 59.538456, 4.0966663, 53.99999)
+
+[node name="TopTip" type="Polygon2D" parent="." unique_id=1947680624]
+offset = Vector2(0, -58)
+polygon = PackedVector2Array(-1, -52, 1, -52, 1, -62, 0, -64, -1, -62)
+
+[node name="BottomTip" type="Polygon2D" parent="." unique_id=426253244]
+rotation = -3.1415927
+offset = Vector2(0, -58)
+polygon = PackedVector2Array(-1, -52, 1, -52, 1, -62, 0, -64, -1, -62)
+
+[node name="TopGrip" type="Sprite2D" parent="." unique_id=1209303227]
+scale = Vector2(0.07, 0.07)
+texture = ExtResource("2_jfhad")
+offset = Vector2(-2.0714214, -828.5714)
+
+[node name="BottomGrip" type="Sprite2D" parent="." unique_id=1913651319]
+rotation = -3.1415927
+scale = Vector2(0.07, 0.07)
+texture = ExtResource("2_jfhad")
+offset = Vector2(-2.0714214, -828.5714)
+
+[node name="TopLabel" type="Label" parent="." unique_id=2046136036]
+offset_left = -6.0
+offset_top = -96.0
+offset_right = 6.0
+offset_bottom = -68.0
+pivot_offset = Vector2(6, 96)
+theme = ExtResource("3_u32ei")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 11
+text = "2"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BottomLabel" type="Label" parent="." unique_id=838817331]
+offset_left = -6.0
+offset_top = -96.0
+offset_right = 6.0
+offset_bottom = -68.0
+rotation = -3.1415927
+pivot_offset = Vector2(6, 96)
+theme = ExtResource("3_u32ei")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 11
+text = "3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TopMarker" type="Marker2D" parent="." unique_id=1192142228]
+position = Vector2(0, -122)
+
+[node name="BottomMarker" type="Marker2D" parent="." unique_id=1848652145]
+position = Vector2(0, 122)

@@ -1,0 +1,99 @@
+[gd_scene format=3 uid="uid://c5j6qnb8rh84m"]
+
+[ext_resource type="Script" uid="uid://da3tekx04pn4q" path="res://scripts/minigames/mineral_inspection/mineral_encyclopedia.gd" id="1_pj8sp"]
+[ext_resource type="Texture2D" uid="uid://bpitu73sdlnpr" path="res://assets/minigames/mineral_inspection/book_open.png" id="2_ucooi"]
+[ext_resource type="Theme" uid="uid://calr41c57f7x0" path="res://resources/themes/main_menu_theme.tres" id="3_gjxat"]
+
+[node name="Encyclopedia" type="Node2D" unique_id=2134137853]
+script = ExtResource("1_pj8sp")
+
+[node name="BookSprite" type="Sprite2D" parent="." unique_id=364825140]
+texture = ExtResource("2_ucooi")
+
+[node name="LeftTitle" type="Label" parent="." unique_id=1527960626]
+offset_left = -174.0
+offset_top = -142.0
+offset_right = -23.0
+offset_bottom = -123.0
+theme = ExtResource("3_gjxat")
+theme_override_colors/font_color = Color(0.5921569, 0.29411766, 0.023529412, 1)
+theme_override_font_sizes/font_size = 16
+text = "Quartz"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LeftDivider" type="ColorRect" parent="." unique_id=756919516]
+offset_left = -148.0
+offset_top = -120.0
+offset_right = -39.0
+offset_bottom = -118.0
+mouse_filter = 2
+color = Color(0.5921569, 0.29411766, 0.023529412, 1)
+
+[node name="LeftDescription" type="RichTextLabel" parent="." unique_id=447925032]
+offset_left = -175.0
+offset_top = -113.0
+offset_right = -19.0
+offset_bottom = 115.0
+mouse_filter = 2
+theme = ExtResource("3_gjxat")
+theme_override_colors/default_color = Color(0.5921569, 0.29411766, 0.023529412, 1)
+theme_override_font_sizes/normal_font_size = 10
+text = "Quartz is a remarkable mineral found in many corners of the world. Its appearance varies greatly, from perfectly colorless crystals to beautiful shades of purple, pink, yellow, and smoky brown. Despite these differences, most specimens share a distinctive glass-like luster, with transparent or translucent surfaces that reflect light beautifully.
+
+With a hardness of 7 on the Mohs scale, Quartz is considerably harder than ordinary glass and can easily leave scratches upon it. Its crystals commonly grow as six-sided prisms, often ending in pointed tips, while broken pieces reveal curved, shell-like fractures rather than smooth cleavage planes.
+
+Under an ultraviolet lamp, most Quartz specimens remain dark, although certain impurities may cause a faint glow. When rubbed against an unglazed porcelain streak plate, Quartz typically scratches the plate instead of leaving a visible powder streak, offering another clue to its unusually hard nature."
+
+[node name="RightTitle" type="Label" parent="." unique_id=1198015390]
+offset_left = 23.0
+offset_top = -142.0
+offset_right = 174.0
+offset_bottom = -123.0
+theme = ExtResource("3_gjxat")
+theme_override_colors/font_color = Color(0.5921569, 0.29411766, 0.023529412, 1)
+theme_override_font_sizes/font_size = 16
+text = "Calcite"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RightDivider" type="ColorRect" parent="." unique_id=393190371]
+offset_left = 49.0
+offset_top = -120.0
+offset_right = 158.0
+offset_bottom = -118.0
+mouse_filter = 2
+color = Color(0.5921569, 0.29411766, 0.023529412, 1)
+
+[node name="RightDescription" type="RichTextLabel" parent="." unique_id=2097040348]
+offset_left = 22.0
+offset_top = -113.0
+offset_right = 178.0
+offset_bottom = 115.0
+mouse_filter = 2
+theme = ExtResource("3_gjxat")
+theme_override_colors/default_color = Color(0.5921569, 0.29411766, 0.023529412, 1)
+theme_override_font_sizes/normal_font_size = 10
+text = "Calcite is a fascinating mineral commonly found within limestone, marble, and the walls of ancient caves. Although often colorless or white, it may also appear in shades of yellow, orange, pink, green, or brown. Its glass-like luster and occasional transparency can make it remarkably similar to Quartz at first glance.
+
+Yet Calcite possesses a much softer nature, measuring only 3 on the Mohs scale. Unlike Quartz, it cannot scratch ordinary glass and is easily scratched by harder materials. Its crystals often form distinctive rhombohedral shapes, and when broken, they tend to split along smooth, slanted planes. Some exceptionally clear specimens even create the illusion of doubled objects when viewed through them.
+
+Under ultraviolet light, certain Calcite specimens may glow in beautiful shades of orange-red, pink, blue, or yellow, while others show no fluorescence at all. When rubbed across an unglazed porcelain streak plate, Calcite leaves a fine white powder, providing a useful clue to its identity."
+
+[node name="PrevHint" type="Label" parent="." unique_id=1083562572]
+visible = false
+offset_left = -267.0
+offset_top = -26.0
+offset_right = -200.0
+offset_bottom = -3.0
+theme = ExtResource("3_gjxat")
+text = "Previous"
+
+[node name="NextHint" type="Label" parent="." unique_id=352611639]
+visible = false
+offset_left = 198.0
+offset_top = -25.0
+offset_right = 238.0
+offset_bottom = -2.0
+theme = ExtResource("3_gjxat")
+text = "Next"
