@@ -17,9 +17,27 @@
 &"nicknames": [""],
 &"offset": Vector2(0, 0),
 &"portraits": {
+"happy": {
+"export_overrides": {
+"image": "\"res://assets/characters/zenith/portraits/happy.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
 "neutral": {
 "export_overrides": {
 "image": "\"res://assets/characters/zenith/portraits/neutral.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"talk": {
+"export_overrides": {
+"image": "\"res://assets/characters/zenith/portraits/talk.png\""
 },
 "mirror": false,
 "offset": Vector2(0, 0),

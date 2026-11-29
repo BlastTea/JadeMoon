@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bn0bp7t45yalk"
-path="res://.godot/imported/serious.png-c6c292bd875f252f488a8c9f6b358266.ctex"
+uid="uid://deknvaqv7thb3"
+path="res://.godot/imported/talk.png-6c879fe5a0d65362ba1cd665d4368531.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/characters/aluca/portraits/serious.png"
-dest_files=["res://.godot/imported/serious.png-c6c292bd875f252f488a8c9f6b358266.ctex"]
+source_file="res://assets/characters/yixiao/portraits/talk.png"
+dest_files=["res://.godot/imported/talk.png-6c879fe5a0d65362ba1cd665d4368531.ctex"]
 
 [params]
 

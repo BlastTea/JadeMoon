@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://belq2v3p6t8ct"
-path="res://.godot/imported/smile.png-b07083fc58c384a01ef3be19671dbf03.ctex"
+uid="uid://lk3dwwq3nyt5"
+path="res://.godot/imported/neutral.png-af8cb3a11e75b3e56b5c0e55ce477bbd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/characters/aluca/portraits/smile.png"
-dest_files=["res://.godot/imported/smile.png-b07083fc58c384a01ef3be19671dbf03.ctex"]
+source_file="res://assets/characters/gyou_li/portraits/neutral.png"
+dest_files=["res://.godot/imported/neutral.png-af8cb3a11e75b3e56b5c0e55ce477bbd.ctex"]
 
 [params]
 
