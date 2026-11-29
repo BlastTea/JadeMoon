@@ -8,42 +8,42 @@
 audio music "res://assets/audio/bgm/lanterns_on_the_water.ogg" [volume="-12.0"]
 
 # Opening naration
-The night sky stretches above Zhong Hua Harbor, where hundreds of lanterns illuminate the waterfront.
-A gentle breeze carries the scent of blossoms and the distant sounds of the festival.
+(The night sky stretches above Zhong Hua Harbor, where hundreds of lanterns illuminate the waterfront.)
+(A gentle breeze carries the scent of blossoms and the distant sounds of the festival.)
 
-join luna left
+join luna right
 
-luna: Aluca! Look at all these beautiful lanterns!
+luna (happy): Aluca! Look at all these beautiful lanterns!
 
-join aluca right
+join aluca (neutral) left
 
 aluca: It's hard to tell where the stars end and the lanterns begin.
 
 luna: Hehe! That's what makes this festival so special!
 
-luna: They say if you make a wish beneath the Jade Moon, the moon will remember it.
+luna (neutral): They say if you make a wish beneath the Jade Moon, the moon will remember it.
 
 aluca: And does the moon grant those wishes?
 
 luna: Who knows? Maybe it just keeps them safe until we're ready.
 
-aluca: That's a rather convenient answer.
+aluca (neutral): That's a rather convenient answer.
 
 luna: Hey! Some things are better left a mystery!
 
 # Festival atmosphere
 
-The harbor is filled with merchants, travelers, and families celebrating beneath the moonlight.
+(The harbor is filled with merchants, travelers, and families celebrating beneath the moonlight.)
 
-Warm lights ripple across the water as another lantern rises into the sky.
+(Warm lights ripple across the water as another lantern rises into the sky.)
 
-luna: Look at those stalls! There must be something interesting around here.
+luna (happy): Look at those stalls! There must be something interesting around here.
 
-aluca: As long as we don't end up spending all our money.
+aluca (upset): As long as we don't end up spending all our money.
 
-luna: You worry too much, Aluca!
+luna (upset): You worry too much, Aluca!
 
-aluca: Someone has to.
+aluca (neutral): Someone has to.
 
 # Introducing the competition
 
@@ -55,7 +55,7 @@ luna: Wait... The Jade Moon Mineral Competition?
 
 aluca: Mineral competition?
 
-luna: It says the winner will receive a valuable prize!
+luna (happy): It says the winner will receive a valuable prize!
 
 aluca: You seem especially interested in the word "prize".
 
@@ -69,29 +69,29 @@ aluca: You make everything so simple.
 
 # First player choice
 
-luna: So, what do you think we should do?
+luna (neutral): So, what do you think we should do?
 
 - Let's take a closer look at the competition.
 	set {Story.visited_competition} = true
 	aluca: Alright. Let's see what this competition is about.
-	luna: That's the spirit!
-	luna: Maybe we'll discover something extraordinary!
+	luna (happy): That's the spirit!
+	luna (neutral): Maybe we'll discover something extraordinary!
 
 - Let's enjoy the festival first.
 	set {Story.explored_festival} = true
 	aluca: We just arrived. I'd rather enjoy the festival for a little while.
-	luna: Fair enough! There are so many things to see!
-	luna: But promise me we won't forget about the competition.
+	luna (upset): Fair enough! There are so many things to see!
+	luna (neutral): But promise me we won't forget about the competition.
 	aluca: No promises.
 
 # Both branches continue here
 
-A new wave of lanterns begins rising above the harbor.
+(A new wave of lanterns begins rising above the harbor.)
 
-For a brief moment, the entire waterfront seems to glow beneath the Jade Moon.
+(For a brief moment, the entire waterfront seems to glow beneath the Jade Moon.)
 
-luna: Come on, Aluca! Our adventure is only beginning!
+luna (happy): Come on, Aluca! Our adventure is only beginning!
 
-aluca: Then lead the way.
+aluca (happy): Then lead the way.
 
 [end_timeline]
