@@ -7,12 +7,12 @@
 blend_mode = 1
 
 [sub_resource type="Gradient" id="Gradient_1q24l"]
-colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+colors = PackedColorArray(1, 1, 1, 0.49803922, 1, 1, 1, 0)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_1q24l"]
 gradient = SubResource("Gradient_1q24l")
-width = 48
-height = 48
+width = 20
+height = 20
 fill = 1
 fill_from = Vector2(0.5, 0.5)
 fill_to = Vector2(1, 0.5)
