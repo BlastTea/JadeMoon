@@ -8,8 +8,8 @@
 audio music "res://assets/audio/bgm/lanterns_on_the_water.ogg" [volume="-12.0"]
 
 # Opening naration
-(The night sky stretches above Zhong Hua Harbor, where hundreds of lanterns illuminate the waterfront.)
-(A gentle breeze carries the scent of blossoms and the distant sounds of the festival.)
+(The night sky stretches above Zhong Hua Harbor, where hundreds of lanterns illuminate the waterfront)
+(A gentle breeze carries the scent of blossoms and the distant sounds of the festival)
 
 join luna right
 
@@ -33,9 +33,9 @@ luna: Hey! Some things are better left a mystery!
 
 # Festival atmosphere
 
-(The harbor is filled with merchants, travelers, and families celebrating beneath the moonlight.)
+(The harbor is filled with merchants, travelers, and families celebrating beneath the moonlight)
 
-(Warm lights ripple across the water as another lantern rises into the sky.)
+(Warm lights ripple across the water as another lantern rises into the sky)
 
 luna (happy): Look at those stalls! There must be something interesting around here.
 
@@ -86,9 +86,9 @@ luna (neutral): So, what do you think we should do?
 
 # Both branches continue here
 
-(A new wave of lanterns begins rising above the harbor.)
+(A new wave of lanterns begins rising above the harbor)
 
-(For a brief moment, the entire waterfront seems to glow beneath the Jade Moon.)
+(For a brief moment, the entire waterfront seems to glow beneath the Jade Moon)
 
 luna (happy): Come on, Aluca! Our adventure is only beginning!
 
