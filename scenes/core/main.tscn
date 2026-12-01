@@ -4,3 +4,5 @@
 
 [node name="Main" type="Node2D" unique_id=143473489]
 script = ExtResource("1_fgbdc")
+
+[node name="LocationRoot" type="Node2D" parent="." unique_id=1841800537]

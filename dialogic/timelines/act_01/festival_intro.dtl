@@ -1,12 +1,3 @@
-# ===============================================
-# JADE MOON - ACT 1
-# Scene 01: A Night Beneath the Jade Moon
-# Location: Zhong Hua Harbor
-# ===============================================
-
-[background arg="res://assets/backgrounds/zhong_hua_harbor/festival_harbor_night.png" fade="1.2"]
-audio music "res://assets/audio/bgm/lanterns_on_the_water.ogg" [volume="-12.0"]
-
 # Opening naration
 (The night sky stretches above Zhong Hua Harbor, where hundreds of lanterns illuminate the waterfront)
 (A gentle breeze carries the scent of blossoms and the distant sounds of the festival)
@@ -46,52 +37,52 @@ luna (upset): You worry too much, Aluca!
 aluca (neutral): Someone has to.
 
 # Introducing the competition
-
-luna: Oh? What's that crowd gathered around?
-
-aluca: Looks like some kind of announcement.
-
-luna: Wait... The Jade Moon Mineral Competition?
-
-aluca: Mineral competition?
-
-luna (happy): It says the winner will receive a valuable prize!
-
-aluca: You seem especially interested in the word "prize".
-
-luna: Of course! But the competition sounds fun too!
-
-aluca: I barely know the difference between a precious gemstone and an ordinary rock.
-
-luna: Then perhaps this is your chance to learn!
-
-aluca: You make everything so simple.
-
-# First player choice
-
-luna (neutral): So, what do you think we should do?
-
-- Let's take a closer look at the competition.
-	set {Story.visited_competition} = true
-	aluca: Alright. Let's see what this competition is about.
-	luna (happy): That's the spirit!
-	luna (neutral): Maybe we'll discover something extraordinary!
-
-- Let's enjoy the festival first.
-	set {Story.explored_festival} = true
-	aluca: We just arrived. I'd rather enjoy the festival for a little while.
-	luna (upset): Fair enough! There are so many things to see!
-	luna (neutral): But promise me we won't forget about the competition.
-	aluca: No promises.
-
-# Both branches continue here
-
-(A new wave of lanterns begins rising above the harbor)
-
-(For a brief moment, the entire waterfront seems to glow beneath the Jade Moon)
-
-luna (happy): Come on, Aluca! Our adventure is only beginning!
-
-aluca (happy): Then lead the way.
+#
+#luna: Oh? What's that crowd gathered around?
+#
+#aluca: Looks like some kind of announcement.
+#
+#luna: Wait... The Jade Moon Mineral Competition?
+#
+#aluca: Mineral competition?
+#
+#luna (happy): It says the winner will receive a valuable prize!
+#
+#aluca: You seem especially interested in the word "prize".
+#
+#luna: Of course! But the competition sounds fun too!
+#
+#aluca: I barely know the difference between a precious gemstone and an ordinary rock.
+#
+#luna: Then perhaps this is your chance to learn!
+#
+#aluca: You make everything so simple.
+#
+## First player choice
+#
+#luna (neutral): So, what do you think we should do?
+#
+#- Let's take a closer look at the competition.
+#	set {Story.visited_competition} = true
+#	aluca: Alright. Let's see what this competition is about.
+#	luna (happy): That's the spirit!
+#	luna (neutral): Maybe we'll discover something extraordinary!
+#
+#- Let's enjoy the festival first.
+#	set {Story.explored_festival} = true
+#	aluca: We just arrived. I'd rather enjoy the festival for a little while.
+#	luna (upset): Fair enough! There are so many things to see!
+#	luna (neutral): But promise me we won't forget about the competition.
+#	aluca: No promises.
+#
+## Both branches continue here
+#
+#(A new wave of lanterns begins rising above the harbor)
+#
+#(For a brief moment, the entire waterfront seems to glow beneath the Jade Moon)
+#
+#luna (happy): Come on, Aluca! Our adventure is only beginning!
+#
+#aluca (happy): Then lead the way.
 
 [end_timeline]

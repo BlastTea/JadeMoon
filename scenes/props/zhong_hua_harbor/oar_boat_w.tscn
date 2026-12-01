@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dstlllo3rwo4q"]
+
+[ext_resource type="Texture2D" uid="uid://covt71fbbk8yx" path="res://assets/props/zhong_hua_harbor/oar_boat_w.png" id="1_n4h7n"]
+[ext_resource type="Script" uid="uid://c3vka8x8mp2uj" path="res://scripts/props/zhong_hua_harbor/oar_boat_w.gd" id="2_bdeh6"]
+
+[node name="OarBoatW" type="Sprite2D" unique_id=283707155]
+texture = ExtResource("1_n4h7n")
+script = ExtResource("2_bdeh6")
