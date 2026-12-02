@@ -18,6 +18,8 @@ UI_WINDOWED,Windowed,Mode Jendela
 UI_FULLSCREEN,Fullscreen,Layar Penuh
 UI_RESOLUTION,Resolution,Resolusi
 UI_VSYNC,Enable VSync,Aktifkan VSync
+UI_DISPLAY,Display,Layar
+UI_SCREEN,Screen %d,Layar %d
 ACT01_INTRO_01,Aluca! Look at all these beautiful lanterns!,Aluca! Lihat semua lentera yang indah ini!
 ACT01_INTRO_02,Zhong Hua Harbor looks wonderful during the festival.,Zhong Hua Harbor terlihat begitu indah selama festival.
 ACT01_INTRO_03,"Hey, look! There's mineral competition! What should we do?","Hei, lihat! Ada kompetisi mineral! Kita harus bagaimana?"

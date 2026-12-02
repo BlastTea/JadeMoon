@@ -13,6 +13,7 @@ var volume_levels: Dictionary = {
 	"SFX": 0.8
 }
 
+var display_index: int = 0
 var window_mode: String = "fullscreen"
 var resolution: Vector2i = Vector2i(1280, 720)
 var vsync_enabled: bool = true
@@ -61,7 +62,8 @@ func _ready() -> void:
 
 	vsync_enabled = bool(_config.get_value("video", "vsync", true))
 
-	_apply_video()
+	display_index = int(_config.get_value("video", "display_index", DisplayServer.get_primary_screen()))
+	_apply_display()
 
 # =================================================
 # LANGUAGE
@@ -159,6 +161,40 @@ func _apply_video() -> void:
 		DisplayServer.window_set_size(resolution)
 
 	DisplayServer.window_set_vsync_mode(DisplayServer.VSYNC_ENABLED if vsync_enabled else DisplayServer.VSYNC_DISABLED)
+
+func set_display(index: int) -> void:
+	if index < 0 or index >= DisplayServer.get_screen_count():
+		return
+
+	display_index = index
+	_apply_display()
+
+	_config.set_value("video", "display_index", display_index)
+	_queue_save()
+
+func _apply_display() -> void:
+	if OS.has_feature("mobile") or OS.has_feature("web"):
+		return
+
+	var screen_count := DisplayServer.get_screen_count()
+
+	if screen_count <= 0:
+		return
+
+	if display_index < 0 or display_index >= screen_count:
+		display_index = clampi(DisplayServer.get_primary_screen(), 0, screen_count - 1)
+
+	if DisplayServer.window_get_current_screen() != display_index:
+		DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_WINDOWED)
+		DisplayServer.window_set_current_screen(display_index)
+
+	_apply_video()
+
+	if window_mode == "windowed":
+		var usable_rect := DisplayServer.screen_get_usable_rect(display_index)
+		var window_size := DisplayServer.window_get_size()
+
+		DisplayServer.window_set_position(usable_rect.position + (usable_rect.size - window_size) / 2)
 
 # =================================================
 # SAVE SETTINGS

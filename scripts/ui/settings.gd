@@ -19,6 +19,7 @@ const RESOLUTIONS = [
 @onready var sfx_slider: HSlider = tabs.get_node("AudioPage/VBoxContainer/SFXSlider")
 
 # Video
+@onready var display_option: OptionButton = tabs.get_node("VideoPage/VBoxContainer/DisplayOption")
 @onready var display_mode_option: OptionButton = tabs.get_node("VideoPage/VBoxContainer/DisplayModeOption")
 @onready var resolution_option: OptionButton = tabs.get_node("VideoPage/VBoxContainer/ResolutionOption")
 @onready var vsync_check: CheckBox = tabs.get_node("VideoPage/VBoxContainer/VSyncCheck")
@@ -116,6 +117,33 @@ func _setup_video():
 
 	vsync_check.toggled.connect(_on_vsync_toggled)
 
+	_refresh_display_options()
+	display_option.item_selected.connect(_on_display_selected)
+
+func _refresh_display_options() -> void:
+	display_option.clear()
+
+	var screen_count := DisplayServer.get_screen_count()
+
+	for screen_index in range(screen_count):
+		var screen_size := DisplayServer.screen_get_size(screen_index)
+
+		var label := "%s (%d x %d)" % [
+			tr("UI_SCREEN") % (screen_index + 1),
+			screen_size.x,
+			screen_size.y
+		]
+
+		display_option.add_item(label, screen_index)
+
+	display_option.disabled = (screen_count <= 1 or OS.has_feature("mobile") or OS.has_feature("web"))
+
+	if screen_count > 0:
+		display_option.select(clampi(SettingsManager.display_index, 0, screen_count - 1))
+
+func _on_display_selected(index: int) -> void:
+	SettingsManager.set_display(display_option.get_item_id(index))
+
 func _on_display_mode_selected(index: int) -> void:
 	var mode := str(display_mode_option.get_item_metadata(index))
 
@@ -187,6 +215,8 @@ func _update_translations() -> void:
 
 	# Video Labels
 	var video_page := tabs.get_node("VideoPage/VBoxContainer")
+	video_page.get_node("DisplayLabel").text = tr("UI_DISPLAY")
+	_refresh_display_options()
 
 	video_page.get_node("DisplayModeLabel").text = tr("UI_DISPLAY_MODE")
 	video_page.get_node("ResolutionLabel").text = tr("UI_RESOLUTION")

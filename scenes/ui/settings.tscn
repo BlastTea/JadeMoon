@@ -81,6 +81,12 @@ metadata/_tab_index = 1
 layout_mode = 2
 theme_override_constants/separation = 16
 
+[node name="DisplayLabel" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/VideoPage/VBoxContainer" unique_id=2080338940]
+layout_mode = 2
+
+[node name="DisplayOption" type="OptionButton" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/VideoPage/VBoxContainer" unique_id=1284585120]
+layout_mode = 2
+
 [node name="DisplayModeLabel" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/TabContainer/VideoPage/VBoxContainer" unique_id=1067303622]
 layout_mode = 2
 
