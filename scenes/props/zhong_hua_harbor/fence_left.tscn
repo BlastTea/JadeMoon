@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://8p5vmru6r4c"]
+
+[ext_resource type="Texture2D" uid="uid://c76dsmynfjjaq" path="res://assets/props/zhong_hua_harbor/fence_left.png" id="1_anqni"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_anqni"]
+size = Vector2(38, 1)
+
+[node name="FenceLeft" type="StaticBody2D" unique_id=52566043]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1589703183]
+position = Vector2(0, -16)
+texture = ExtResource("1_anqni")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=8636679]
+position = Vector2(0, 0.5)
+shape = SubResource("RectangleShape2D_anqni")
+debug_color = Color(1, 0, 0, 0.41960785)

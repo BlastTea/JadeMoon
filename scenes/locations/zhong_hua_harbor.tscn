@@ -5,12 +5,12 @@
 [ext_resource type="AudioStream" uid="uid://c51qob01sskyx" path="res://assets/audio/bgm/lanterns_on_the_water.ogg" id="2_tg2qg"]
 [ext_resource type="PackedScene" uid="uid://diqwch1437h4c" path="res://scenes/props/zhong_hua_harbor/bun_merchant_stall.tscn" id="3_oght2"]
 [ext_resource type="PackedScene" uid="uid://ddnqud3jvupq7" path="res://scenes/props/zhong_hua_harbor/fabric_merchant_stall.tscn" id="4_qb05l"]
-[ext_resource type="Texture2D" uid="uid://cssbc5l73eqg" path="res://assets/props/zhong_hua_harbor/fence_plank_vertical.png" id="6_rvly1"]
+[ext_resource type="PackedScene" uid="uid://dnloycxtn7wwd" path="res://scenes/props/zhong_hua_harbor/fence_pole.tscn" id="5_0foby"]
+[ext_resource type="PackedScene" uid="uid://8p5vmru6r4c" path="res://scenes/props/zhong_hua_harbor/fence_left.tscn" id="5_mkv7d"]
 [ext_resource type="Texture2D" uid="uid://ikcx1hbpsiaj" path="res://assets/props/zhong_hua_harbor/pole_buffer.png" id="7_0foby"]
-[ext_resource type="Texture2D" uid="uid://835k1lktadg" path="res://assets/props/zhong_hua_harbor/fence_pole.png" id="7_a63le"]
+[ext_resource type="PackedScene" uid="uid://cqqj4m1t5nkrr" path="res://scenes/props/zhong_hua_harbor/fence_plank_vertical.tscn" id="7_lypsa"]
 [ext_resource type="PackedScene" uid="uid://xdjcwea3ys21" path="res://scenes/props/zhong_hua_harbor/notice_board.tscn" id="9_0foby"]
 [ext_resource type="PackedScene" uid="uid://dstlllo3rwo4q" path="res://scenes/props/zhong_hua_harbor/oar_boat_w.tscn" id="9_mkv7d"]
-[ext_resource type="Texture2D" uid="uid://c76dsmynfjjaq" path="res://assets/props/zhong_hua_harbor/fence_left.png" id="10_fence_left"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tg2qg"]
 texture = ExtResource("1_o63le")
@@ -303,16 +303,7 @@ physics_layer_0/collision_mask = 3
 sources/0 = SubResource("TileSetAtlasSource_tg2qg")
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1lses"]
-size = Vector2(32, 148)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_p1fbu"]
-size = Vector2(32, 148)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_4idt6"]
-size = Vector2(592, 32)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_kyd0r"]
-size = Vector2(592, 20)
+size = Vector2(16, 112)
 
 [node name="ZhongHuaHarbor" type="Node2D" unique_id=1516742797]
 
@@ -335,71 +326,44 @@ position = Vector2(264, 6)
 [node name="FabricMerchantStall" parent="Actors/Decorations" unique_id=1754660053 instance=ExtResource("4_qb05l")]
 position = Vector2(424, 7)
 
-[node name="FenceLeft5" type="Sprite2D" parent="Actors/Decorations" unique_id=642887828]
+[node name="FenceLeft5" parent="Actors/Decorations" unique_id=52566043 instance=ExtResource("5_mkv7d")]
+position = Vector2(161, 143)
+
+[node name="FenceLeft4" parent="Actors/Decorations" unique_id=10445889 instance=ExtResource("5_mkv7d")]
+position = Vector2(124, 143)
+
+[node name="FenceLeft3" parent="Actors/Decorations" unique_id=1107881301 instance=ExtResource("5_mkv7d")]
+position = Vector2(87, 143)
+
+[node name="FenceLeft2" parent="Actors/Decorations" unique_id=1595320055 instance=ExtResource("5_mkv7d")]
+position = Vector2(50, 143)
+
+[node name="FenceLeft" parent="Actors/Decorations" unique_id=1588338691 instance=ExtResource("5_mkv7d")]
+position = Vector2(13, 143)
+
+[node name="FencePlankVertical" parent="Actors/Decorations" unique_id=49352727 instance=ExtResource("7_lypsa")]
 z_index = 1
-position = Vector2(161, 127)
-texture = ExtResource("10_fence_left")
+position = Vector2(-10, 111)
 
-[node name="FenceLeft4" type="Sprite2D" parent="Actors/Decorations" unique_id=766916715]
+[node name="FencePlankVertical2" parent="Actors/Decorations" unique_id=1234841981 instance=ExtResource("7_lypsa")]
 z_index = 1
-position = Vector2(124, 127)
-texture = ExtResource("10_fence_left")
+position = Vector2(-10, 86)
 
-[node name="FenceLeft3" type="Sprite2D" parent="Actors/Decorations" unique_id=402059061]
+[node name="FencePlankVertical3" parent="Actors/Decorations" unique_id=364223625 instance=ExtResource("7_lypsa")]
 z_index = 1
-position = Vector2(87, 127)
-texture = ExtResource("10_fence_left")
+position = Vector2(-10, 61)
 
-[node name="FenceLeft2" type="Sprite2D" parent="Actors/Decorations" unique_id=1349704343]
-z_index = 1
-position = Vector2(50, 127)
-texture = ExtResource("10_fence_left")
+[node name="FencePole" parent="Actors/Decorations" unique_id=1901069728 instance=ExtResource("5_0foby")]
+position = Vector2(-10, 143)
 
-[node name="FenceLeft" type="Sprite2D" parent="Actors/Decorations" unique_id=501560771]
-z_index = 1
-position = Vector2(13, 127)
-texture = ExtResource("10_fence_left")
+[node name="FencePole2" parent="Actors/Decorations" unique_id=623384948 instance=ExtResource("5_0foby")]
+position = Vector2(-10, 118)
 
-[node name="FencePole" type="Sprite2D" parent="Actors/Decorations" unique_id=1057572154]
-z_index = 1
-position = Vector2(-10, 127)
-texture = ExtResource("7_a63le")
+[node name="FencePole3" parent="Actors/Decorations" unique_id=105654264 instance=ExtResource("5_0foby")]
+position = Vector2(-10, 93)
 
-[node name="FencePole2" type="Sprite2D" parent="Actors/Decorations" unique_id=728304429]
-position = Vector2(-10, 27)
-texture = ExtResource("7_a63le")
-
-[node name="FencePole3" type="Sprite2D" parent="Actors/Decorations" unique_id=150422850]
-position = Vector2(-10, 102)
-texture = ExtResource("7_a63le")
-
-[node name="FencePole4" type="Sprite2D" parent="Actors/Decorations" unique_id=2024464417]
-position = Vector2(-10, 77)
-texture = ExtResource("7_a63le")
-
-[node name="FencePole5" type="Sprite2D" parent="Actors/Decorations" unique_id=1497041151]
-position = Vector2(-10, 52)
-texture = ExtResource("7_a63le")
-
-[node name="FencePlankVertical" type="Sprite2D" parent="Actors/Decorations" unique_id=2140153074]
-z_index = 1
-position = Vector2(-10, 101)
-texture = ExtResource("6_rvly1")
-
-[node name="FencePlankVertical2" type="Sprite2D" parent="Actors/Decorations" unique_id=753380017]
-z_index = 1
-position = Vector2(-10, 76)
-texture = ExtResource("6_rvly1")
-
-[node name="FencePlankVertical3" type="Sprite2D" parent="Actors/Decorations" unique_id=122787884]
-z_index = 1
-position = Vector2(-10, 51)
-texture = ExtResource("6_rvly1")
-
-[node name="FencePlankVertical4" type="Sprite2D" parent="Actors/Decorations" unique_id=905127840]
-z_index = 1
-position = Vector2(-10, 26)
-texture = ExtResource("6_rvly1")
+[node name="FencePole4" parent="Actors/Decorations" unique_id=91578923 instance=ExtResource("5_0foby")]
+position = Vector2(-10, 68)
 
 [node name="PoleBuffer" type="Sprite2D" parent="Actors/Decorations" unique_id=997341018]
 position = Vector2(8, 157)
@@ -428,34 +392,13 @@ position = Vector2(257, 131)
 [node name="DefaultLuna" type="Marker2D" parent="SpawnPoints" unique_id=1185360321]
 position = Vector2(217, 131)
 
-[node name="WorldBounds" type="Node2D" parent="." unique_id=888038718]
+[node name="WorldBounds" type="Node2D" parent="." unique_id=41535713]
 
-[node name="LeftWall" type="StaticBody2D" parent="WorldBounds" unique_id=32914483]
+[node name="VerticalFence" type="StaticBody2D" parent="WorldBounds" unique_id=52010372]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="WorldBounds/LeftWall" unique_id=1048317364]
-position = Vector2(-17, 74)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WorldBounds/VerticalFence" unique_id=1134078789]
+position = Vector2(-10, 88)
 shape = SubResource("RectangleShape2D_1lses")
-debug_color = Color(1, 0, 0, 0.41960785)
-
-[node name="RightWall" type="StaticBody2D" parent="WorldBounds" unique_id=309537505]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="WorldBounds/RightWall" unique_id=1400252896]
-position = Vector2(697, 74)
-shape = SubResource("RectangleShape2D_p1fbu")
-debug_color = Color(1, 0, 0, 0.41960785)
-
-[node name="TopWall" type="StaticBody2D" parent="WorldBounds" unique_id=1453684220]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="WorldBounds/TopWall" unique_id=651968575]
-position = Vector2(280, 16)
-shape = SubResource("RectangleShape2D_4idt6")
-debug_color = Color(1, 0, 0, 0.41960785)
-
-[node name="BottomWall" type="StaticBody2D" parent="WorldBounds" unique_id=245656525]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="WorldBounds/BottomWall" unique_id=1679963182]
-position = Vector2(280, 153)
-shape = SubResource("RectangleShape2D_kyd0r")
 debug_color = Color(1, 0, 0, 0.41960785)
 
 [node name="Music" type="AudioStreamPlayer2D" parent="." unique_id=193010863]

@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cqqj4m1t5nkrr"]
+
+[ext_resource type="Texture2D" uid="uid://cssbc5l73eqg" path="res://assets/props/zhong_hua_harbor/fence_plank_vertical.png" id="1_rpxjk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1lses"]
+size = Vector2(16, 20)
+
+[node name="FencePlankVertical" type="StaticBody2D" unique_id=49352727]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=66006813]
+position = Vector2(0, -10)
+texture = ExtResource("1_rpxjk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1808447204]
+position = Vector2(0, -10)
+shape = SubResource("RectangleShape2D_1lses")
+debug_color = Color(1, 0, 0, 0.41960785)
