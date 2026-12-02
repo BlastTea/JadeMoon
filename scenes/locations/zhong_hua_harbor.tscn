@@ -384,6 +384,9 @@ position = Vector2(289, 145)
 [node name="Default" type="Marker2D" parent="SpawnPoints" unique_id=229767970]
 position = Vector2(257, 131)
 
+[node name="DefaultLuna" type="Marker2D" parent="SpawnPoints" unique_id=1185360321]
+position = Vector2(217, 131)
+
 [node name="WorldBounds" type="Node2D" parent="." unique_id=888038718]
 
 [node name="LeftWall" type="StaticBody2D" parent="WorldBounds" unique_id=32914483]
