@@ -1,12 +1,54 @@
 join aluca (neutral) left
 join luna (neutral) right
 
-luna: Wait... The Jade Moon Mineral Competition?
+if {Story.festival_intro_seen}:
+	luna: Here it is. The Jade Moon Mineral Competition!
+	aluca: Let's see exactly what Yin Hua was inviting us into.
+	luna (neutral): Mineral identification... and an explanation of your findings. She wasn't exaggerating.
+else:
+	luna: Wait... The Jade Moon Mineral Competition?
+	aluca: Mineral competition?
+	luna (neutral): It says participants have to identify minerals and explain how they reached their answers.
+	aluca: Let's read the rest before you decide I'm entering.
 
-aluca: Mineral competition?
+(Aluca and Luna lean closer to read the smaller writing beneath the competition title)
 
-luna (happy): It says the winner will receive a valuable prize!
+aluca (neutral): Each participant will examine the specimens provided by the organizers. Answers must include the observations used to identify them.
+luna: So guessing the name isn't enough?
+aluca: Apparently not. They want to know why you think it's the right answer.
+luna (neutral): Color, shape... do those count as observations?
+aluca: They might. But I suspect there's more to it than that.
 
-aluca: You seem especially interested int the word "prize".
+(Luna follows the next few lines with her finger and suddenly stops at the prize listing)
 
-luna: Of course! But the competition sounds fun too!
+luna (happy): Aluca. Look at the reward!
+aluca: I haven't finished reading the rules.
+luna: Bao and Tianbi... that much?! And there's a rare mineral specimen for the winner too!
+aluca (neutral): Let me see that.
+luna: That could pay for so many meals! And rooms! We could stop counting every coin before ordering dinner!
+aluca: You're already spending money we haven't won.
+luna (happy): I'm appreciating the possibilities!
+aluca: And the rare stone?
+luna: We could keep it! Imagine having something like that to remember the festival by.
+aluca: If it really is that rare, the people entering will probably know exactly what they're doing.
+luna (neutral): Which is why we should learn before the competition starts.
+
+(They read the remaining entry conditions and the instructions for participants)
+
+aluca (neutral): There's more to this than I thought. I don't even know how to describe half the things they'd expect us to notice.
+luna: Then we find someone who does. We don't have to figure it all out on our own.
+if {Story.festival_intro_seen}:
+	luna (happy): Yixiao, right? The researcher at Levant Akademiya.
+	aluca: That's who Yin Hua mentioned. But she never told us how to get there, or where to find Yixiao once we arrive.
+	luna (neutral): She's waiting nearby. Let's go back and ask her.
+	aluca: Alright. Directions first. Then we can worry about telling one mineral from another.
+	luna (happy): And then the Bao, the Tianbi, and the rare stone!
+	aluca: One step at a time, Luna.
+else:
+	luna (happy): Let's ask someone at the festival. There must be a person who knows about minerals.
+	aluca: Someone willing to teach a complete beginner, preferably.
+	luna: We'll start by finding out who to ask!
+
+set {Story.visited_competition} = true
+leave --All--
+[end_timeline]

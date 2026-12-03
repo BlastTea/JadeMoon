@@ -1,0 +1,59 @@
+# Arrival at Zhong Hua Harbor
+
+(The boat settles against the pier. Water laps softly beneath the wooden planks, and warm light spills from the cabin windows)
+
+join aluca (neutral) left
+join luna (happy) right
+
+luna: Solid ground! I was beginning to think the whole world moved up and down.
+
+aluca: Give it a moment. Your legs haven't noticed we've stopped.
+
+luna (upset): They could have noticed a little sooner.
+
+aluca (happy): Careful. The pier is less forgiving than the deck.
+
+# First impressions
+
+(A cool breeze carries the smell of salt and cooking food. Somewhere beyond the pier, music mingles with the voices of the festival crowd)
+
+aluca (neutral): So this is Zhong Hua Harbor.
+
+luna (happy): Look at the lanterns! Even the water's glowing.
+
+aluca: I thought we'd be arriving after everyone had gone to sleep.
+
+luna: During the Jade Moon Festival? Not a chance!
+
+luna (neutral): We should take a look around. There's still so much going on!
+
+aluca: We should find somewhere to stay before we get distracted.
+
+luna (upset): Somewhere to stay? Aluca, we only just got here!
+
+aluca: I said find an inn. I didn't say we had to go to bed.
+
+luna (happy): Oh! Then let's find one that serves dinner.
+
+aluca (happy): That was a remarkably quick compromise.
+
+luna: I can be very reasonable when there's food involved.
+
+# Head into the harbor
+
+(A brief cheer rises farther along the waterfront. Luna turns toward the lantern-lit walkway)
+
+luna: Hear that? Come on, we're missing everything!
+
+aluca (neutral): This pier leads straight into town. Let's start there.
+
+luna (neutral): All right. I'll stay close.
+
+aluca: And watch your step. The water's right beside us.
+
+luna (happy): Then you watch the water, and I'll watch the lanterns.
+
+aluca (happy): Fair enough. Let's go.
+
+leave --All--
+[end_timeline]

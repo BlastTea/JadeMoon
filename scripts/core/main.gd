@@ -20,7 +20,7 @@ func _start_game() -> void:
 	if not change_location(starting_location):
 		return
 	_set_party_movement(false)
-	Dialogic.start("res://dialogic/timelines/act_01/festival_intro.dtl")
+	Dialogic.start("res://dialogic/timelines/act_01/we_have_just_arrived.dtl")
 
 func change_location(scene: PackedScene, spawn_name: StringName = &"Default") -> bool:
 	if scene == null:

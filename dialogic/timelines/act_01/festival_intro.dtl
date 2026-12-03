@@ -1,88 +1,56 @@
-# Opening naration
-(The night sky stretches above Zhong Hua Harbor, where hundreds of lanterns illuminate the waterfront)
-(A gentle breeze carries the scent of blossoms and the distant sounds of the festival)
-
-join luna right
-
-luna (happy): Aluca! Look at all these beautiful lanterns!
-
+# The waterfront festival
 join aluca (neutral) left
+join luna (happy) right
 
-aluca: It's hard to tell where the stars end and the lanterns begin.
+luna: Now this feels like a festival! There are people everywhere.
+aluca: Try not to disappear into the crowd before we've worked out where we're going.
+luna: Me? You're the one who stopped to look at every stall.
 
-luna: Hehe! That's what makes this festival so special!
+(Footsteps approach along the boardwalk on the right)
+leave --All--
+do Main.current_location.bring_yin_hua()
 
-luna (neutral): They say if you make a wish beneath the Jade Moon, the moon will remember it.
+# Yin Hua joins them after reaching the pier
+join aluca (neutral) left
+join luna (neutral) center
+join yin_hua (neutral) right
 
-aluca: And does the moon grant those wishes?
+yin_hua: Good evening. Is this your first visit to Zhong Hua Harbor?
+aluca: Is it that obvious?
+yin_hua (happy): Most locals manage to get past the stalls before stopping to admire the festival.
+luna (happy): See? You're not the only one who noticed!
+aluca: I'm Aluca. And this is Luna.
+yin_hua (neutral): Yin Hua. I work as a legal advisor here. Welcome to the Jade Moon Festival.
 
-luna: Who knows? Maybe it just keeps them safe until we're ready.
+luna: Are you taking part in the festivities too?
+yin_hua: In a way. I was hoping to find a few more participants for the Jade Moon Mineral Competition.
+yin_hua (happy): Would either of you be interested?
+aluca (neutral): A mineral competition? We're travelers. I don't think we're the people you're looking for.
+luna (neutral): What do the participants have to do?
+yin_hua (neutral): Identify minerals and gemstones, then explain the observations behind their answers.
+aluca: That sounds like something for a researcher.
+luna (happy): You've picked up interesting stones on our travels before!
+aluca: Noticing a stone and knowing what it is are two very different things.
 
-aluca (neutral): That's a rather convenient answer.
+yin_hua: You don't need to be an expert to enter. Though a little preparation would certainly help.
+aluca: I think we'll leave it to the people who know what they're doing.
+yin_hua (happy): A pity. The winner's reward is valuable enough to make a long journey considerably more comfortable.
+aluca: ...How valuable?
+luna (happy): Oh, now you're interested!
+aluca: I'm asking a perfectly reasonable question.
+yin_hua: The full announcement is on the notice board farther up the harbor. You can judge for yourself.
 
-luna: Hey! Some things are better left a mystery!
+aluca (neutral): Even if we entered, I'd need someone who could teach me where to start.
+yin_hua (neutral): Then you might want to speak with Yixiao, a researcher at Levant Akademiya.
+luna (neutral): Would she help us?
+yin_hua: She knows far more about minerals than I do. I can point you in her direction once you've read the rules.
+aluca: Alright. We'll take a closer look. I'm not promising we'll win anything.
+yin_hua (happy): Looking is a good place to begin.
+luna (happy): Come on, Aluca! Let's find that notice board!
+aluca (happy): And read the rules before you start planning how to spend the prize.
+luna: I haven't planned all of it yet!
+yin_hua (neutral): I'll wait just over there while you read it. Come back if you'd like to know more about Levant Akademiya.
 
-# Festival atmosphere
-
-(The harbor is filled with merchants, travelers, and families celebrating beneath the moonlight)
-
-(Warm lights ripple across the water as another lantern rises into the sky)
-
-luna (happy): Look at those stalls! There must be something interesting around here.
-
-aluca (upset): As long as we don't end up spending all our money.
-
-luna (upset): You worry too much, Aluca!
-
-aluca (neutral): Someone has to.
-
-# Introducing the competition
-#
-#luna: Oh? What's that crowd gathered around?
-#
-#aluca: Looks like some kind of announcement.
-#
-#luna: Wait... The Jade Moon Mineral Competition?
-#
-#aluca: Mineral competition?
-#
-#luna (happy): It says the winner will receive a valuable prize!
-#
-#aluca: You seem especially interested in the word "prize".
-#
-#luna: Of course! But the competition sounds fun too!
-#
-#aluca: I barely know the difference between a precious gemstone and an ordinary rock.
-#
-#luna: Then perhaps this is your chance to learn!
-#
-#aluca: You make everything so simple.
-#
-## First player choice
-#
-#luna (neutral): So, what do you think we should do?
-#
-#- Let's take a closer look at the competition.
-#	set {Story.visited_competition} = true
-#	aluca: Alright. Let's see what this competition is about.
-#	luna (happy): That's the spirit!
-#	luna (neutral): Maybe we'll discover something extraordinary!
-#
-#- Let's enjoy the festival first.
-#	set {Story.explored_festival} = true
-#	aluca: We just arrived. I'd rather enjoy the festival for a little while.
-#	luna (upset): Fair enough! There are so many things to see!
-#	luna (neutral): But promise me we won't forget about the competition.
-#	aluca: No promises.
-#
-## Both branches continue here
-#
-#(A new wave of lanterns begins rising above the harbor)
-#
-#(For a brief moment, the entire waterfront seems to glow beneath the Jade Moon)
-#
-#luna (happy): Come on, Aluca! Our adventure is only beginning!
-#
-#aluca (happy): Then lead the way.
-
+set {Story.festival_intro_seen} = true
+leave --All--
 [end_timeline]
