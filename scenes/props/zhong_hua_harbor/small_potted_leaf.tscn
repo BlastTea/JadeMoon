@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://mrm8rta0k5ad"]
+
+[ext_resource type="Texture2D" uid="uid://cwmc7yec6gkld" path="res://assets/props/zhong_hua_harbor/small_potted_leaf.png" id="1_ia0ek"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_1lses"]
+radius = 24.0
+height = 56.0
+
+[node name="SmallPottedLeaf" type="StaticBody2D" unique_id=1097011671]
+scale = Vector2(0.5, 0.5)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=532330377]
+texture = ExtResource("1_ia0ek")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=12875696]
+position = Vector2(0, -1)
+shape = SubResource("CapsuleShape2D_1lses")
+debug_color = Color(1, 0, 0, 0.41960785)
