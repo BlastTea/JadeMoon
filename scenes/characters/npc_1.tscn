@@ -1,0 +1,91 @@
+[gd_scene format=3 uid="uid://b48qli4d4n7hu"]
+
+[ext_resource type="Texture2D" uid="uid://c36ls81vn0t8b" path="res://assets/characters/npc_1/sprites/idle/idle_e.png" id="1_oh642"]
+[ext_resource type="Texture2D" uid="uid://gcetyss5ph6c" path="res://assets/characters/npc_1/sprites/idle/idle_n.png" id="2_c4use"]
+[ext_resource type="Texture2D" uid="uid://0bgc1v43p51" path="res://assets/characters/npc_1/sprites/idle/idle_ne.png" id="3_v3848"]
+[ext_resource type="Texture2D" uid="uid://deu6penaggoa8" path="res://assets/characters/npc_1/sprites/idle/idle_nw.png" id="4_p4cwj"]
+[ext_resource type="Texture2D" uid="uid://bl7rhl2fq73m4" path="res://assets/characters/npc_1/sprites/idle/idle_s.png" id="5_qegcd"]
+[ext_resource type="Texture2D" uid="uid://c40wktncxj3bt" path="res://assets/characters/npc_1/sprites/idle/idle_se.png" id="6_266dx"]
+[ext_resource type="Texture2D" uid="uid://bir134ymvveqq" path="res://assets/characters/npc_1/sprites/idle/idle_sw.png" id="7_uhgm8"]
+[ext_resource type="Texture2D" uid="uid://buif3kfmrv0i8" path="res://assets/characters/npc_1/sprites/idle/idle_w.png" id="8_20idt"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1lses"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_oh642")
+}],
+"loop": 1,
+"name": &"idle_e",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_c4use")
+}],
+"loop": 1,
+"name": &"idle_n",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_v3848")
+}],
+"loop": 1,
+"name": &"idle_ne",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_p4cwj")
+}],
+"loop": 1,
+"name": &"idle_nw",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_qegcd")
+}],
+"loop": 1,
+"name": &"idle_s",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_266dx")
+}],
+"loop": 1,
+"name": &"idle_se",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_uhgm8")
+}],
+"loop": 1,
+"name": &"idle_sw",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_20idt")
+}],
+"loop": 1,
+"name": &"idle_w",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1lses"]
+size = Vector2(21, 5)
+
+[node name="Npc1" type="CharacterBody2D" unique_id=2017727204]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=410733448]
+position = Vector2(0, -30)
+sprite_frames = SubResource("SpriteFrames_1lses")
+animation = &"idle_s"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=865790766]
+position = Vector2(-0.5, 0.5)
+shape = SubResource("RectangleShape2D_1lses")
