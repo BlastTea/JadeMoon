@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://lsgfi2d2xaji"]
+
+[ext_resource type="Texture2D" uid="uid://b4srt0lf211pp" path="res://assets/props/zhong_hua_harbor/wooden_mooring_post.png" id="1_i8yny"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1lses"]
+size = Vector2(11, 6)
+
+[node name="WoodenMooringPost" type="StaticBody2D" unique_id=1372513840]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1737071746]
+position = Vector2(0, -18)
+texture = ExtResource("1_i8yny")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=678166484]
+position = Vector2(0.5, -2)
+shape = SubResource("RectangleShape2D_1lses")
+debug_color = Color(1, 0, 0, 0.41960785)

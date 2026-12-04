@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bwi45v22e1plo"]
+
+[ext_resource type="Texture2D" uid="uid://bux8j4jc4cm4" path="res://assets/props/zhong_hua_harbor/sail_boat_w.png" id="1_cvs6f"]
+[ext_resource type="Script" uid="uid://c3vka8x8mp2uj" path="res://scripts/props/zhong_hua_harbor/waving_on_water.gd" id="2_842yj"]
+
+[node name="SailBoatW" type="Sprite2D" unique_id=1681487790]
+texture = ExtResource("1_cvs6f")
+script = ExtResource("2_842yj")

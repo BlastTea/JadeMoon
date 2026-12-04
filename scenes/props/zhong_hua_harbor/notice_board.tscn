@@ -4,7 +4,7 @@
 [ext_resource type="Script" uid="uid://dpxusq0bh3cwx" path="res://scripts/props/zhong_hua_harbor/notice_board.gd" id="1_ptnuc"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1lses"]
-size = Vector2(64, 84)
+size = Vector2(56, 6)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_p1fbu"]
 size = Vector2(112, 64)
@@ -13,10 +13,11 @@ size = Vector2(112, 64)
 script = ExtResource("1_ptnuc")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1560214375]
+position = Vector2(0, -38)
 texture = ExtResource("1_22y4g")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=895568096]
-position = Vector2(-4, -1)
+position = Vector2(-4, -3)
 shape = SubResource("RectangleShape2D_1lses")
 debug_color = Color(1, 0, 0, 0.41960785)
 
@@ -25,15 +26,14 @@ collision_layer = 0
 collision_mask = 3
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="InteractionArea" unique_id=365284189]
-position = Vector2(-4, 56)
+position = Vector2(-4, 26)
 shape = SubResource("RectangleShape2D_p1fbu")
 
 [node name="InteractionPrompt" type="Label" parent="." unique_id=131236584]
-visible = false
 z_index = 10
 offset_left = -12.0
-offset_top = -64.0
+offset_top = -101.0
 offset_right = 6.0
-offset_bottom = -44.0
+offset_bottom = -81.0
 theme_override_font_sizes/font_size = 14
 text = "[E]"

@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://ctuxcappskj2v"]
+
+[ext_resource type="Texture2D" uid="uid://d25k2x8312ddf" path="res://assets/props/zhong_hua_harbor/wooden_barrel.png" id="1_3c12k"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1lses"]
+size = Vector2(36, 17)
+
+[node name="WoodenBarrel" type="StaticBody2D" unique_id=1048209093]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=100995456]
+position = Vector2(0, -23)
+texture = ExtResource("1_3c12k")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=29467802]
+position = Vector2(0, -3.5)
+shape = SubResource("RectangleShape2D_1lses")
+debug_color = Color(1, 0, 0, 0.41960785)

@@ -3,14 +3,15 @@
 [ext_resource type="Texture2D" uid="uid://b7emhjl6il400" path="res://assets/props/zhong_hua_harbor/bun_merchant_stall.png" id="1_euy3t"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1lses"]
-size = Vector2(121, 56)
+size = Vector2(121, 52)
 
 [node name="BunMerchantStall" type="StaticBody2D" unique_id=448673112]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=9029995]
+position = Vector2(0, -58)
 texture = ExtResource("1_euy3t")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2128310724]
-position = Vector2(-0.5, 30)
+position = Vector2(-0.5, -26)
 shape = SubResource("RectangleShape2D_1lses")
 debug_color = Color(1, 0, 0, 0.41960785)

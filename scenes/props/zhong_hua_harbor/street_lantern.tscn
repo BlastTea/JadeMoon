@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://ebscibhtt1k8"]
+
+[ext_resource type="Texture2D" uid="uid://mywemcog1s38" path="res://assets/props/zhong_hua_harbor/street_lantern.png" id="1_72f6c"]
+[ext_resource type="Script" uid="uid://c73o7oa4qkh4y" path="res://scripts/props/zhong_hua_harbor/street_lantern.gd" id="1_hw2k8"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_72f6c"]
+blend_mode = 1
+
+[sub_resource type="Gradient" id="Gradient_hw2k8"]
+colors = PackedColorArray(1, 1, 1, 0.49803922, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_72f6c"]
+gradient = SubResource("Gradient_hw2k8")
+width = 40
+height = 40
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1lses"]
+size = Vector2(25, 5)
+
+[node name="StreetLantern" type="StaticBody2D" unique_id=615774913]
+script = ExtResource("1_hw2k8")
+
+[node name="Glow" type="Sprite2D" parent="." unique_id=1812213585]
+modulate = Color(1, 0.74509805, 0.4509804, 1)
+material = SubResource("CanvasItemMaterial_72f6c")
+position = Vector2(0, -84)
+texture = SubResource("GradientTexture2D_72f6c")
+
+[node name="StreetLanternSprite" type="Sprite2D" parent="." unique_id=1124199958]
+position = Vector2(0, -52)
+texture = ExtResource("1_72f6c")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=12923456]
+position = Vector2(0.5, -2.5)
+shape = SubResource("RectangleShape2D_1lses")
+debug_color = Color(1, 0, 0, 0.41960785)

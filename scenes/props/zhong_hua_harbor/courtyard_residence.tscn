@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://d3h8b68h0y43y"]
+
+[ext_resource type="Texture2D" uid="uid://qbrhk1vv8bji" path="res://assets/props/zhong_hua_harbor/courtyard_residence.png" id="1_u1n0f"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1lses"]
+size = Vector2(193, 35)
+
+[node name="CourtyardResidence" type="StaticBody2D" unique_id=1824967970]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1035299526]
+position = Vector2(0, -105)
+texture = ExtResource("1_u1n0f")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=342267144]
+position = Vector2(-0.5, -17.5)
+shape = SubResource("RectangleShape2D_1lses")
+debug_color = Color(1, 0, 0, 0.41960785)

@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://csq4c3lm5j63d"]
+
+[ext_resource type="Texture2D" uid="uid://55j1pkjnl5em" path="res://assets/props/zhong_hua_harbor/two_storey_house.png" id="1_66u5q"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_66u5q"]
+size = Vector2(188, 35)
+
+[node name="TwoStoreyHouse" type="StaticBody2D" unique_id=530412506]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2141226965]
+position = Vector2(0, -105)
+texture = ExtResource("1_66u5q")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1786913641]
+position = Vector2(0, -17.5)
+shape = SubResource("RectangleShape2D_66u5q")
+debug_color = Color(1, 0, 0, 0.41960785)
