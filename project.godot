@@ -54,8 +54,8 @@ variables={
 "explored_festival": false,
 "festival_intro_seen": false,
 "met_zephyr_at_library": false,
-"rested_at_harbor_inn": false,
 "visited_competition": false,
+"rested_at_harbor_inn": false,
 "visited_yixiao_at_library": false
 }
 }

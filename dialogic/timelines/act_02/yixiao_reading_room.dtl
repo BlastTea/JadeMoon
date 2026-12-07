@@ -9,15 +9,10 @@ luna: We're entering the mineral competition back at the harbor. We were hoping 
 yixiao: I can't. Please ask someone else.
 aluca: Yin Hua said you knew more about minerals than anyone she could think of.
 yixiao: Then she hasn't heard what happened. Sit down. It might take a while.
-yixiao: I study economics and mineral science in Zhong Hua. Master Gyou-Li was one of the teachers I looked up to most.
-yixiao: He offered to work with me on my rare-jade project in the Chasm. If we succeeded, we would split the proceeds from selling it.
-yixiao: I mostly wanted the chance to learn from him. After several unsuccessful visits, I found a stone that looked exactly like the jade we were searching for.
-yixiao: We both examined it and agreed to take it to an exhibition to sell. But it didn't sell. The jade turned out to be fake.
-yixiao: Afterward, he stopped the project, and I never saw him again. I felt as though I'd ruined everything.
-yixiao: I've been coming back to this library to study, even though my exchange here is over. But every time I pick up a sample, I'm afraid I'll make the same mistake.
-luna: What if we practice together? We can start with a few ordinary stones.
-aluca: The competition can wait. You can decide after we've practiced.
-yixiao: Let me think about it. Leave the book here, would you? I'd like to finish this page.
+yixiao: Master Gyou-Li and I took a stone to an exhibition. We were certain it was rare jade. It turned out to be a fake.
+yixiao: After that, he dropped the project. I've been reading everything I can find, but every time I pick up a sample I think about getting it wrong again.
+luna: How about we train together?
+yixiao: Bring me a genuine jade sample from the Chasm. I'll show you what I overlooked back then.
 
 set {Story.visited_yixiao_at_library} = true
 leave --All--

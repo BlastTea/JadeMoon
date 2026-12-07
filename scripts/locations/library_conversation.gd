@@ -17,11 +17,20 @@ func _unhandled_input(event: InputEvent) -> void:
 		Dialogic.start(timeline_path)
 
 
+
 func _can_interact() -> bool:
 	if Dialogic.current_timeline != null:
 		return false
+
 	for body in get_overlapping_bodies():
 		if body is AlucaPlayer and body.movement_enabled:
-			return ((required_story_flag.is_empty() or Dialogic.VAR.get_variable(required_story_flag, false))
-				and not Dialogic.VAR.get_variable(completed_story_flag, false))
+			var story_requirement_met: bool = (
+				required_story_flag.is_empty()
+				or Dialogic.VAR.get_variable(required_story_flag, false)
+			)
+			var story_not_completed: bool = (
+				not Dialogic.VAR.get_variable(completed_story_flag, false)
+			)
+			return story_requirement_met and story_not_completed
+
 	return false

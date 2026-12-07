@@ -459,7 +459,7 @@ position = Vector2(304, 212)
 collision_layer = 0
 collision_mask = 2
 script = ExtResource("conversation")
-timeline_path = "res://dialogic/timelines/act_02/yixiao_reading_room.dtl"
+timeline_path = "uid://b15eghq0r1hmq"
 required_story_flag = "Story.met_zephyr_at_library"
 completed_story_flag = "Story.visited_yixiao_at_library"
 

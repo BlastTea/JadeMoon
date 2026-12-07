@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://fmtgk886owd1"]
+
+[ext_resource type="Texture2D" uid="uid://bmiub1jir7isg" path="res://assets/props/Chasm/workbench/Jade_Moon_Chasm_Mining_Workbench_South.png" id="1_3q8yp"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bxm7v"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_3q8yp")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7hg8k"]
+size = Vector2(85.75, 45)
+
+[node name="Batu Giok 1" type="StaticBody2D" unique_id=1364432525]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=698690517]
+position = Vector2(52.666668, 41.875008)
+scale = Vector2(0.9916666, 0.861328)
+sprite_frames = SubResource("SpriteFrames_bxm7v")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=595150300]
+position = Vector2(56.125, 50.5)
+shape = SubResource("RectangleShape2D_7hg8k")
+debug_color = Color(1, 0.003921569, 0, 0.41960785)
