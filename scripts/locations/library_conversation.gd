@@ -22,5 +22,6 @@ func _can_interact() -> bool:
 		return false
 	for body in get_overlapping_bodies():
 		if body is AlucaPlayer and body.movement_enabled:
-			return (required_story_flag.is_empty() or Dialogic.VAR.get_variable(required_story_flag, false)) +				and not Dialogic.VAR.get_variable(completed_story_flag, false)
+			return ((required_story_flag.is_empty() or Dialogic.VAR.get_variable(required_story_flag, false))
+				and not Dialogic.VAR.get_variable(completed_story_flag, false))
 	return false
