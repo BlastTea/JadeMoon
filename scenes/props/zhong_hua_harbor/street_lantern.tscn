@@ -5,6 +5,7 @@
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_72f6c"]
 blend_mode = 1
+light_mode = 1
 
 [sub_resource type="Gradient" id="Gradient_hw2k8"]
 colors = PackedColorArray(1, 1, 1, 0.49803922, 1, 1, 1, 0)
@@ -19,6 +20,18 @@ fill_to = Vector2(1, 0.5)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1lses"]
 size = Vector2(25, 5)
+
+[sub_resource type="Gradient" id="Gradient_yofdr"]
+offsets = PackedFloat32Array(0, 0.3404908, 0.66564417, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0.8, 0.8, 0.8, 1, 0.23137255, 0.23137255, 0.23137255, 1, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_hw2k8"]
+gradient = SubResource("Gradient_yofdr")
+width = 256
+height = 256
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
 
 [node name="StreetLantern" type="StaticBody2D" unique_id=615774913]
 script = ExtResource("1_hw2k8")
@@ -37,3 +50,9 @@ texture = ExtResource("1_72f6c")
 position = Vector2(0.5, -2.5)
 shape = SubResource("RectangleShape2D_1lses")
 debug_color = Color(1, 0, 0, 0.41960785)
+
+[node name="LanternLight" type="PointLight2D" parent="." unique_id=205185571]
+color = Color(1, 0.8039216, 0.52156866, 1)
+energy = 0.85
+texture = SubResource("GradientTexture2D_hw2k8")
+texture_scale = 1.2
