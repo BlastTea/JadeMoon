@@ -22,8 +22,23 @@ Dialogic="*uid://ds2q0uclmolvu"
 
 [dialogic]
 
-directories/dch_directory={}
-directories/dtl_directory={}
+directories/dch_directory={
+"aluca": "res://dialogic/characters/aluca.dch",
+"gyou_li": "res://dialogic/characters/gyou_li.dch",
+"luna": "res://dialogic/characters/luna.dch",
+"yin_hua": "res://dialogic/characters/yin_hua.dch",
+"yixiao": "res://dialogic/characters/yixiao.dch",
+"zenith": "res://dialogic/characters/zenith.dch",
+"zephyr": "res://dialogic/characters/zephyr.dch"
+}
+directories/dtl_directory={
+"competition_notice": "res://dialogic/timelines/act_01/competition_notice.dtl",
+"festival_intro": "res://dialogic/timelines/act_01/festival_intro.dtl",
+"library_zephyr": "res://dialogic/timelines/act_02/library_zephyr.dtl",
+"we_have_just_arrived": "res://dialogic/timelines/act_01/we_have_just_arrived.dtl",
+"yixiao_reading_room": "res://dialogic/timelines/act_02/yixiao_reading_room.dtl",
+"yin_hua_directions": "res://dialogic/timelines/act_01/yin_hua_directions.dtl"
+}
 layout/style_directory={
 "": "res://dialogic/styles/default_style.tres",
 "default_style": "res://dialogic/styles/default_style.tres"
@@ -36,6 +51,8 @@ variables={
 "asked_levant_directions": false,
 "explored_festival": false,
 "festival_intro_seen": false,
+"met_zephyr_at_library": false,
+"visited_yixiao_at_library": false,
 "visited_competition": false
 }
 }
@@ -88,6 +105,10 @@ window/size/viewport_width=1280
 window/size/viewport_height=720
 window/size/mode=3
 window/stretch/mode="canvas_items"
+
+[dotnet]
+
+project/assembly_name="JadeMoon"
 
 [editor_plugins]
 

@@ -26,6 +26,8 @@
 [ext_resource type="PackedScene" uid="uid://7v3fmqsyf4fc" path="res://scenes/characters/npc_4.tscn" id="23_x7vgq"]
 [ext_resource type="PackedScene" uid="uid://ddufisaopivsx" path="res://scenes/characters/npc_5.tscn" id="25_aui88"]
 
+[ext_resource type="Script" path="res://scripts/locations/location_exit.gd" id="Script_levant_departure"]
+
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tg2qg"]
 texture = ExtResource("1_o63le")
 texture_region_size = Vector2i(32, 32)
@@ -1398,6 +1400,9 @@ size = Vector2(6, 744)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1lses"]
 size = Vector2(96, 20)
 
+[sub_resource type="RectangleShape2D" id="Shape_levant_departure"]
+size = Vector2(38, 13)
+
 [node name="ZhongHuaHarbor" type="Node2D" unique_id=1516742797]
 script = ExtResource("13_festival")
 
@@ -1545,6 +1550,29 @@ position = Vector2(32, -296)
 
 [node name="YinHuaWaiting" type="Marker2D" parent="FestivalIntroPoints" unique_id=1473744035]
 position = Vector2(64, -285)
+
+[node name="LevantDeparture" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("Script_levant_departure")
+destination_path = "res://scenes/locations/levant_city.tscn"
+required_story_flag = "Story.asked_levant_directions"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LevantDeparture"]
+position = Vector2(61, -20)
+shape = SubResource("Shape_levant_departure")
+
+[node name="InteractionPrompt" type="Label" parent="LevantDeparture"]
+visible = false
+z_index = 10
+offset_left = 49.0
+offset_top = -88.0
+offset_right = 73.0
+offset_bottom = -68.0
+mouse_filter = 2
+theme_override_font_sizes/font_size = 14
+text = "[E]"
+horizontal_alignment = 1
 
 [node name="NightTint" type="CanvasModulate" parent="." unique_id=1421933207]
 color = Color(0.41960785, 0.46666667, 0.5882353, 1)
