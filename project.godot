@@ -27,6 +27,7 @@ directories/dch_directory={
 "gilang": "res://dialogic/characters/gilang.dch",
 "gyou_li": "res://dialogic/characters/gyou_li.dch",
 "luna": "res://dialogic/characters/luna.dch",
+"mine_guard": "res://dialogic/characters/mine_guard.dch",
 "yin_hua": "res://dialogic/characters/yin_hua.dch",
 "yixiao": "res://dialogic/characters/yixiao.dch",
 "zenith": "res://dialogic/characters/zenith.dch",
@@ -42,6 +43,7 @@ directories/dtl_directory={
 "nusantara_merchant": "res://dialogic/timelines/act_02/nusantara_merchant.dtl",
 "we_have_just_arrived": "res://dialogic/timelines/act_01/we_have_just_arrived.dtl",
 "yin_hua_directions": "res://dialogic/timelines/act_01/yin_hua_directions.dtl",
+"yixiao_finale": "res://dialogic/timelines/act_02/yixiao_finale.dtl",
 "yixiao_reading_room": "res://dialogic/timelines/act_02/yixiao_reading_room.dtl"
 }
 layout/style_directory={
@@ -109,6 +111,7 @@ audio/channel_defaults={
 text/absolute_autopauses=false
 text/autocolor_names=false
 animations/join_default="Fade In Up"
+extensions_folder="res://addons/dialogic_additions"
 
 [display]
 

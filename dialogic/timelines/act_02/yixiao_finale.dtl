@@ -1,0 +1,49 @@
+join aluca (neutral) left
+join luna (neutral) center
+join yixiao (neutral) right
+
+aluca: Ini giok dari Chasm. Gilang membantu kami mendapatkannya.
+yixiao: Dulu Master Gyou-Li mengajakku meneliti giok langka dari tambang itu. Kami nyaris menyerah sampai aku menemukan batu yang tampak persis seperti giok.
+yixiao: Kami terlalu cepat membawanya ke pameran. Batu itu ternyata palsu. Master Gyou-Li menghentikan proyeknya, dan sejak itu aku takut mengulang kesalahan yang sama.
+luna: Kalau begitu kita mulai dari satu batu. Kami akan menemanimu berlatih.
+aluca: Kalau kamu mau ikut lomba, Bao dan Tianbi kita bagi dua. Batu langka hadiahnya untuk koleksimu.
+join zephyr (neutral) rightmost
+zephyr: Aku dengar dari balik rak. Kalau perlu teman latihan, aku ikut.
+leave zephyr
+yixiao: Baiklah. Aku mau mencoba mengamati giok ini bersama kalian.
+
+Beberapa hari kemudian, Yixiao sudah bisa menjelaskan pengamatannya dan memeriksa ulang hasilnya sendiri. Kabar beredar bahwa Master Gyou-Li juga mendaftar lomba.
+
+yixiao: Aku senang bisa meneliti lagi. Soal lomba, boleh kita tentukan sekarang?
+- Temani Yixiao mengikuti Lomba Mineral.
+	yixiao: Aku mau ikut. Kali ini aku akan menjelaskan bukti yang benar-benar kami periksa.
+
+	Saat pemeriksaan akhir lomba, Gyou-Li mencoba menukar spesimen berlabel milik tim Yixiao. Luna melihatnya, dan catatan sampel Yixiao membuktikan bahwa spesimen itu telah ditukar.
+
+	join gyou_li (neutral) rightmost
+	gyou_li: Aku yang menukarnya. Aku takut semua orang mengungkit kejadian di pameran kalau tim kalian menang.
+
+	Panitia memeriksa ulang sampel asli dan menetapkan tim Yixiao sebagai pemenang.
+
+	yixiao: Kita sudah menang. Apa yang ingin kita lakukan dengan hadiahnya?
+	- Terima hadiah dan ungkap kecurangan Gyou-Li.
+		aluca: Kita terima hasil lomba. Panitia juga perlu mencatat apa yang terjadi supaya peserta lain tahu penilaiannya adil.
+		yixiao: Aku akan menyerahkan catatan sampelku. Bao dan Tianbi kita bagi, dan batu langka ini akan kupelajari.
+		set {Story.jade_moon_ending} = 1
+	- Tolak hadiah dan maafkan Gyou-Li.
+		yixiao: Aku memaafkanmu, Master. Kami tidak mengambil bagian uangnya. Kalau panitia mengizinkan, batu langka itu ingin kuberikan kepadamu sebagai permintaan maaf atas bagianku dalam kejadian dulu.
+		gyou_li: Aku menyesal sudah berbuat curang. Kali ini aku akan menerima keputusan panitia dan bertanggung jawab.
+		set {Story.jade_moon_ending} = 2
+- Bantu persiapan Lantern Rite.
+	aluca: Kalau kabar itu membuatmu ragu, kita bisa membantu warga menyiapkan Lantern Rite.
+	yixiao: Itu yang kupilih. Aku ingin memakai apa yang kupelajari untuk membantu mereka.
+	luna: Ayo. Mereka masih butuh bantuan memasang lentera sebelum malam.
+	set {Story.jade_moon_ending} = 3
+- Tetap berlatih di Levant tanpa ikut lomba.
+	aluca: Kalau yang kamu inginkan adalah terus belajar, kami akan tetap menemanimu di perpustakaan.
+	yixiao: Itu cukup bagiku. Aku ingin membuka buku karena penasaran lagi.
+	set {Story.jade_moon_ending} = 4
+
+set {Story.jade_moon_completed} = true
+leave --All--
+[end_timeline]

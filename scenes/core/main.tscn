@@ -31,3 +31,38 @@ focus_mode = 0
 shortcut = SubResource("Shortcut_skip")
 text = "Skip [K]"
 script = ExtResource("2_dialogue_skip")
+
+[node name="Ending" type="CanvasLayer" parent="."]
+layer = 110
+visible = false
+
+[node name="Backdrop" type="ColorRect" parent="Ending"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.04, 0.08, 0.07, 0.96)
+
+[node name="Center" type="CenterContainer" parent="Ending/Backdrop"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Content" type="VBoxContainer" parent="Ending/Backdrop/Center"]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="Title" type="Label" parent="Ending/Backdrop/Center/Content"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.75, 0.92, 0.79, 1)
+theme_override_font_sizes/font_size = 48
+text = "JadeMoon"
+horizontal_alignment = 1
+
+[node name="Conclusion" type="Label" parent="Ending/Backdrop/Center/Content"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "Tamat"
+horizontal_alignment = 1
+
+[node name="MainMenu" type="Button" parent="Ending/Backdrop/Center/Content"]
+custom_minimum_size = Vector2(270, 44)
+layout_mode = 2
+text = "Kembali ke Menu Utama"

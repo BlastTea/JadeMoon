@@ -1,6 +1,7 @@
 extends CanvasLayer
 
 @export var inside_library := false
+@export var inside_chasm := false
 @onready var objective: Label = $Panel/Objective
 
 
@@ -21,8 +22,20 @@ func _refresh() -> void:
 
 
 func _current_objective() -> String:
+	if inside_chasm:
+		if Dialogic.VAR.get_variable("Story.chasm_jade_polished", false):
+			return "Keluar lewat pintu masuk Chasm dan bawa giok ke Yixiao."
+		if Dialogic.VAR.get_variable("Story.chasm_jade_collected", false):
+			return "Turun lewat gerbang besar dan poles giok di meja dekat pintu masuk."
+		if Dialogic.VAR.get_variable("Story.chasm_mitro_defeated", false):
+			return "Ambil giok yang tertinggal di lorong atas."
+		if Dialogic.VAR.get_variable("Story.gilang_revealed", false):
+			return "Masuk ke arena lewat gerbang besar."
+		return "Temui penjaga Toko Nusantara 25 Jam."
 	if Dialogic.VAR.get_variable("Story.chasm_jade_collected", false):
-		return ""
+		if not Dialogic.VAR.get_variable("Story.chasm_jade_polished", false):
+			return "Kembali ke Chasm dan poles giok di meja dekat pintu masuk."
+		return "Serahkan giok ke Yixiao di ruang baca." if inside_library else "Bawa giok ke perpustakaan Akademiya."
 
 	var has_jade_request: bool = Dialogic.VAR.get_variable("Story.accepted_chasm_jade_request", false)
 	if inside_library:

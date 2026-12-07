@@ -1,8 +1,8 @@
 join aluca (neutral) left
 join luna (neutral) right
 
-luna: Gilang and Mitro are both gone. Look, there's something on the ground.
-aluca: The jade. Let's take it back to Yixiao.
+luna: Gilang dan Mitro menghilang. Lihat, ada sesuatu di tanah.
+aluca: Gioknya tertutup debu tambang. Ayo turun lewat gerbang besar. Ada meja dan serbet dekat pintu masuk. Kita bersihkan batunya dulu sebelum kembali ke Levant.
 
 set {Story.chasm_jade_collected} = true
 leave --All--

@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://c4gtiqg1yisu6" path="res://assets/tilesets/library/library_interior_details_32px.png" id="details"]
 [ext_resource type="Script" uid="uid://fll8amh5brwb" path="res://scripts/locations/location_exit.gd" id="exit"]
 [ext_resource type="Texture2D" uid="uid://do0s5u7srw5ge" path="res://assets/props/levant_city/brass_lantern.png" id="lantern"]
+[ext_resource type="PackedScene" path="res://scenes/ui/levant_objective.tscn" id="levant_objective"]
 [ext_resource type="Texture2D" uid="uid://c11xyrt86jhv0" path="res://assets/props/levant_city/potted_olive_tree.png" id="olive"]
 [ext_resource type="Texture2D" uid="uid://csbwtb0c0nbm" path="res://assets/tilesets/library/plank_to_carpet_32px.png" id="original"]
 [ext_resource type="Texture2D" uid="uid://dlyf3snj8a6f5" path="res://assets/props/levant_library/reading_chair.png" id="reading_chair"]
@@ -14,8 +15,6 @@
 [ext_resource type="Texture2D" uid="uid://bx2d7l872pw36" path="res://assets/props/levant_city/mashrabiya_window.png" id="window"]
 [ext_resource type="PackedScene" uid="uid://rl6xkegbwdlm" path="res://scenes/characters/yixiao.tscn" id="yixiao"]
 [ext_resource type="PackedScene" uid="uid://dah81m4b8j68n" path="res://scenes/characters/zephyr.tscn" id="zephyr"]
-
-[ext_resource type="PackedScene" path="res://scenes/ui/levant_objective.tscn" id="levant_objective"]
 
 [sub_resource type="TileSetAtlasSource" id="Atlas_original"]
 texture = ExtResource("original")
@@ -452,7 +451,6 @@ offset_left = -130.0
 offset_top = -66.0
 offset_right = 130.0
 offset_bottom = -44.0
-mouse_filter = 2
 theme_override_font_sizes/font_size = 14
 text = "[E] Bicara dengan Zephyr"
 horizontal_alignment = 1
@@ -465,6 +463,10 @@ script = ExtResource("conversation")
 timeline_path = "res://dialogic/timelines/act_02/yixiao_reading_room.dtl"
 required_story_flag = "Story.met_zephyr_at_library"
 completed_story_flag = "Story.accepted_chasm_jade_request"
+follow_up_timeline_path = "res://dialogic/timelines/act_02/yixiao_finale.dtl"
+follow_up_required_story_flag = "Story.chasm_jade_polished"
+follow_up_completed_story_flag = "Story.jade_moon_completed"
+follow_up_prompt = "[E] Serahkan giok ke Yixiao"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="YixiaoConversation" unique_id=1123986790]
 shape = SubResource("YixiaoZone")
@@ -476,7 +478,6 @@ offset_left = -130.0
 offset_top = -66.0
 offset_right = 130.0
 offset_bottom = -44.0
-mouse_filter = 2
 theme_override_font_sizes/font_size = 14
 text = "[E] Bicara dengan Yixiao"
 horizontal_alignment = 1
@@ -499,12 +500,11 @@ offset_left = -130.0
 offset_top = -44.0
 offset_right = 130.0
 offset_bottom = -22.0
-mouse_filter = 2
 theme_override_font_sizes/font_size = 14
 text = "[E] Kembali ke Akademiya"
 horizontal_alignment = 1
 
-[node name="LevantObjective" parent="." instance=ExtResource("levant_objective")]
+[node name="LevantObjective" parent="." unique_id=1153904194 instance=ExtResource("levant_objective")]
 inside_library = true
 
 [editable path="Actors/Zephyr"]

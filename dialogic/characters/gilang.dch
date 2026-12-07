@@ -1,9 +1,15 @@
 {
 "@path": "res://addons/dialogic/Resources/character.gd",
 "@subpath": NodePath(""),
+&"_translation_id": "",
 &"color": Color(1, 1, 1, 1),
+&"custom_info": {},
 &"default_portrait": "neutral",
+&"description": "",
 &"display_name": "Gilang",
+&"mirror": false,
+&"nicknames": [],
+&"offset": Vector2(0, 0),
 &"portraits": {
 "neutral": {
 "export_overrides": {
@@ -15,5 +21,5 @@
 "scene": ""
 }
 },
-&"scale": 1
+&"scale": 0.72
 }

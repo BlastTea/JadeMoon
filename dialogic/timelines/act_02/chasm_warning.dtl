@@ -1,6 +1,8 @@
 join aluca (neutral) left
+join mine_guard (neutral) right
 
-[b]Penjaga Tambang[/b] — Cari giok? Ada monster yang mengguncang lorong. Cuma satu toko yang masih buka di bawah. Tanya penjaganya sebelum kalian masuk lebih jauh.
+mine_guard: Kalian mencari giok? Monster di lorong atas membuat tambang berguncang.
+mine_guard: Hanya satu toko yang masih buka di lorong bawah. Bicaralah dengan penjaganya sebelum naik.
 aluca: Kami akan cari toko itu.
 
 set {Story.heard_chasm_warning} = true

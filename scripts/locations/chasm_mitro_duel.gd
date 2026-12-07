@@ -2,6 +2,8 @@ extends Node2D
 
 const CHASM := "res://scenes/locations/chasm.tscn"
 const MITRO_DEFEATED := "Story.chasm_mitro_defeated"
+const INTRO_SEEN := "Story.chasm_mitro_intro_seen"
+const STORY_FRAMES := preload("res://scenes/ui/story_frames.tscn")
 
 @onready var gilang: CharacterBody2D = $Actors/Gilang
 @onready var mitro: CharacterBody2D = $Actors/Mitro
@@ -9,17 +11,34 @@ const MITRO_DEFEATED := "Story.chasm_mitro_defeated"
 @onready var energy: ProgressBar = $HUD/Status/Energy
 @onready var boss_health: ProgressBar = $HUD/Status/MitroHealth
 @onready var status: Label = $HUD/Status/Attack
+@onready var retry_button: Button = $HUD/Status/Retry
 
 var _main: Node
 var _party_collision: Dictionary[CharacterBody2D, Vector2i] = {}
 var _finished := false
+var _showing_intro := false
 
 
 func _ready() -> void:
+	retry_button.pressed.connect(_retry)
 	health.max_value = gilang.health
 	energy.max_value = gilang.MAX_ENERGY
 	boss_health.max_value = mitro.boss_hp
 	call_deferred("_suspend_party")
+	if not Dialogic.VAR.get_variable(INTRO_SEEN, false):
+		_showing_intro = true
+		$Actors.process_mode = Node.PROCESS_MODE_DISABLED
+		call_deferred("_show_intro")
+
+
+func _show_intro() -> void:
+	var story := STORY_FRAMES.instantiate()
+	add_child(story)
+	story.play_approach()
+	await story.finished
+	Dialogic.VAR.set_variable(INTRO_SEEN, true)
+	$Actors.process_mode = Node.PROCESS_MODE_INHERIT
+	_showing_intro = false
 
 
 func _suspend_party() -> void:
@@ -54,13 +73,16 @@ func _process(_delta: float) -> void:
 	health.value = gilang.health
 	energy.value = gilang.energy
 	boss_health.value = mitro.boss_hp
-	if _finished:
+	if _finished or _showing_intro:
 		return
 	if mitro.boss_hp <= 0:
 		_finish_victory()
 	elif gilang.health <= 0:
 		_finished = true
-		status.text = "Gilang fell. [R] Retry · [Esc] Return"
+		$Actors.process_mode = Node.PROCESS_MODE_DISABLED
+		status.text = "Gilang tumbang. [Esc] Kembali"
+		retry_button.show()
+		retry_button.grab_focus()
 	elif mitro.fsm.current_state != null and mitro.fsm.current_state.name == &"Recovery":
 		status.text = "Mitro is open"
 	elif mitro.action >= 0:
@@ -70,8 +92,12 @@ func _process(_delta: float) -> void:
 func _finish_victory() -> void:
 	_finished = true
 	gilang.can_move = false
+	$Actors.process_mode = Node.PROCESS_MODE_DISABLED
 	status.text = "Mitro defeated"
-	await get_tree().create_timer(0.8).timeout
+	var story := STORY_FRAMES.instantiate()
+	add_child(story)
+	story.play_victory()
+	await story.finished
 	if is_instance_valid(_main):
 		Dialogic.VAR.set_variable(MITRO_DEFEATED, true)
 		_main.change_location(load(CHASM), &"FromArena")
@@ -82,6 +108,11 @@ func _unhandled_key_input(event: InputEvent) -> void:
 		return
 	if event is InputEventKey and event.pressed and not event.echo:
 		if event.physical_keycode == KEY_R:
-			_main.change_location(load(scene_file_path))
+			_retry()
 		elif event.physical_keycode == KEY_ESCAPE:
-			_main.change_location(load(CHASM), &"FromArena")
+			_main.change_location(load(CHASM), &"ArenaRetreat")
+
+
+func _retry() -> void:
+	if _finished and gilang.health <= 0 and is_instance_valid(_main):
+		_main.change_location(load(scene_file_path))

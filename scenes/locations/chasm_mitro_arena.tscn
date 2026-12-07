@@ -136,3 +136,7 @@ theme_override_colors/font_outline_color = Color(0.12, 0.1, 0.15, 1)
 text = "[J] Slash · [K] Bow · [Space] Dash"
 theme_override_constants/outline_size = 4
 theme_override_colors/font_outline_color = Color(0.12, 0.1, 0.15, 1)
+
+[node name="Retry" type="Button" parent="HUD/Status"]
+visible = false
+text = "Coba Lagi [R]"
