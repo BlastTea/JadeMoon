@@ -1573,3 +1573,6 @@ mouse_filter = 2
 theme_override_font_sizes/font_size = 14
 text = "[E]"
 horizontal_alignment = 1
+
+[node name="NightTint" type="CanvasModulate" parent="." unique_id=1421933207]
+color = Color(0.41960785, 0.46666667, 0.5882353, 1)
