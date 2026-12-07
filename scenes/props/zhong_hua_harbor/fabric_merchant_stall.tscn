@@ -1,11 +1,53 @@
 [gd_scene format=3 uid="uid://ddnqud3jvupq7"]
 
+[ext_resource type="Script" uid="uid://c73o7oa4qkh4y" path="res://scripts/props/zhong_hua_harbor/glow_flickering.gd" id="1_3hlmn"]
 [ext_resource type="Texture2D" uid="uid://bi8elbs0prv4f" path="res://assets/props/zhong_hua_harbor/fabric_merchant_stall.png" id="1_hbs74"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_5fdio"]
+blend_mode = 1
+light_mode = 1
+
+[sub_resource type="Gradient" id="Gradient_wqttf"]
+colors = PackedColorArray(1, 1, 1, 0.49803922, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_ucd07"]
+gradient = SubResource("Gradient_wqttf")
+width = 40
+height = 40
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1lses"]
 size = Vector2(120, 49)
 
+[sub_resource type="Gradient" id="Gradient_3hlmn"]
+offsets = PackedFloat32Array(0, 0.3404908, 0.66564417, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0.8, 0.8, 0.8, 1, 0.23137255, 0.23137255, 0.23137255, 1, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_5fdio"]
+gradient = SubResource("Gradient_3hlmn")
+width = 256
+height = 256
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
 [node name="FabricMerchantStall" type="StaticBody2D" unique_id=1754660053]
+
+[node name="Glow" type="Sprite2D" parent="." unique_id=303586277]
+modulate = Color(1, 0.74509805, 0.4509804, 1)
+material = SubResource("CanvasItemMaterial_5fdio")
+position = Vector2(-65, -66)
+texture = SubResource("GradientTexture2D_ucd07")
+script = ExtResource("1_3hlmn")
+
+[node name="Glow2" type="Sprite2D" parent="." unique_id=712502234]
+modulate = Color(1, 0.74509805, 0.4509804, 1)
+material = SubResource("CanvasItemMaterial_5fdio")
+position = Vector2(64, -66)
+texture = SubResource("GradientTexture2D_ucd07")
+script = ExtResource("1_3hlmn")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=145361444]
 position = Vector2(0, -57)
@@ -15,3 +57,9 @@ texture = ExtResource("1_hbs74")
 position = Vector2(0, -24.5)
 shape = SubResource("RectangleShape2D_1lses")
 debug_color = Color(1, 0, 0, 0.41960785)
+
+[node name="LanternLight" type="PointLight2D" parent="." unique_id=1859131106]
+color = Color(1, 0.8039216, 0.52156866, 1)
+energy = 0.85
+texture = SubResource("GradientTexture2D_5fdio")
+texture_scale = 1.2
