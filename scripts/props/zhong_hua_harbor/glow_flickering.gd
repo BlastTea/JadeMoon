@@ -1,18 +1,10 @@
-extends StaticBody2D
-
-@onready var street_lantern_sprite: Sprite2D = $StreetLanternSprite
-@onready var glow: Sprite2D = $Glow
+extends Sprite2D
 
 @export var glow_alpha_min: float = 0.22
 @export var glow_alpha_max: float = 0.42
 
 @export var glow_scale_min: float = 1.15
 @export var glow_scale_max: float = 1.32
-
-@export var sprite_brightness_min: float = 0.92
-@export var sprite_brightness_max: float = 1.05
-
-@export var top_remove_margin: float = 180.0
 
 var flicker_phase: float
 var start_x: float
@@ -31,5 +23,5 @@ func _process(_delta: float) -> void:
 	var glow_alpha := float(lerp(glow_alpha_min, glow_alpha_max, flicker))
 	var glow_scale := float(lerp(glow_scale_min, glow_scale_max, flicker))
 
-	glow.modulate.a = glow_alpha
-	glow.scale = Vector2.ONE * glow_scale
+	modulate.a = glow_alpha
+	scale = Vector2.ONE * glow_scale

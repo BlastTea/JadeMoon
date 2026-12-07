@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://k4cfi3w25vc6"]
+
+[ext_resource type="Script" uid="uid://c73o7oa4qkh4y" path="res://scripts/props/zhong_hua_harbor/glow_flickering.gd" id="1_jkc0s"]
+[ext_resource type="Texture2D" uid="uid://cqnckafut6qko" path="res://assets/props/zhong_hua_harbor/horizontal_festival_lantern.png" id="1_s5brb"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_b37xl"]
+blend_mode = 1
+light_mode = 1
+
+[sub_resource type="Gradient" id="Gradient_hw2k8"]
+colors = PackedColorArray(1, 1, 1, 0.49803922, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_7j2ic"]
+gradient = SubResource("Gradient_hw2k8")
+width = 40
+height = 40
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[node name="HorizontalFestivalLantern" type="Node2D" unique_id=1448891808]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1337765707]
+position = Vector2(0, -32)
+texture = ExtResource("1_s5brb")
+
+[node name="Glow" type="Sprite2D" parent="." unique_id=2133439547]
+modulate = Color(1, 0.74509805, 0.4509804, 1)
+material = SubResource("CanvasItemMaterial_b37xl")
+position = Vector2(-85, -38)
+texture = SubResource("GradientTexture2D_7j2ic")
+script = ExtResource("1_jkc0s")
+
+[node name="Glow2" type="Sprite2D" parent="." unique_id=657142015]
+modulate = Color(1, 0.74509805, 0.4509804, 1)
+material = SubResource("CanvasItemMaterial_b37xl")
+position = Vector2(-55, -33)
+texture = SubResource("GradientTexture2D_7j2ic")
+script = ExtResource("1_jkc0s")
+
+[node name="Glow3" type="Sprite2D" parent="." unique_id=1265572172]
+modulate = Color(1, 0.74509805, 0.4509804, 1)
+material = SubResource("CanvasItemMaterial_b37xl")
+position = Vector2(-26, -31)
+texture = SubResource("GradientTexture2D_7j2ic")
+script = ExtResource("1_jkc0s")
+
+[node name="Glow4" type="Sprite2D" parent="." unique_id=292965134]
+modulate = Color(1, 0.74509805, 0.4509804, 1)
+material = SubResource("CanvasItemMaterial_b37xl")
+position = Vector2(9, -30)
+texture = SubResource("GradientTexture2D_7j2ic")
+script = ExtResource("1_jkc0s")
+
+[node name="Glow5" type="Sprite2D" parent="." unique_id=1637044264]
+modulate = Color(1, 0.74509805, 0.4509804, 1)
+material = SubResource("CanvasItemMaterial_b37xl")
+position = Vector2(40, -31)
+texture = SubResource("GradientTexture2D_7j2ic")
+script = ExtResource("1_jkc0s")
+
+[node name="Glow6" type="Sprite2D" parent="." unique_id=61828289]
+modulate = Color(1, 0.74509805, 0.4509804, 1)
+material = SubResource("CanvasItemMaterial_b37xl")
+position = Vector2(71, -36)
+texture = SubResource("GradientTexture2D_7j2ic")
+script = ExtResource("1_jkc0s")

@@ -5,6 +5,18 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_66u5q"]
 size = Vector2(188, 35)
 
+[sub_resource type="Gradient" id="Gradient_66u5q"]
+offsets = PackedFloat32Array(0, 0.3404908, 0.66564417, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0.8, 0.8, 0.8, 1, 0.23137255, 0.23137255, 0.23137255, 1, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_vcjqr"]
+gradient = SubResource("Gradient_66u5q")
+width = 256
+height = 256
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
 [node name="TwoStoreyHouse" type="StaticBody2D" unique_id=530412506]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2141226965]
@@ -15,3 +27,16 @@ texture = ExtResource("1_66u5q")
 position = Vector2(0, -17.5)
 shape = SubResource("RectangleShape2D_66u5q")
 debug_color = Color(1, 0, 0, 0.41960785)
+
+[node name="LanternLight" type="PointLight2D" parent="." unique_id=79828615]
+color = Color(1, 0.8039216, 0.52156866, 1)
+energy = 0.85
+texture = SubResource("GradientTexture2D_vcjqr")
+texture_scale = 1.2
+
+[node name="LanternLight2" type="PointLight2D" parent="." unique_id=1219385920]
+position = Vector2(0, -101)
+color = Color(1, 0.8039216, 0.52156866, 1)
+energy = 0.85
+texture = SubResource("GradientTexture2D_vcjqr")
+texture_scale = 1.2

@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://d2qhc6watdoh3"]
+
+[ext_resource type="Texture2D" uid="uid://d28vapmcll341" path="res://assets/props/zhong_hua_harbor/inn.png" id="1_67ipp"]
+[ext_resource type="Script" uid="uid://bry1rp2lybkcx" path="res://scripts/props/zhong_hua_harbor/inn.gd" id="2_rest"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1lses"]
+size = Vector2(236, 23)
+
+[sub_resource type="Gradient" id="Gradient_u1n0f"]
+offsets = PackedFloat32Array(0, 0.3404908, 0.66564417, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0.8, 0.8, 0.8, 1, 0.23137255, 0.23137255, 0.23137255, 1, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_67ipp"]
+gradient = SubResource("Gradient_u1n0f")
+width = 256
+height = 256
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_67ipp"]
+size = Vector2(66.5, 26)
+
+[node name="Inn" type="StaticBody2D" unique_id=959389486]
+script = ExtResource("2_rest")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=334924852]
+position = Vector2(0, -105)
+texture = ExtResource("1_67ipp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1175362860]
+position = Vector2(0, -11.5)
+shape = SubResource("RectangleShape2D_1lses")
+debug_color = Color(1, 0, 0, 0.41960785)
+
+[node name="LanternLight" type="PointLight2D" parent="." unique_id=2092824261]
+color = Color(1, 0.8039216, 0.52156866, 1)
+energy = 0.85
+texture = SubResource("GradientTexture2D_67ipp")
+texture_scale = 1.2
+
+[node name="LanternLight2" type="PointLight2D" parent="." unique_id=238706995]
+position = Vector2(0, -108)
+color = Color(1, 0.8039216, 0.52156866, 1)
+energy = 0.85
+texture = SubResource("GradientTexture2D_67ipp")
+texture_scale = 1.2
+
+[node name="InteractionArea" type="Area2D" parent="." unique_id=1460199356]
+collision_layer = 0
+collision_mask = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractionArea" unique_id=1340072211]
+position = Vector2(0, 13)
+shape = SubResource("RectangleShape2D_67ipp")
+
+[node name="InteractionPrompt" type="Label" parent="." unique_id=1484591308]
+visible = false
+offset_left = -11.0
+offset_top = -62.0
+offset_right = 29.0
+offset_bottom = -39.0
+text = "[E]"

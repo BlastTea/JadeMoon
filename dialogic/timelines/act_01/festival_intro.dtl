@@ -15,17 +15,17 @@ join aluca (neutral) left
 join luna (neutral) center
 join yin_hua (neutral) right
 
-yin_hua: Good evening. Is this your first visit to Zhong Hua Harbor?
-aluca: Is it that obvious?
-yin_hua (happy): Most locals manage to get past the stalls before stopping to admire the festival.
+yin_hua: Good evening, Aluca. Luna. Back in Zhong Hua for the festival?
+aluca: We wouldn't want to miss it.
+yin_hua (happy): I thought I recognized you two admiring the stalls.
 luna (happy): See? You're not the only one who noticed!
-aluca: I'm Aluca. And this is Luna.
-yin_hua (neutral): Yin Hua. I work as a legal advisor here. Welcome to the Jade Moon Festival.
+aluca: It's good to see you again, Yin Hua.
+yin_hua (neutral): Welcome back. I hope you have time to enjoy the Jade Moon Festival.
 
 luna: Are you taking part in the festivities too?
 yin_hua: In a way. I was hoping to find a few more participants for the Jade Moon Mineral Competition.
 yin_hua (happy): Would either of you be interested?
-aluca (neutral): A mineral competition? We're travelers. I don't think we're the people you're looking for.
+aluca (neutral): A mineral competition? We came to enjoy the festival. I don't think we're the people you're looking for.
 luna (neutral): What do the participants have to do?
 yin_hua (neutral): Identify minerals and gemstones, then explain the observations behind their answers.
 aluca: That sounds like something for a researcher.
@@ -34,16 +34,20 @@ aluca: Noticing a stone and knowing what it is are two very different things.
 
 yin_hua: You don't need to be an expert to enter. Though a little preparation would certainly help.
 aluca: I think we'll leave it to the people who know what they're doing.
-yin_hua (happy): A pity. The winner's reward is valuable enough to make a long journey considerably more comfortable.
+yin_hua (happy): A pity. The winner receives a substantial amount of Bao and Tianbi, along with a rare stone.
 aluca: ...How valuable?
 luna (happy): Oh, now you're interested!
 aluca: I'm asking a perfectly reasonable question.
 yin_hua: The full announcement is on the notice board farther up the harbor. You can judge for yourself.
 
-aluca (neutral): Even if we entered, I'd need someone who could teach me where to start.
-yin_hua (neutral): Then you might want to speak with Yixiao, a researcher at Levant Akademiya.
+aluca (neutral): Even if we entered, I'd need someone who actually knows how to assess minerals.
+yin_hua (neutral): Then consider hiring a mineral specialist to help you.
+aluca: Zhuang Liang comes to mind, but he's probably busy at Wansheng Funeral Parlor preparing for the festival.
+yin_hua: Then you might want to speak with Yang Yixiao. She's a junior from my college and an excellent mineral specialist.
+luna (neutral): A junior from your college? Is she still a student?
+yin_hua: Yes. She studies at Zhong Hua's College of Economics. She's visiting Levant Akademiya at the moment.
 luna (neutral): Would she help us?
-yin_hua: She knows far more about minerals than I do. I can point you in her direction once you've read the rules.
+yin_hua: She's earned quite a reputation for her skill with minerals. I can tell you where to find her once you've read the rules.
 aluca: Alright. We'll take a closer look. I'm not promising we'll win anything.
 yin_hua (happy): Looking is a good place to begin.
 luna (happy): Come on, Aluca! Let's find that notice board!

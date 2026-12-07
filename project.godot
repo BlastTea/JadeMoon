@@ -39,12 +39,13 @@ directories/dtl_directory={
 "chasm_warning": "res://dialogic/timelines/act_02/chasm_warning.dtl",
 "competition_notice": "res://dialogic/timelines/act_01/competition_notice.dtl",
 "festival_intro": "res://dialogic/timelines/act_01/festival_intro.dtl",
+"inn_rest": "res://dialogic/timelines/act_01/inn_rest.dtl",
 "library_zephyr": "res://dialogic/timelines/act_02/library_zephyr.dtl",
 "nusantara_merchant": "res://dialogic/timelines/act_02/nusantara_merchant.dtl",
 "we_have_just_arrived": "res://dialogic/timelines/act_01/we_have_just_arrived.dtl",
 "yin_hua_directions": "res://dialogic/timelines/act_01/yin_hua_directions.dtl",
-"yixiao_finale": "res://dialogic/timelines/act_02/yixiao_finale.dtl",
-"yixiao_reading_room": "res://dialogic/timelines/act_02/yixiao_reading_room.dtl"
+"yixiao_reading_room": "res://dialogic/timelines/act_02/yixiao_reading_room.dtl",
+"yixiao_finale": "res://dialogic/timelines/act_02/yixiao_finale.dtl"
 }
 layout/style_directory={
 "": "res://dialogic/styles/default_style.tres",
@@ -56,16 +57,22 @@ layout/default_style="res://dialogic/styles/default_style.tres"
 variables={
 "Story": {
 "accepted_chasm_jade_request": false,
+"arrived_at_harbor": false,
 "asked_levant_directions": false,
 "chasm_jade_collected": false,
+"chasm_jade_polished": false,
 "chasm_mitro_defeated": false,
+"chasm_mitro_intro_seen": false,
 "explored_festival": false,
 "festival_intro_seen": false,
 "gilang_revealed": false,
 "heard_chasm_warning": false,
+"jade_moon_completed": false,
+"jade_moon_ending": 0,
 "met_nusantara_merchant": false,
 "met_zephyr_at_library": false,
 "visited_competition": false,
+"rested_at_harbor_inn": false,
 "visited_yixiao_at_library": false
 }
 }
@@ -111,7 +118,6 @@ audio/channel_defaults={
 text/absolute_autopauses=false
 text/autocolor_names=false
 animations/join_default="Fade In Up"
-extensions_folder="res://addons/dialogic_additions"
 
 [display]
 
@@ -166,21 +172,6 @@ dialogic_default_action={
 interact={
 "deadzone": 0.2,
 "events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":69,"key_label":0,"unicode":101,"location":0,"echo":false,"script":null)
-]
-}
-chasm_melee={
-"deadzone": 0.2,
-"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":16,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":74,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)
-]
-}
-chasm_ranged={
-"deadzone": 0.2,
-"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":16,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":75,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)
-]
-}
-chasm_dash={
-"deadzone": 0.2,
-"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":16,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":32,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)
 ]
 }
 

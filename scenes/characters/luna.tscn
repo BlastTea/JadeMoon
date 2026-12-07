@@ -346,6 +346,7 @@ size = Vector2(16, 6)
 
 [node name="Luna" type="CharacterBody2D" unique_id=1002407860]
 collision_layer = 4
+collision_mask = 0
 motion_mode = 1
 script = ExtResource("1_a5a7d")
 

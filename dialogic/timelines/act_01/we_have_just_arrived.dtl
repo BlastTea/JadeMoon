@@ -1,6 +1,10 @@
 # Arrival at Zhong Hua Harbor
 
-(The boat settles against the pier. Water laps softly beneath the wooden planks, and warm light spills from the cabin windows)
+(Aluca and Luna step off the boat onto the pier. Water laps softly beneath the wooden planks, and warm light spills from the cabin windows)
+
+do Main.current_location.depart_arrival_boat()
+
+(With its passengers safely ashore, the sailboat pulls away to the west and disappears beyond the harbor)
 
 join aluca (neutral) left
 join luna (happy) right
@@ -13,11 +17,11 @@ luna (upset): They could have noticed a little sooner.
 
 aluca (happy): Careful. The pier is less forgiving than the deck.
 
-# First impressions
+# Returning for the festival
 
 (A cool breeze carries the smell of salt and cooking food. Somewhere beyond the pier, music mingles with the voices of the festival crowd)
 
-aluca (neutral): So this is Zhong Hua Harbor.
+aluca (neutral): It's good to be back in Zhong Hua Harbor.
 
 luna (happy): Look at the lanterns! Even the water's glowing.
 

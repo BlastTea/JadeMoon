@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://ddufisaopivsx"]
 
+[ext_resource type="Script" path="res://scripts/characters/wandering_npc.gd" id="65_wander"]
 [ext_resource type="Texture2D" uid="uid://bvw26386nn5rq" path="res://assets/characters/npc_5/sprites/idle/idle_e.png" id="1_65t70"]
 [ext_resource type="Texture2D" uid="uid://88dy56flxnaw" path="res://assets/characters/npc_5/sprites/idle/idle_n.png" id="2_i6ajr"]
 [ext_resource type="Texture2D" uid="uid://b4qpcfke6qf25" path="res://assets/characters/npc_5/sprites/idle/idle_ne.png" id="3_cbjip"]
@@ -344,6 +345,9 @@ animations = [{
 size = Vector2(21, 6)
 
 [node name="Npc5" type="CharacterBody2D" unique_id=50257249]
+collision_layer = 4
+motion_mode = 1
+script = ExtResource("65_wander")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1321639120]
 position = Vector2(0, -28)

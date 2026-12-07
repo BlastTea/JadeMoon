@@ -26,14 +26,13 @@ offset_left = -184.0
 offset_top = 16.0
 offset_right = -16.0
 offset_bottom = 52.0
-grow_horizontal = 0
 focus_mode = 0
 shortcut = SubResource("Shortcut_skip")
 text = "Skip [K]"
 script = ExtResource("2_dialogue_skip")
 
 [node name="Ending" type="CanvasLayer" parent="."]
-layer = 110
+layer = 130
 visible = false
 
 [node name="Backdrop" type="ColorRect" parent="Ending"]
@@ -50,14 +49,12 @@ layout_mode = 2
 theme_override_constants/separation = 18
 
 [node name="Title" type="Label" parent="Ending/Backdrop/Center/Content"]
-layout_mode = 2
 theme_override_colors/font_color = Color(0.75, 0.92, 0.79, 1)
 theme_override_font_sizes/font_size = 48
 text = "JadeMoon"
 horizontal_alignment = 1
 
 [node name="Conclusion" type="Label" parent="Ending/Backdrop/Center/Content"]
-layout_mode = 2
 theme_override_font_sizes/font_size = 22
 text = "Tamat"
 horizontal_alignment = 1
@@ -66,3 +63,29 @@ horizontal_alignment = 1
 custom_minimum_size = Vector2(270, 44)
 layout_mode = 2
 text = "Kembali ke Menu Utama"
+
+[node name="TransitionLayer" type="CanvasLayer" parent="."]
+visible = false
+layer = 128
+
+[node name="Overlay" type="ColorRect" parent="TransitionLayer"]
+modulate = Color(1, 1, 1, 0)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Caption" type="Label" parent="TransitionLayer/Overlay"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 28
+horizontal_alignment = 1
+vertical_alignment = 1

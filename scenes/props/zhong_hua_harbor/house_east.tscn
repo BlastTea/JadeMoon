@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://p1jktycheare"]
+
+[ext_resource type="Texture2D" uid="uid://bht6fp3qf2xy" path="res://assets/props/zhong_hua_harbor/house_east.png" id="1_c22fi"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1lses"]
+size = Vector2(164, 15)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_p1fbu"]
+size = Vector2(142, 7)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4idt6"]
+size = Vector2(139, 39)
+
+[sub_resource type="Gradient" id="Gradient_c22fi"]
+offsets = PackedFloat32Array(0, 0.3404908, 0.66564417, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0.8, 0.8, 0.8, 1, 0.23137255, 0.23137255, 0.23137255, 1, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_5luio"]
+gradient = SubResource("Gradient_c22fi")
+width = 256
+height = 256
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[node name="HouseEast" type="StaticBody2D" unique_id=1068807512]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1862735440]
+position = Vector2(0, -110)
+texture = ExtResource("1_c22fi")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1583072186]
+position = Vector2(14, -7.5)
+shape = SubResource("RectangleShape2D_1lses")
+debug_color = Color(1, 0, 0, 0.41960785)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=2138106240]
+position = Vector2(5, -18.5)
+shape = SubResource("RectangleShape2D_p1fbu")
+debug_color = Color(1, 0, 0, 0.41960785)
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="." unique_id=595968922]
+position = Vector2(6.5, -41.5)
+shape = SubResource("RectangleShape2D_4idt6")
+debug_color = Color(1, 0, 0, 0.41960785)
+
+[node name="LanternLight" type="PointLight2D" parent="." unique_id=981696540]
+position = Vector2(88, 0)
+color = Color(1, 0.8039216, 0.52156866, 1)
+energy = 0.85
+texture = SubResource("GradientTexture2D_5luio")
+texture_scale = 1.2
