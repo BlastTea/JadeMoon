@@ -23,7 +23,7 @@ The story follows **Aluca**, a young traveler who explores different nations alo
 
 During their visit to **Zhong Hua Harbor**, they discover a mineral and gemstone competition held as part of the Jade Moon Festival. Although initially uninterested, Aluca eventually agrees to participate after learning about the valuable rewards.
 
-However, Aluca lacks the expertise required to identify rare minerals. With the help of **Yin Hua**, he sets out to find **Yixiao**, a talented mineral researcher studying at Levant Akademiya.
+However, Aluca lacks the expertise required to identify rare minerals. With the help of **Yin Hua**, he sets out to find **Yang Yixiao**, a gifted mineral specialist who studies at Zhong Hua's College of Economics. After completing an exchange at Levant Akademiya, she often returns to its library to study.
 
 What begins as a simple competition soon becomes a journey of self-discovery, trust, and personal growth as Aluca helps Yixiao overcome her past failures and regain confidence in her abilities.
 
@@ -73,7 +73,7 @@ The decisions players make throughout the story can change character relationshi
 | ------------------ | ----------------------------------------------------------------------------------------------- |
 | **Aluca**          | The main protagonist, a traveler known for adaptability, observation, and problem-solving.      |
 | **Luna**           | Aluca's longtime traveling companion who provides encouragement and support.                    |
-| **Yixiao**         | A talented mineral researcher struggling with her confidence after a past failure.              |
+| **Yixiao**         | A Zhong Hua college student and gifted mineral specialist, formerly an exchange student at Levant Akademiya, struggling with her confidence after a past failure. |
 | **Yin Hua**        | A respected legal advisor who introduces Aluca to the mineral competition.                      |
 | **Zephyr**         | A student at Levant Akademiya and a friend of Yixiao.                                           |
 | **Zenith**         | A professor at Levant Akademiya who helps Aluca during his journey.                             |
