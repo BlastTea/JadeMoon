@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://q2afmte10k1c"]
+
+[ext_resource type="Texture2D" uid="uid://b7d7mdfgbgr0" path="res://assets/props/Chasm/Stones/One_low_broad_flattened_stone.png" id="1_7fjoa"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bxm7v"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_7fjoa")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7hg8k"]
+size = Vector2(36, 23)
+
+[node name="Batu Giok 1" type="StaticBody2D" unique_id=1364432525]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=698690517]
+position = Vector2(23.000002, 32)
+scale = Vector2(0.43229166, 0.45312497)
+sprite_frames = SubResource("SpriteFrames_bxm7v")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=595150300]
+position = Vector2(23, 31.5)
+shape = SubResource("RectangleShape2D_7hg8k")
+debug_color = Color(1, 0.003921569, 0, 0.41960785)

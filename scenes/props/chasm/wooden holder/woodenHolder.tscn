@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://cvo64vawvigp6"]
+
+[ext_resource type="Texture2D" uid="uid://oomue6ubsjc8" path="res://assets/props/Chasm/WoodenHolder/Jade_Moon_Chasm_Wooden_Mine_Support_Frame.png" id="1_30egn"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bxm7v"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_30egn")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7hg8k"]
+size = Vector2(13, 50)
+
+[node name="Batu Giok 1" type="StaticBody2D" unique_id=1364432525]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=698690517]
+position = Vector2(38.833332, 43.916664)
+scale = Vector2(0.6276041, 0.56354165)
+sprite_frames = SubResource("SpriteFrames_bxm7v")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=595150300]
+position = Vector2(16, 43)
+shape = SubResource("RectangleShape2D_7hg8k")
+debug_color = Color(1, 0.003921569, 0, 0.41960785)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=1347400210]
+position = Vector2(61.5, 43)
+shape = SubResource("RectangleShape2D_7hg8k")
+debug_color = Color(1, 0.003921569, 0, 0.41960785)
