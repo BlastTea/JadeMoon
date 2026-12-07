@@ -1,19 +1,19 @@
-[gd_scene format=4]
+[gd_scene format=4 uid="uid://ctik74m6dav2j"]
 
-[ext_resource type="Script" path="res://scripts/locations/location_exit.gd" id="exit"]
-[ext_resource type="Script" path="res://scripts/locations/library_conversation.gd" id="conversation"]
-[ext_resource type="PackedScene" path="res://scenes/characters/zephyr.tscn" id="zephyr"]
-[ext_resource type="PackedScene" path="res://scenes/characters/yixiao.tscn" id="yixiao"]
-[ext_resource type="Texture2D" path="res://assets/tilesets/library/plank_to_carpet_32px.png" id="original"]
-[ext_resource type="Texture2D" path="res://assets/tilesets/library/library_interior_details_32px.png" id="details"]
-[ext_resource type="Texture2D" path="res://assets/props/levant_city/mashrabiya_window.png" id="window"]
-[ext_resource type="Texture2D" path="res://assets/props/levant_city/brass_lantern.png" id="lantern"]
-[ext_resource type="Texture2D" path="res://assets/props/levant_city/potted_olive_tree.png" id="olive"]
-[ext_resource type="Texture2D" path="res://assets/props/levant_library/bookcase.png" id="bookcase"]
-[ext_resource type="Texture2D" path="res://assets/props/levant_library/bookcase_archive.png" id="bookcase_archive"]
-[ext_resource type="Texture2D" path="res://assets/props/levant_library/reading_table.png" id="reading_table"]
-[ext_resource type="Texture2D" path="res://assets/props/levant_library/catalogue_desk.png" id="catalogue_desk"]
-[ext_resource type="Texture2D" path="res://assets/props/levant_library/reading_chair.png" id="reading_chair"]
+[ext_resource type="Texture2D" uid="uid://b1vp0e0yh3s18" path="res://assets/props/levant_library/bookcase.png" id="bookcase"]
+[ext_resource type="Texture2D" uid="uid://br5f4ioyeton2" path="res://assets/props/levant_library/bookcase_archive.png" id="bookcase_archive"]
+[ext_resource type="Texture2D" uid="uid://bajr3u1rsiwmr" path="res://assets/props/levant_library/catalogue_desk.png" id="catalogue_desk"]
+[ext_resource type="Script" uid="uid://gk27okou12gk" path="res://scripts/locations/library_conversation.gd" id="conversation"]
+[ext_resource type="Texture2D" uid="uid://c4gtiqg1yisu6" path="res://assets/tilesets/library/library_interior_details_32px.png" id="details"]
+[ext_resource type="Script" uid="uid://fll8amh5brwb" path="res://scripts/locations/location_exit.gd" id="exit"]
+[ext_resource type="Texture2D" uid="uid://do0s5u7srw5ge" path="res://assets/props/levant_city/brass_lantern.png" id="lantern"]
+[ext_resource type="Texture2D" uid="uid://c11xyrt86jhv0" path="res://assets/props/levant_city/potted_olive_tree.png" id="olive"]
+[ext_resource type="Texture2D" uid="uid://csbwtb0c0nbm" path="res://assets/tilesets/library/plank_to_carpet_32px.png" id="original"]
+[ext_resource type="Texture2D" uid="uid://dlyf3snj8a6f5" path="res://assets/props/levant_library/reading_chair.png" id="reading_chair"]
+[ext_resource type="Texture2D" uid="uid://b7400d5atrgky" path="res://assets/props/levant_library/reading_table.png" id="reading_table"]
+[ext_resource type="Texture2D" uid="uid://bx2d7l872pw36" path="res://assets/props/levant_city/mashrabiya_window.png" id="window"]
+[ext_resource type="PackedScene" uid="uid://rl6xkegbwdlm" path="res://scenes/characters/yixiao.tscn" id="yixiao"]
+[ext_resource type="PackedScene" uid="uid://dah81m4b8j68n" path="res://scenes/characters/zephyr.tscn" id="zephyr"]
 
 [sub_resource type="TileSetAtlasSource" id="Atlas_original"]
 texture = ExtResource("original")
@@ -56,383 +56,383 @@ size = Vector2(144, 104)
 [sub_resource type="RectangleShape2D" id="Exit"]
 size = Vector2(76, 24)
 
-[node name="LevantLibrary" type="Node2D"]
+[node name="LevantLibrary" type="Node2D" unique_id=655178855]
 texture_filter = 1
 
-[node name="Ground" type="TileMapLayer" parent="."]
+[node name="Ground" type="TileMapLayer" parent="." unique_id=1532425048]
 tile_map_data = PackedByteArray("AAAAAAAAAQAAAAAAAAAAAAEAAQAAAAAAAAAAAAIAAQAAAAAAAAAAAAMAAQAAAAAAAAAAAAQAAQAAAAAAAAAAAAUAAQAAAAAAAAAAAAYAAQAAAAAAAAAAAAcAAQAAAAAAAAAAAAgAAQAAAAAAAAAAAAkAAQAAAAAAAAAAAAoAAQAAAAAAAAAAAAsAAQAAAAAAAAAAAAwAAQAAAAAAAAAAAA0AAQAAAAAAAAAAAA4AAQAAAAAAAAAAAA8AAQAAAAAAAAAAABAAAQAAAAAAAAAAABEAAQAAAAAAAAAAABIAAQAAAAAAAAAAABMAAQAAAAAAAAAAABQAAQAAAAAAAAAAABUAAQAAAAAAAAAAABYAAQAAAAAAAAAAABcAAQAAAAAAAAAAABgAAQAAAAAAAAABAAAAAQAAAAAAAAABAAEAAQAAAAAAAAABAAIAAAAUAAIAAAABAAMAAAAVAAIAAAABAAQAAAAUAAIAAAABAAUAAAAVAAIAAAABAAYAAAAUAAIAAAABAAcAAAAVAAIAAAABAAgAAAAUAAIAAAABAAkAAAAVAAIAAAABAAoAAAAUAAIAAAABAAsAAAAVAAIAAAABAAwAAAAUAAIAAAABAA0AAQAAAAAAAAABAA4AAAAUAAIAAAABAA8AAAAVAAIAAAABABAAAAAUAAIAAAABABEAAAAVAAIAAAABABIAAAAUAAIAAAABABMAAQADAAAAAAABABQAAQADAAAAAAABABUAAQADAAAAAAABABYAAQADAAAAAAABABcAAQADAAAAAAABABgAAQAAAAAAAAACAAAAAQAAAAAAAAACAAEAAQAAAAAAAAACAAIAAAAUAAIAAAACAAMAAAAVAAIAAAACAAQAAAAUAAIAAAACAAUAAAAVAAIAAAACAAYAAAAUAAIAAAACAAcAAAAVAAIAAAACAAgAAAAUAAIAAAACAAkAAAAVAAIAAAACAAoAAAAUAAIAAAACAAsAAAAVAAIAAAACAAwAAAAUAAIAAAACAA0AAQAAAAAAAAACAA4AAAAUAAIAAAACAA8AAAAVAAIAAAACABAAAAAUAAIAAAACABEAAAAVAAIAAAACABIAAAAUAAIAAAACABMAAQADAAAAAAACABQAAQADAAAAAAACABUAAQADAAAAAAACABYAAQADAAAAAAACABcAAQADAAAAAAACABgAAQAAAAAAAAADAAAAAQAAAAAAAAADAAEAAQAAAAAAAAADAAIAAAAUAAIAAAADAAMAAAAVAAIAAAADAAQAAQACAAAAAAADAAUAAAASAAMAAAADAAYAAAASAAMAAAADAAcAAAASAAMAAAADAAgAAAASAAMAAAADAAkAAAASAAMAAAADAAoAAQACAAAAAAADAAsAAAAVAAIAAAADAAwAAAAUAAIAAAADAA0AAQAAAAAAAAADAA4AAAAUAAIAAAADAA8AAAAVAAIAAAADABAAAAAUAAIAAAADABEAAAAVAAIAAAADABIAAAAUAAIAAAADABMAAQADAAAAAAADABQAAQADAAAAAAADABUAAQADAAAAAAADABYAAQADAAAAAAADABcAAQADAAAAAAADABgAAQAAAAAAAAAEAAAAAQAAAAAAAAAEAAEAAQAAAAAAAAAEAAIAAAAUAAIAAAAEAAMAAAAVAAIAAAAEAAQAAQACAAAAAAAEAAUAAAASAAMAAAAEAAYAAAASAAMAAAAEAAcAAAASAAMAAAAEAAgAAAASAAMAAAAEAAkAAAASAAMAAAAEAAoAAQACAAAAAAAEAAsAAAAVAAIAAAAEAAwAAAAUAAIAAAAEAA0AAAAVAAIAAAAEAA4AAAAUAAIAAAAEAA8AAAAVAAIAAAAEABAAAAAUAAIAAAAEABEAAAAVAAIAAAAEABIAAAAUAAIAAAAEABMAAQADAAAAAAAEABQAAQADAAAAAAAEABUAAQADAAAAAAAEABYAAQADAAAAAAAEABcAAQADAAAAAAAEABgAAQAAAAAAAAAFAAAAAQAAAAAAAAAFAAEAAQAAAAAAAAAFAAIAAAAUAAIAAAAFAAMAAAAVAAIAAAAFAAQAAQACAAAAAAAFAAUAAAASAAMAAAAFAAYAAAASAAMAAAAFAAcAAAASAAMAAAAFAAgAAAASAAMAAAAFAAkAAAASAAMAAAAFAAoAAQACAAAAAAAFAAsAAAAVAAIAAAAFAAwAAAAUAAIAAAAFAA0AAAAVAAIAAAAFAA4AAAAUAAIAAAAFAA8AAAAVAAIAAAAFABAAAAAUAAIAAAAFABEAAAAVAAIAAAAFABIAAAAUAAIAAAAFABMAAQADAAAAAAAFABQAAQADAAAAAAAFABUAAQADAAAAAAAFABYAAQADAAAAAAAFABcAAQADAAAAAAAFABgAAQAAAAAAAAAGAAAAAQAAAAAAAAAGAAEAAQAAAAAAAAAGAAIAAAAUAAIAAAAGAAMAAAAVAAIAAAAGAAQAAQACAAAAAAAGAAUAAAASAAMAAAAGAAYAAAASAAMAAAAGAAcAAAASAAMAAAAGAAgAAAASAAMAAAAGAAkAAAASAAMAAAAGAAoAAQACAAAAAAAGAAsAAAAVAAIAAAAGAAwAAAAUAAIAAAAGAA0AAAAVAAIAAAAGAA4AAAAUAAIAAAAGAA8AAAAVAAIAAAAGABAAAAAUAAIAAAAGABEAAAAVAAIAAAAGABIAAAAUAAIAAAAGABMAAQADAAAAAAAGABQAAQADAAAAAAAGABUAAQADAAAAAAAGABYAAQADAAAAAAAGABcAAQADAAAAAAAGABgAAQAAAAAAAAAHAAAAAQAAAAAAAAAHAAEAAQAAAAAAAAAHAAIAAAAUAAIAAAAHAAMAAAAVAAIAAAAHAAQAAQACAAAAAAAHAAUAAAASAAMAAAAHAAYAAAASAAMAAAAHAAcAAAASAAMAAAAHAAgAAAASAAMAAAAHAAkAAAASAAMAAAAHAAoAAQACAAAAAAAHAAsAAAAVAAIAAAAHAAwAAAAUAAIAAAAHAA0AAAAVAAIAAAAHAA4AAAAUAAIAAAAHAA8AAAAVAAIAAAAHABAAAAAUAAIAAAAHABEAAAAVAAIAAAAHABIAAAAUAAIAAAAHABMAAQADAAAAAAAHABQAAQADAAAAAAAHABUAAQADAAAAAAAHABYAAQADAAAAAAAHABcAAQADAAAAAAAHABgAAQAAAAAAAAAIAAAAAQAAAAAAAAAIAAEAAQAAAAAAAAAIAAIAAAAUAAIAAAAIAAMAAAAVAAIAAAAIAAQAAQACAAAAAAAIAAUAAAASAAMAAAAIAAYAAAASAAMAAAAIAAcAAAASAAMAAAAIAAgAAAASAAMAAAAIAAkAAAASAAMAAAAIAAoAAQACAAAAAAAIAAsAAAAVAAIAAAAIAAwAAAAUAAIAAAAIAA0AAQAAAAAAAAAIAA4AAAAUAAIAAAAIAA8AAAAVAAIAAAAIABAAAAAUAAIAAAAIABEAAAAVAAIAAAAIABIAAAAUAAIAAAAIABMAAQADAAAAAAAIABQAAQADAAAAAAAIABUAAQADAAAAAAAIABYAAQADAAAAAAAIABcAAQADAAAAAAAIABgAAQAAAAAAAAAJAAAAAQAAAAAAAAAJAAEAAQAAAAAAAAAJAAIAAAAUAAIAAAAJAAMAAAAVAAIAAAAJAAQAAQACAAAAAAAJAAUAAAASAAMAAAAJAAYAAAASAAMAAAAJAAcAAAASAAMAAAAJAAgAAAASAAMAAAAJAAkAAAASAAMAAAAJAAoAAQACAAAAAAAJAAsAAAAVAAIAAAAJAAwAAAAUAAIAAAAJAA0AAQAAAAAAAAAJAA4AAAAUAAIAAAAJAA8AAAAVAAIAAAAJABAAAAAUAAIAAAAJABEAAAAVAAIAAAAJABIAAAAUAAIAAAAJABMAAQADAAAAAAAJABQAAQADAAAAAAAJABUAAQADAAAAAAAJABYAAQADAAAAAAAJABcAAQADAAAAAAAJABgAAQAAAAAAAAAKAAAAAQAAAAAAAAAKAAEAAQAAAAAAAAAKAAIAAAAUAAIAAAAKAAMAAAAVAAIAAAAKAAQAAQACAAAAAAAKAAUAAAASAAMAAAAKAAYAAAASAAMAAAAKAAcAAAASAAMAAAAKAAgAAAASAAMAAAAKAAkAAAASAAMAAAAKAAoAAQACAAAAAAAKAAsAAAAVAAIAAAAKAAwAAAAUAAIAAAAKAA0AAQAAAAAAAAAKAA4AAAAUAAIAAAAKAA8AAAAVAAIAAAAKABAAAAAUAAIAAAAKABEAAAAVAAIAAAAKABIAAAAUAAIAAAAKABMAAQADAAAAAAAKABQAAQADAAAAAAAKABUAAQADAAAAAAAKABYAAQADAAAAAAAKABcAAQADAAAAAAAKABgAAQAAAAAAAAALAAAAAQAAAAAAAAALAAEAAQAAAAAAAAALAAIAAAAUAAIAAAALAAMAAAAVAAIAAAALAAQAAQACAAAAAAALAAUAAAASAAMAAAALAAYAAAASAAMAAAALAAcAAAASAAMAAAALAAgAAAASAAMAAAALAAkAAAASAAMAAAALAAoAAQACAAAAAAALAAsAAAAVAAIAAAALAAwAAAAUAAIAAAALAA0AAQAAAAAAAAALAA4AAAAUAAIAAAALAA8AAAAVAAIAAAALABAAAAAUAAIAAAALABEAAAAVAAIAAAALABIAAAAUAAIAAAALABMAAQADAAAAAAALABQAAQADAAAAAAALABUAAQADAAAAAAALABYAAQADAAAAAAALABcAAQADAAAAAAALABgAAQAAAAAAAAAMAAAAAQAAAAAAAAAMAAEAAQAAAAAAAAAMAAIAAAAUAAIAAAAMAAMAAAAVAAIAAAAMAAQAAAAUAAIAAAAMAAUAAAAVAAIAAAAMAAYAAAAUAAIAAAAMAAcAAAAVAAIAAAAMAAgAAAAUAAIAAAAMAAkAAAAVAAIAAAAMAAoAAAAUAAIAAAAMAAsAAAAVAAIAAAAMAAwAAAAUAAIAAAAMAA0AAQAAAAAAAAAMAA4AAAAUAAIAAAAMAA8AAAAVAAIAAAAMABAAAAAUAAIAAAAMABEAAAAVAAIAAAAMABIAAAAUAAIAAAAMABMAAQADAAAAAAAMABQAAQADAAAAAAAMABUAAQADAAAAAAAMABYAAQADAAAAAAAMABcAAQADAAAAAAAMABgAAQAAAAAAAAANAAAAAQAAAAAAAAANAAEAAQAAAAAAAAANAAIAAQAAAAAAAAANAAMAAQAAAAAAAAANAAQAAQAAAAAAAAANAAUAAQAAAAAAAAANAAYAAQAAAAAAAAANAAcAAQAAAAAAAAANAAgAAAAUAAIAAAANAAkAAAAVAAIAAAANAAoAAQAAAAAAAAANAAsAAQAAAAAAAAANAAwAAQAAAAAAAAANAA0AAQAAAAAAAAANAA4AAAAUAAIAAAANAA8AAAAVAAIAAAANABAAAAAUAAIAAAANABEAAAAVAAIAAAANABIAAAAUAAIAAAANABMAAQADAAAAAAANABQAAQADAAAAAAANABUAAQADAAAAAAANABYAAQADAAAAAAANABcAAQADAAAAAAANABgAAQAAAAAAAAAOAAAAAQAAAAAAAAAOAAEAAQAAAAAAAAAOAAIAAAAUAAIAAAAOAAMAAAAVAAIAAAAOAAQAAAAUAAIAAAAOAAUAAAAVAAIAAAAOAAYAAAAUAAIAAAAOAAcAAAAVAAIAAAAOAAgAAAAUAAIAAAAOAAkAAAAVAAIAAAAOAAoAAAAUAAIAAAAOAAsAAAAVAAIAAAAOAAwAAAAUAAIAAAAOAA0AAAAVAAIAAAAOAA4AAAAUAAIAAAAOAA8AAAAVAAIAAAAOABAAAAAUAAIAAAAOABEAAAAVAAIAAAAOABIAAAAUAAIAAAAOABMAAQADAAAAAAAOABQAAQADAAAAAAAOABUAAQADAAAAAAAOABYAAQADAAAAAAAOABcAAQADAAAAAAAOABgAAQAAAAAAAAAPAAAAAQAAAAAAAAAPAAEAAQAAAAAAAAAPAAIAAAAUAAIAAAAPAAMAAAAVAAIAAAAPAAQAAQACAAAAAAAPAAUAAAASAAMAAAAPAAYAAAASAAMAAAAPAAcAAAASAAMAAAAPAAgAAAASAAMAAAAPAAkAAAASAAMAAAAPAAoAAQACAAAAAAAPAAsAAQACAAAAAAAPAAwAAAASAAMAAAAPAA0AAAASAAMAAAAPAA4AAAASAAMAAAAPAA8AAAASAAMAAAAPABAAAAASAAMAAAAPABEAAAASAAMAAAAPABIAAQACAAAAAAAPABMAAQADAAAAAAAPABQAAQADAAAAAAAPABUAAQADAAAAAAAPABYAAQADAAAAAAAPABcAAQADAAAAAAAPABgAAQAAAAAAAAAQAAAAAQAAAAAAAAAQAAEAAQAAAAAAAAAQAAIAAAAUAAIAAAAQAAMAAAAVAAIAAAAQAAQAAQACAAAAAAAQAAUAAAASAAMAAAAQAAYAAAASAAMAAAAQAAcAAAASAAMAAAAQAAgAAAASAAMAAAAQAAkAAAASAAMAAAAQAAoAAQACAAAAAAAQAAsAAQACAAAAAAAQAAwAAAASAAMAAAAQAA0AAAASAAMAAAAQAA4AAQADAAAAAAAQAA8AAQADAAAAAAAQABAAAQADAAAAAAAQABEAAQADAAAAAAAQABIAAQADAAAAAAAQABMAAQADAAAAAAAQABQAAQACAAAAAAAQABUAAQADAAAAAAAQABYAAQADAAAAAAAQABcAAQACAAAAAAAQABgAAQAAAAAAAAARAAAAAQAAAAAAAAARAAEAAQAAAAAAAAARAAIAAAAUAAIAAAARAAMAAAAVAAIAAAARAAQAAQACAAAAAAARAAUAAAASAAMAAAARAAYAAAASAAMAAAARAAcAAAASAAMAAAARAAgAAAASAAMAAAARAAkAAAASAAMAAAARAAoAAQACAAAAAAARAAsAAQACAAAAAAARAAwAAAASAAMAAAARAA0AAAASAAMAAAARAA4AAQADAAAAAAARAA8AAQADAAAAAAARABAAAQADAAAAAAARABEAAQADAAAAAAARABIAAQADAAAAAAARABMAAQADAAAAAAARABQAAQACAAAAAAARABUAAQADAAAAAAARABYAAQADAAAAAAARABcAAQACAAAAAAARABgAAQAAAAAAAAASAAAAAQAAAAAAAAASAAEAAQAAAAAAAAASAAIAAAAUAAIAAAASAAMAAAAVAAIAAAASAAQAAQACAAAAAAASAAUAAAASAAMAAAASAAYAAAASAAMAAAASAAcAAAASAAMAAAASAAgAAAASAAMAAAASAAkAAAASAAMAAAASAAoAAQACAAAAAAASAAsAAQACAAAAAAASAAwAAAASAAMAAAASAA0AAAASAAMAAAASAA4AAQADAAAAAAASAA8AAQADAAAAAAASABAAAQADAAAAAAASABEAAQADAAAAAAASABIAAQADAAAAAAASABMAAQADAAAAAAASABQAAQACAAAAAAASABUAAQADAAAAAAASABYAAQADAAAAAAASABcAAQACAAAAAAASABgAAQAAAAAAAAATAAAAAQAAAAAAAAATAAEAAQAAAAAAAAATAAIAAAAUAAIAAAATAAMAAAAVAAIAAAATAAQAAQACAAAAAAATAAUAAAASAAMAAAATAAYAAAASAAMAAAATAAcAAAASAAMAAAATAAgAAAASAAMAAAATAAkAAAASAAMAAAATAAoAAQACAAAAAAATAAsAAQACAAAAAAATAAwAAAASAAMAAAATAA0AAAASAAMAAAATAA4AAQADAAAAAAATAA8AAQADAAAAAAATABAAAQADAAAAAAATABEAAQADAAAAAAATABIAAQADAAAAAAATABMAAQADAAAAAAATABQAAQACAAAAAAATABUAAQADAAAAAAATABYAAQADAAAAAAATABcAAQACAAAAAAATABgAAQAAAAAAAAAUAAAAAQAAAAAAAAAUAAEAAQAAAAAAAAAUAAIAAAAUAAIAAAAUAAMAAAAVAAIAAAAUAAQAAQACAAAAAAAUAAUAAAASAAMAAAAUAAYAAAASAAMAAAAUAAcAAAASAAMAAAAUAAgAAAASAAMAAAAUAAkAAAASAAMAAAAUAAoAAQACAAAAAAAUAAsAAQACAAAAAAAUAAwAAAASAAMAAAAUAA0AAAASAAMAAAAUAA4AAAASAAMAAAAUAA8AAAASAAMAAAAUABAAAAASAAMAAAAUABEAAAASAAMAAAAUABIAAQACAAAAAAAUABMAAQADAAAAAAAUABQAAQADAAAAAAAUABUAAQADAAAAAAAUABYAAQADAAAAAAAUABcAAQADAAAAAAAUABgAAQAAAAAAAAAVAAAAAQAAAAAAAAAVAAEAAQAAAAAAAAAVAAIAAAAUAAIAAAAVAAMAAAAVAAIAAAAVAAQAAAAUAAIAAAAVAAUAAAAVAAIAAAAVAAYAAAAUAAIAAAAVAAcAAAAVAAIAAAAVAAgAAAAUAAIAAAAVAAkAAAAVAAIAAAAVAAoAAAAUAAIAAAAVAAsAAAAVAAIAAAAVAAwAAAAUAAIAAAAVAA0AAAAVAAIAAAAVAA4AAAAUAAIAAAAVAA8AAAAVAAIAAAAVABAAAAAUAAIAAAAVABEAAAAVAAIAAAAVABIAAAAUAAIAAAAVABMAAQADAAAAAAAVABQAAQADAAAAAAAVABUAAQADAAAAAAAVABYAAQADAAAAAAAVABcAAQADAAAAAAAVABgAAQAAAAAAAAAWAAAAAQAAAAAAAAAWAAEAAQAAAAAAAAAWAAIAAAAUAAIAAAAWAAMAAAAVAAIAAAAWAAQAAAAUAAIAAAAWAAUAAAAVAAIAAAAWAAYAAAAUAAIAAAAWAAcAAAAVAAIAAAAWAAgAAAAUAAIAAAAWAAkAAAAVAAIAAAAWAAoAAAAUAAIAAAAWAAsAAAAVAAIAAAAWAAwAAAAUAAIAAAAWAA0AAAAVAAIAAAAWAA4AAAAUAAIAAAAWAA8AAAAVAAIAAAAWABAAAAAUAAIAAAAWABEAAAAVAAIAAAAWABIAAAAUAAIAAAAWABMAAQADAAAAAAAWABQAAQADAAAAAAAWABUAAQADAAAAAAAWABYAAQADAAAAAAAWABcAAQADAAAAAAAWABgAAQAAAAAAAAAXAAAAAQAAAAAAAAAXAAEAAQAAAAAAAAAXAAIAAAAUAAIAAAAXAAMAAAAVAAIAAAAXAAQAAAAUAAIAAAAXAAUAAAAVAAIAAAAXAAYAAAAUAAIAAAAXAAcAAAAVAAIAAAAXAAgAAAAUAAIAAAAXAAkAAAAVAAIAAAAXAAoAAAAUAAIAAAAXAAsAAAAVAAIAAAAXAAwAAAAUAAIAAAAXAA0AAAAVAAIAAAAXAA4AAAAUAAIAAAAXAA8AAAAVAAIAAAAXABAAAAAUAAIAAAAXABEAAAAVAAIAAAAXABIAAAAUAAIAAAAXABMAAQADAAAAAAAXABQAAQADAAAAAAAXABUAAQADAAAAAAAXABYAAQADAAAAAAAXABcAAQADAAAAAAAXABgAAQAAAAAAAAAYAAAAAQAAAAAAAAAYAAEAAQAAAAAAAAAYAAIAAAAUAAIAAAAYAAMAAAAVAAIAAAAYAAQAAAAUAAIAAAAYAAUAAAAVAAIAAAAYAAYAAAAUAAIAAAAYAAcAAAAVAAIAAAAYAAgAAAAUAAIAAAAYAAkAAAAVAAIAAAAYAAoAAAAUAAIAAAAYAAsAAAAVAAIAAAAYAAwAAAAUAAIAAAAYAA0AAAAVAAIAAAAYAA4AAAAUAAIAAAAYAA8AAAAVAAIAAAAYABAAAAAUAAIAAAAYABEAAAAVAAIAAAAYABIAAAAUAAIAAAAYABMAAQADAAAAAAAYABQAAQADAAAAAAAYABUAAQADAAAAAAAYABYAAQADAAAAAAAYABcAAQADAAAAAAAYABgAAQAAAAAAAAAZAAAAAQAAAAAAAAAZAAEAAQAAAAAAAAAZAAIAAAAUAAIAAAAZAAMAAAAVAAIAAAAZAAQAAAAUAAIAAAAZAAUAAAAVAAIAAAAZAAYAAAAUAAIAAAAZAAcAAAAVAAIAAAAZAAgAAAAUAAIAAAAZAAkAAAAVAAIAAAAZAAoAAAAUAAIAAAAZAAsAAAAVAAIAAAAZAAwAAAAUAAIAAAAZAA0AAAAVAAIAAAAZAA4AAAAUAAIAAAAZAA8AAAAVAAIAAAAZABAAAAAUAAIAAAAZABEAAAAVAAIAAAAZABIAAAAUAAIAAAAZABMAAQADAAAAAAAZABQAAQADAAAAAAAZABUAAQADAAAAAAAZABYAAQADAAAAAAAZABcAAQADAAAAAAAZABgAAQAAAAAAAAAaAAAAAQAAAAAAAAAaAAEAAQAAAAAAAAAaAAIAAAAUAAIAAAAaAAMAAAAVAAIAAAAaAAQAAAAUAAIAAAAaAAUAAAAVAAIAAAAaAAYAAAAUAAIAAAAaAAcAAAAVAAIAAAAaAAgAAAAUAAIAAAAaAAkAAAAVAAIAAAAaAAoAAAAUAAIAAAAaAAsAAAAVAAIAAAAaAAwAAAAUAAIAAAAaAA0AAAAVAAIAAAAaAA4AAAAUAAIAAAAaAA8AAAAVAAIAAAAaABAAAAAUAAIAAAAaABEAAAAVAAIAAAAaABIAAAAUAAIAAAAaABMAAQADAAAAAAAaABQAAQADAAAAAAAaABUAAQADAAAAAAAaABYAAQADAAAAAAAaABcAAQADAAAAAAAaABgAAQAAAAAAAAAbAAAAAQAAAAAAAAAbAAEAAQAAAAAAAAAbAAIAAQAAAAAAAAAbAAMAAQAAAAAAAAAbAAQAAQAAAAAAAAAbAAUAAQAAAAAAAAAbAAYAAAAUAAIAAAAbAAcAAAAVAAIAAAAbAAgAAQAAAAAAAAAbAAkAAQAAAAAAAAAbAAoAAQAAAAAAAAAbAAsAAQAAAAAAAAAbAAwAAQAAAAAAAAAbAA0AAAAVAAIAAAAbAA4AAAAUAAIAAAAbAA8AAAAVAAIAAAAbABAAAAAUAAIAAAAbABEAAAAVAAIAAAAbABIAAAAUAAIAAAAbABMAAQADAAAAAAAbABQAAQADAAAAAAAbABUAAQADAAAAAAAbABYAAQADAAAAAAAbABcAAQADAAAAAAAbABgAAQAAAAAAAAAcAAAAAQAAAAAAAAAcAAEAAQAAAAAAAAAcAAIAAAAUAAIAAAAcAAMAAAAVAAIAAAAcAAQAAAAUAAIAAAAcAAUAAAASAAMAAAAcAAYAAAASAAMAAAAcAAcAAAASAAMAAAAcAAgAAAASAAMAAAAcAAkAAAASAAMAAAAcAAoAAQACAAAAAAAcAAsAAQACAAAAAAAcAAwAAAAUAAIAAAAcAA0AAQAAAAAAAAAcAA4AAAAUAAIAAAAcAA8AAAAVAAIAAAAcABAAAAAUAAIAAAAcABEAAAAVAAIAAAAcABIAAAAUAAIAAAAcABMAAQADAAAAAAAcABQAAQADAAAAAAAcABUAAQADAAAAAAAcABYAAQADAAAAAAAcABcAAQADAAAAAAAcABgAAQAAAAAAAAAdAAAAAQAAAAAAAAAdAAEAAQAAAAAAAAAdAAIAAAAUAAIAAAAdAAMAAAAVAAIAAAAdAAQAAAAUAAIAAAAdAAUAAAASAAMAAAAdAAYAAAASAAMAAAAdAAcAAAASAAMAAAAdAAgAAAASAAMAAAAdAAkAAAASAAMAAAAdAAoAAQACAAAAAAAdAAsAAQACAAAAAAAdAAwAAAAUAAIAAAAdAA0AAQAAAAAAAAAdAA4AAAAUAAIAAAAdAA8AAAAVAAIAAAAdABAAAAAUAAIAAAAdABEAAAAVAAIAAAAdABIAAAAUAAIAAAAdABMAAQADAAAAAAAdABQAAQADAAAAAAAdABUAAQADAAAAAAAdABYAAQADAAAAAAAdABcAAQADAAAAAAAdABgAAQAAAAAAAAAeAAAAAQAAAAAAAAAeAAEAAQAAAAAAAAAeAAIAAAAUAAIAAAAeAAMAAAAVAAIAAAAeAAQAAAAUAAIAAAAeAAUAAAASAAMAAAAeAAYAAAASAAMAAAAeAAcAAAASAAMAAAAeAAgAAAASAAMAAAAeAAkAAAASAAMAAAAeAAoAAQACAAAAAAAeAAsAAQACAAAAAAAeAAwAAAAUAAIAAAAeAA0AAAAVAAIAAAAeAA4AAAAUAAIAAAAeAA8AAAAVAAIAAAAeABAAAAAUAAIAAAAeABEAAAAVAAIAAAAeABIAAAAUAAIAAAAeABMAAQADAAAAAAAeABQAAQADAAAAAAAeABUAAQADAAAAAAAeABYAAQADAAAAAAAeABcAAQADAAAAAAAeABgAAQAAAAAAAAAfAAAAAQAAAAAAAAAfAAEAAQAAAAAAAAAfAAIAAAAUAAIAAAAfAAMAAAAVAAIAAAAfAAQAAAAUAAIAAAAfAAUAAAASAAMAAAAfAAYAAAASAAMAAAAfAAcAAAASAAMAAAAfAAgAAAASAAMAAAAfAAkAAAASAAMAAAAfAAoAAQACAAAAAAAfAAsAAQACAAAAAAAfAAwAAAAUAAIAAAAfAA0AAAAVAAIAAAAfAA4AAAAUAAIAAAAfAA8AAAAVAAIAAAAfABAAAAAUAAIAAAAfABEAAAAVAAIAAAAfABIAAAAUAAIAAAAfABMAAQADAAAAAAAfABQAAQADAAAAAAAfABUAAQADAAAAAAAfABYAAQADAAAAAAAfABcAAQADAAAAAAAfABgAAQAAAAAAAAAgAAAAAQAAAAAAAAAgAAEAAQAAAAAAAAAgAAIAAAAUAAIAAAAgAAMAAAAVAAIAAAAgAAQAAAAUAAIAAAAgAAUAAAASAAMAAAAgAAYAAAASAAMAAAAgAAcAAAASAAMAAAAgAAgAAAASAAMAAAAgAAkAAAASAAMAAAAgAAoAAQACAAAAAAAgAAsAAQACAAAAAAAgAAwAAAAUAAIAAAAgAA0AAAAVAAIAAAAgAA4AAAAUAAIAAAAgAA8AAAAVAAIAAAAgABAAAAAUAAIAAAAgABEAAAAVAAIAAAAgABIAAAAUAAIAAAAgABMAAQADAAAAAAAgABQAAQADAAAAAAAgABUAAQADAAAAAAAgABYAAQADAAAAAAAgABcAAQADAAAAAAAgABgAAQAAAAAAAAAhAAAAAQAAAAAAAAAhAAEAAQAAAAAAAAAhAAIAAAAUAAIAAAAhAAMAAAAVAAIAAAAhAAQAAAAUAAIAAAAhAAUAAAASAAMAAAAhAAYAAAASAAMAAAAhAAcAAAASAAMAAAAhAAgAAAASAAMAAAAhAAkAAAASAAMAAAAhAAoAAQACAAAAAAAhAAsAAQACAAAAAAAhAAwAAAAUAAIAAAAhAA0AAQAAAAAAAAAhAA4AAAAUAAIAAAAhAA8AAAAVAAIAAAAhABAAAAAUAAIAAAAhABEAAAAVAAIAAAAhABIAAAAUAAIAAAAhABMAAQADAAAAAAAhABQAAQADAAAAAAAhABUAAQADAAAAAAAhABYAAQADAAAAAAAhABcAAQADAAAAAAAhABgAAQAAAAAAAAAiAAAAAQAAAAAAAAAiAAEAAQAAAAAAAAAiAAIAAAAUAAIAAAAiAAMAAAAVAAIAAAAiAAQAAAAUAAIAAAAiAAUAAAAVAAIAAAAiAAYAAAAUAAIAAAAiAAcAAAAVAAIAAAAiAAgAAAAUAAIAAAAiAAkAAAAVAAIAAAAiAAoAAAAUAAIAAAAiAAsAAAAVAAIAAAAiAAwAAAAUAAIAAAAiAA0AAQAAAAAAAAAiAA4AAAAUAAIAAAAiAA8AAAAVAAIAAAAiABAAAAAUAAIAAAAiABEAAAAVAAIAAAAiABIAAAAUAAIAAAAiABMAAQADAAAAAAAiABQAAQADAAAAAAAiABUAAQADAAAAAAAiABYAAQADAAAAAAAiABcAAQADAAAAAAAiABgAAQAAAAAAAAAjAAAAAQAAAAAAAAAjAAEAAQAAAAAAAAAjAAIAAQAAAAAAAAAjAAMAAQAAAAAAAAAjAAQAAQAAAAAAAAAjAAUAAQAAAAAAAAAjAAYAAQAAAAAAAAAjAAcAAQAAAAAAAAAjAAgAAQAAAAAAAAAjAAkAAQAAAAAAAAAjAAoAAQAAAAAAAAAjAAsAAQAAAAAAAAAjAAwAAQAAAAAAAAAjAA0AAQAAAAAAAAAjAA4AAQAAAAAAAAAjAA8AAQAAAAAAAAAjABAAAQAAAAAAAAAjABEAAQAAAAAAAAAjABIAAQAAAAAAAAAjABMAAQAAAAAAAAAjABQAAQAAAAAAAAAjABUAAQAAAAAAAAAjABYAAQAAAAAAAAAjABcAAQAAAAAAAAAjABgAAQAAAAAAAAA=")
 tile_set = SubResource("LibraryTiles")
 
-[node name="Actors" type="Node2D" parent="."]
+[node name="Actors" type="Node2D" parent="." unique_id=481107459]
 y_sort_enabled = true
 
-[node name="Furniture" type="Node2D" parent="Actors"]
+[node name="Furniture" type="Node2D" parent="Actors" unique_id=87659827]
 y_sort_enabled = true
 
-[node name="Shelf00" type="StaticBody2D" parent="Actors/Furniture"]
+[node name="Shelf00" type="StaticBody2D" parent="Actors/Furniture" unique_id=142450663]
 position = Vector2(124, 154)
 collision_mask = 3
 
-[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/Shelf00"]
+[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/Shelf00" unique_id=2038530923]
 position = Vector2(0, -46)
 texture = ExtResource("bookcase_archive")
 
-[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/Shelf00"]
+[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/Shelf00" unique_id=451108302]
 position = Vector2(0, -12)
 shape = SubResource("Shelf")
 
-[node name="Shelf01" type="StaticBody2D" parent="Actors/Furniture"]
+[node name="Shelf01" type="StaticBody2D" parent="Actors/Furniture" unique_id=1591088050]
 position = Vector2(348, 154)
 collision_mask = 3
 
-[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/Shelf01"]
+[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/Shelf01" unique_id=1205491144]
 position = Vector2(0, -46)
 texture = ExtResource("bookcase")
 
-[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/Shelf01"]
+[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/Shelf01" unique_id=530579662]
 position = Vector2(0, -12)
 shape = SubResource("Shelf")
 
-[node name="Shelf02" type="StaticBody2D" parent="Actors/Furniture"]
+[node name="Shelf02" type="StaticBody2D" parent="Actors/Furniture" unique_id=1869686100]
 position = Vector2(494, 154)
 collision_mask = 3
 
-[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/Shelf02"]
+[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/Shelf02" unique_id=1697566508]
 position = Vector2(0, -46)
 texture = ExtResource("bookcase")
 
-[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/Shelf02"]
+[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/Shelf02" unique_id=1265061318]
 position = Vector2(0, -12)
 shape = SubResource("Shelf")
 
-[node name="Shelf03" type="StaticBody2D" parent="Actors/Furniture"]
+[node name="Shelf03" type="StaticBody2D" parent="Actors/Furniture" unique_id=530718594]
 position = Vector2(656, 154)
 collision_mask = 3
 
-[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/Shelf03"]
+[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/Shelf03" unique_id=2116392897]
 position = Vector2(0, -46)
 texture = ExtResource("bookcase_archive")
 
-[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/Shelf03"]
+[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/Shelf03" unique_id=1529014667]
 position = Vector2(0, -12)
 shape = SubResource("Shelf")
 
-[node name="Shelf04" type="StaticBody2D" parent="Actors/Furniture"]
+[node name="Shelf04" type="StaticBody2D" parent="Actors/Furniture" unique_id=1697561356]
 position = Vector2(786, 154)
 collision_mask = 3
 
-[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/Shelf04"]
+[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/Shelf04" unique_id=1890318977]
 position = Vector2(0, -46)
 texture = ExtResource("bookcase")
 
-[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/Shelf04"]
+[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/Shelf04" unique_id=377907935]
 position = Vector2(0, -12)
 shape = SubResource("Shelf")
 
-[node name="Shelf05" type="StaticBody2D" parent="Actors/Furniture"]
+[node name="Shelf05" type="StaticBody2D" parent="Actors/Furniture" unique_id=1552880901]
 position = Vector2(983, 154)
 collision_mask = 3
 
-[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/Shelf05"]
+[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/Shelf05" unique_id=1145541666]
 position = Vector2(0, -46)
 texture = ExtResource("bookcase")
 
-[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/Shelf05"]
+[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/Shelf05" unique_id=667196784]
 position = Vector2(0, -12)
 shape = SubResource("Shelf")
 
-[node name="Shelf06" type="StaticBody2D" parent="Actors/Furniture"]
+[node name="Shelf06" type="StaticBody2D" parent="Actors/Furniture" unique_id=1322772478]
 position = Vector2(479, 352)
 collision_mask = 3
 
-[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/Shelf06"]
+[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/Shelf06" unique_id=1397535773]
 position = Vector2(0, -46)
 texture = ExtResource("bookcase_archive")
 
-[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/Shelf06"]
+[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/Shelf06" unique_id=770209964]
 position = Vector2(0, -12)
 shape = SubResource("Shelf")
 
-[node name="Shelf07" type="StaticBody2D" parent="Actors/Furniture"]
+[node name="Shelf07" type="StaticBody2D" parent="Actors/Furniture" unique_id=980148876]
 position = Vector2(649, 352)
 collision_mask = 3
 
-[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/Shelf07"]
+[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/Shelf07" unique_id=1026411238]
 position = Vector2(0, -46)
 texture = ExtResource("bookcase")
 
-[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/Shelf07"]
+[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/Shelf07" unique_id=412316316]
 position = Vector2(0, -12)
 shape = SubResource("Shelf")
 
-[node name="Shelf08" type="StaticBody2D" parent="Actors/Furniture"]
+[node name="Shelf08" type="StaticBody2D" parent="Actors/Furniture" unique_id=146331563]
 position = Vector2(479, 466)
 collision_mask = 3
 
-[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/Shelf08"]
+[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/Shelf08" unique_id=1779618090]
 position = Vector2(0, -46)
 texture = ExtResource("bookcase")
 
-[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/Shelf08"]
+[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/Shelf08" unique_id=664208942]
 position = Vector2(0, -12)
 shape = SubResource("Shelf")
 
-[node name="Shelf09" type="StaticBody2D" parent="Actors/Furniture"]
+[node name="Shelf09" type="StaticBody2D" parent="Actors/Furniture" unique_id=2018777894]
 position = Vector2(649, 466)
 collision_mask = 3
 
-[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/Shelf09"]
+[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/Shelf09" unique_id=1988750362]
 position = Vector2(0, -46)
 texture = ExtResource("bookcase_archive")
 
-[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/Shelf09"]
+[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/Shelf09" unique_id=669475918]
 position = Vector2(0, -12)
 shape = SubResource("Shelf")
 
-[node name="Shelf10" type="StaticBody2D" parent="Actors/Furniture"]
+[node name="Shelf10" type="StaticBody2D" parent="Actors/Furniture" unique_id=565356461]
 position = Vector2(337, 565)
 collision_mask = 3
 
-[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/Shelf10"]
+[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/Shelf10" unique_id=861618347]
 position = Vector2(0, -46)
 texture = ExtResource("bookcase")
 
-[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/Shelf10"]
+[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/Shelf10" unique_id=1578090851]
 position = Vector2(0, -12)
 shape = SubResource("Shelf")
 
-[node name="Shelf11" type="StaticBody2D" parent="Actors/Furniture"]
+[node name="Shelf11" type="StaticBody2D" parent="Actors/Furniture" unique_id=1020238435]
 position = Vector2(849, 516)
 collision_mask = 3
 
-[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/Shelf11"]
+[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/Shelf11" unique_id=1052173825]
 position = Vector2(0, -46)
 texture = ExtResource("bookcase")
 
-[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/Shelf11"]
+[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/Shelf11" unique_id=1718203082]
 position = Vector2(0, -12)
 shape = SubResource("Shelf")
 
-[node name="Shelf12" type="StaticBody2D" parent="Actors/Furniture"]
+[node name="Shelf12" type="StaticBody2D" parent="Actors/Furniture" unique_id=32100865]
 position = Vector2(971, 516)
 collision_mask = 3
 
-[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/Shelf12"]
+[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/Shelf12" unique_id=130293497]
 position = Vector2(0, -46)
 texture = ExtResource("bookcase_archive")
 
-[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/Shelf12"]
+[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/Shelf12" unique_id=278763023]
 position = Vector2(0, -12)
 shape = SubResource("Shelf")
 
-[node name="Shelf13" type="StaticBody2D" parent="Actors/Furniture"]
+[node name="Shelf13" type="StaticBody2D" parent="Actors/Furniture" unique_id=876907447]
 position = Vector2(943, 402)
 collision_mask = 3
 
-[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/Shelf13"]
+[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/Shelf13" unique_id=1071920529]
 position = Vector2(0, -46)
 texture = ExtResource("bookcase")
 
-[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/Shelf13"]
+[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/Shelf13" unique_id=1331982297]
 position = Vector2(0, -12)
 shape = SubResource("Shelf")
 
-[node name="YixiaoDesk" type="StaticBody2D" parent="Actors/Furniture"]
+[node name="YixiaoDesk" type="StaticBody2D" parent="Actors/Furniture" unique_id=930230290]
 position = Vector2(304, 249)
 collision_mask = 3
 
-[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/YixiaoDesk"]
+[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/YixiaoDesk" unique_id=1406560721]
 position = Vector2(0, -29)
 texture = ExtResource("reading_table")
 
-[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/YixiaoDesk"]
+[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/YixiaoDesk" unique_id=1448301293]
 position = Vector2(0, -12)
 shape = SubResource("Table")
 
-[node name="CatalogueDesk" type="StaticBody2D" parent="Actors/Furniture"]
+[node name="CatalogueDesk" type="StaticBody2D" parent="Actors/Furniture" unique_id=2009010869]
 position = Vector2(835, 646)
 collision_mask = 3
 
-[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/CatalogueDesk"]
+[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/CatalogueDesk" unique_id=1860029006]
 position = Vector2(0, -29)
 texture = ExtResource("catalogue_desk")
 
-[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/CatalogueDesk"]
+[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/CatalogueDesk" unique_id=1946012991]
 position = Vector2(0, -12)
 shape = SubResource("Desk")
 
-[node name="NorthStudyTable" type="StaticBody2D" parent="Actors/Furniture"]
+[node name="NorthStudyTable" type="StaticBody2D" parent="Actors/Furniture" unique_id=998286592]
 position = Vector2(974, 293)
 collision_mask = 3
 
-[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/NorthStudyTable"]
+[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/NorthStudyTable" unique_id=1694627911]
 position = Vector2(0, -29)
 texture = ExtResource("reading_table")
 
-[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/NorthStudyTable"]
+[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/NorthStudyTable" unique_id=1923927742]
 position = Vector2(0, -12)
 shape = SubResource("Table")
 
-[node name="SouthStudyTable" type="StaticBody2D" parent="Actors/Furniture"]
+[node name="SouthStudyTable" type="StaticBody2D" parent="Actors/Furniture" unique_id=1843049455]
 position = Vector2(210, 513)
 collision_mask = 3
 
-[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/SouthStudyTable"]
+[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/SouthStudyTable" unique_id=624057842]
 position = Vector2(0, -29)
 texture = ExtResource("reading_table")
 
-[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/SouthStudyTable"]
+[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/SouthStudyTable" unique_id=346784910]
 position = Vector2(0, -12)
 shape = SubResource("Table")
 
-[node name="StudyCommonsTable" type="StaticBody2D" parent="Actors/Furniture"]
+[node name="StudyCommonsTable" type="StaticBody2D" parent="Actors/Furniture" unique_id=1307864364]
 position = Vector2(778, 560)
 collision_mask = 3
 
-[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/StudyCommonsTable"]
+[node name="Sprite" type="Sprite2D" parent="Actors/Furniture/StudyCommonsTable" unique_id=932215221]
 position = Vector2(0, -29)
 texture = ExtResource("reading_table")
 
-[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/StudyCommonsTable"]
+[node name="Footprint" type="CollisionShape2D" parent="Actors/Furniture/StudyCommonsTable" unique_id=1205278004]
 position = Vector2(0, -12)
 shape = SubResource("Table")
 
-[node name="Chair00" type="Sprite2D" parent="Actors/Furniture"]
+[node name="Chair00" type="Sprite2D" parent="Actors/Furniture" unique_id=312973772]
 position = Vector2(304, 196)
-offset = Vector2(0, -18)
 texture = ExtResource("reading_chair")
+offset = Vector2(0, -18)
 
-[node name="Chair01" type="Sprite2D" parent="Actors/Furniture"]
+[node name="Chair01" type="Sprite2D" parent="Actors/Furniture" unique_id=1086028720]
 position = Vector2(280, 269)
-offset = Vector2(0, -18)
 texture = ExtResource("reading_chair")
+offset = Vector2(0, -18)
 
-[node name="Chair02" type="Sprite2D" parent="Actors/Furniture"]
+[node name="Chair02" type="Sprite2D" parent="Actors/Furniture" unique_id=1869682071]
 position = Vector2(329, 269)
-offset = Vector2(0, -18)
 texture = ExtResource("reading_chair")
+offset = Vector2(0, -18)
 
-[node name="Chair03" type="Sprite2D" parent="Actors/Furniture"]
+[node name="Chair03" type="Sprite2D" parent="Actors/Furniture" unique_id=1288619770]
 position = Vector2(953, 311)
-offset = Vector2(0, -18)
 texture = ExtResource("reading_chair")
+offset = Vector2(0, -18)
 
-[node name="Chair04" type="Sprite2D" parent="Actors/Furniture"]
+[node name="Chair04" type="Sprite2D" parent="Actors/Furniture" unique_id=1427956702]
 position = Vector2(994, 311)
-offset = Vector2(0, -18)
 texture = ExtResource("reading_chair")
+offset = Vector2(0, -18)
 
-[node name="Chair05" type="Sprite2D" parent="Actors/Furniture"]
+[node name="Chair05" type="Sprite2D" parent="Actors/Furniture" unique_id=1619645030]
 position = Vector2(188, 534)
-offset = Vector2(0, -18)
 texture = ExtResource("reading_chair")
+offset = Vector2(0, -18)
 
-[node name="Chair06" type="Sprite2D" parent="Actors/Furniture"]
+[node name="Chair06" type="Sprite2D" parent="Actors/Furniture" unique_id=298900073]
 position = Vector2(234, 534)
-offset = Vector2(0, -18)
 texture = ExtResource("reading_chair")
+offset = Vector2(0, -18)
 
-[node name="Chair07" type="Sprite2D" parent="Actors/Furniture"]
+[node name="Chair07" type="Sprite2D" parent="Actors/Furniture" unique_id=1562864161]
 position = Vector2(753, 580)
-offset = Vector2(0, -18)
 texture = ExtResource("reading_chair")
+offset = Vector2(0, -18)
 
-[node name="Chair08" type="Sprite2D" parent="Actors/Furniture"]
+[node name="Chair08" type="Sprite2D" parent="Actors/Furniture" unique_id=150056112]
 position = Vector2(801, 580)
-offset = Vector2(0, -18)
 texture = ExtResource("reading_chair")
+offset = Vector2(0, -18)
 
-[node name="Chair09" type="Sprite2D" parent="Actors/Furniture"]
+[node name="Chair09" type="Sprite2D" parent="Actors/Furniture" unique_id=1723770461]
 position = Vector2(835, 599)
-offset = Vector2(0, -18)
 texture = ExtResource("reading_chair")
+offset = Vector2(0, -18)
 
-[node name="Window00" type="Sprite2D" parent="Actors/Furniture"]
+[node name="Window00" type="Sprite2D" parent="Actors/Furniture" unique_id=887378876]
 position = Vector2(227, 124)
-offset = Vector2(0, -40)
 texture = ExtResource("window")
+offset = Vector2(0, -40)
 
-[node name="Window01" type="Sprite2D" parent="Actors/Furniture"]
+[node name="Window01" type="Sprite2D" parent="Actors/Furniture" unique_id=591207723]
 position = Vector2(556, 117)
-offset = Vector2(0, -40)
 texture = ExtResource("window")
+offset = Vector2(0, -40)
 
-[node name="Window02" type="Sprite2D" parent="Actors/Furniture"]
+[node name="Window02" type="Sprite2D" parent="Actors/Furniture" unique_id=1954412469]
 position = Vector2(979, 101)
-offset = Vector2(0, -40)
 texture = ExtResource("window")
+offset = Vector2(0, -40)
 
-[node name="Lantern00" type="Sprite2D" parent="Actors/Furniture"]
+[node name="Lantern00" type="Sprite2D" parent="Actors/Furniture" unique_id=1015136328]
 position = Vector2(454, 213)
-offset = Vector2(0, -29)
 texture = ExtResource("lantern")
+offset = Vector2(0, -29)
 
-[node name="Lantern01" type="Sprite2D" parent="Actors/Furniture"]
+[node name="Lantern01" type="Sprite2D" parent="Actors/Furniture" unique_id=1529668223]
 position = Vector2(698, 213)
-offset = Vector2(0, -29)
 texture = ExtResource("lantern")
+offset = Vector2(0, -29)
 
-[node name="Lantern02" type="Sprite2D" parent="Actors/Furniture"]
+[node name="Lantern02" type="Sprite2D" parent="Actors/Furniture" unique_id=956347111]
 position = Vector2(385, 624)
-offset = Vector2(0, -29)
 texture = ExtResource("lantern")
+offset = Vector2(0, -29)
 
-[node name="Lantern03" type="Sprite2D" parent="Actors/Furniture"]
+[node name="Lantern03" type="Sprite2D" parent="Actors/Furniture" unique_id=1984824850]
 position = Vector2(768, 624)
-offset = Vector2(0, -29)
 texture = ExtResource("lantern")
+offset = Vector2(0, -29)
 
-[node name="Lantern04" type="Sprite2D" parent="Actors/Furniture"]
+[node name="Lantern04" type="Sprite2D" parent="Actors/Furniture" unique_id=290186264]
 position = Vector2(174, 357)
-offset = Vector2(0, -29)
 texture = ExtResource("lantern")
+offset = Vector2(0, -29)
 
-[node name="Lantern05" type="Sprite2D" parent="Actors/Furniture"]
+[node name="Lantern05" type="Sprite2D" parent="Actors/Furniture" unique_id=1613998700]
 position = Vector2(1017, 335)
-offset = Vector2(0, -29)
 texture = ExtResource("lantern")
+offset = Vector2(0, -29)
 
-[node name="Olive00" type="Sprite2D" parent="Actors/Furniture"]
+[node name="Olive00" type="Sprite2D" parent="Actors/Furniture" unique_id=1342381124]
 position = Vector2(363, 684)
-offset = Vector2(0, -48)
 texture = ExtResource("olive")
+offset = Vector2(0, -48)
 
-[node name="Olive01" type="Sprite2D" parent="Actors/Furniture"]
+[node name="Olive01" type="Sprite2D" parent="Actors/Furniture" unique_id=39978618]
 position = Vector2(756, 708)
-offset = Vector2(0, -48)
 texture = ExtResource("olive")
+offset = Vector2(0, -48)
 
-[node name="Olive02" type="Sprite2D" parent="Actors/Furniture"]
+[node name="Olive02" type="Sprite2D" parent="Actors/Furniture" unique_id=230757172]
 position = Vector2(1090, 210)
-offset = Vector2(0, -48)
 texture = ExtResource("olive")
+offset = Vector2(0, -48)
 
-[node name="Olive03" type="Sprite2D" parent="Actors/Furniture"]
+[node name="Olive03" type="Sprite2D" parent="Actors/Furniture" unique_id=1755058767]
 position = Vector2(93, 652)
-offset = Vector2(0, -48)
 texture = ExtResource("olive")
+offset = Vector2(0, -48)
 
-[node name="Zephyr" parent="Actors" instance=ExtResource("zephyr")]
+[node name="Zephyr" parent="Actors" unique_id=1621803737 instance=ExtResource("zephyr")]
 position = Vector2(692, 623)
 
-[node name="AnimatedSprite2D" parent="Actors/Zephyr" index="0"]
+[node name="AnimatedSprite2D" parent="Actors/Zephyr" index="0" unique_id=439442258]
 animation = &"idle_s"
 
-[node name="Yixiao" parent="Actors" instance=ExtResource("yixiao")]
+[node name="Yixiao" parent="Actors" unique_id=291867409 instance=ExtResource("yixiao")]
 position = Vector2(304, 202)
 
-[node name="AnimatedSprite2D" parent="Actors/Yixiao" index="0"]
+[node name="AnimatedSprite2D" parent="Actors/Yixiao" index="0" unique_id=1282673576]
 animation = &"idle_s"
 
-[node name="SpawnPoints" type="Node2D" parent="."]
+[node name="SpawnPoints" type="Node2D" parent="." unique_id=1717290942]
 
-[node name="Default" type="Marker2D" parent="SpawnPoints"]
+[node name="Default" type="Marker2D" parent="SpawnPoints" unique_id=1648961546]
 position = Vector2(574, 725)
 
-[node name="DefaultLuna" type="Marker2D" parent="SpawnPoints"]
+[node name="DefaultLuna" type="Marker2D" parent="SpawnPoints" unique_id=581592412]
 position = Vector2(556, 736)
 
-[node name="ZephyrConversation" type="Area2D" parent="."]
+[node name="ZephyrConversation" type="Area2D" parent="." unique_id=1630528414]
 position = Vector2(692, 623)
 collision_layer = 0
 collision_mask = 2
@@ -440,22 +440,21 @@ script = ExtResource("conversation")
 timeline_path = "res://dialogic/timelines/act_02/library_zephyr.dtl"
 completed_story_flag = "Story.met_zephyr_at_library"
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="ZephyrConversation"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ZephyrConversation" unique_id=78160016]
 shape = SubResource("ZephyrZone")
 
-[node name="InteractionPrompt" type="Label" parent="ZephyrConversation"]
+[node name="InteractionPrompt" type="Label" parent="ZephyrConversation" unique_id=1173152444]
 visible = false
 z_index = 10
 offset_left = -12.0
 offset_top = -66.0
 offset_right = 12.0
 offset_bottom = -46.0
-mouse_filter = 2
 theme_override_font_sizes/font_size = 14
 text = "[E]"
 horizontal_alignment = 1
 
-[node name="YixiaoConversation" type="Area2D" parent="."]
+[node name="YixiaoConversation" type="Area2D" parent="." unique_id=1892382217]
 position = Vector2(304, 212)
 collision_layer = 0
 collision_mask = 2
@@ -464,22 +463,21 @@ timeline_path = "res://dialogic/timelines/act_02/yixiao_reading_room.dtl"
 required_story_flag = "Story.met_zephyr_at_library"
 completed_story_flag = "Story.visited_yixiao_at_library"
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="YixiaoConversation"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YixiaoConversation" unique_id=1123986790]
 shape = SubResource("YixiaoZone")
 
-[node name="InteractionPrompt" type="Label" parent="YixiaoConversation"]
+[node name="InteractionPrompt" type="Label" parent="YixiaoConversation" unique_id=1160006664]
 visible = false
 z_index = 10
 offset_left = -12.0
 offset_top = -66.0
 offset_right = 12.0
 offset_bottom = -46.0
-mouse_filter = 2
 theme_override_font_sizes/font_size = 14
 text = "[E]"
 horizontal_alignment = 1
 
-[node name="LibraryExit" type="Area2D" parent="."]
+[node name="LibraryExit" type="Area2D" parent="." unique_id=1973618606]
 position = Vector2(574, 762)
 collision_layer = 0
 collision_mask = 2
@@ -487,17 +485,16 @@ script = ExtResource("exit")
 destination_path = "res://scenes/locations/levant_city.tscn"
 destination_spawn = &"FromLibrary"
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="LibraryExit"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LibraryExit" unique_id=1351962922]
 shape = SubResource("Exit")
 
-[node name="InteractionPrompt" type="Label" parent="LibraryExit"]
+[node name="InteractionPrompt" type="Label" parent="LibraryExit" unique_id=1476203120]
 visible = false
 z_index = 10
 offset_left = -12.0
 offset_top = -66.0
 offset_right = 12.0
 offset_bottom = -46.0
-mouse_filter = 2
 theme_override_font_sizes/font_size = 14
 text = "[E]"
 horizontal_alignment = 1
