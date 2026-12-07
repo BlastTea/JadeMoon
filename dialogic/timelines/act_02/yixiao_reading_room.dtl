@@ -11,9 +11,8 @@ aluca: Yin Hua said you knew more about minerals than anyone she could think of.
 yixiao: Then she hasn't heard what happened. Sit down. It might take a while.
 yixiao: Master Gyou-Li and I took a stone to an exhibition. We were certain it was rare jade. It turned out to be a fake.
 yixiao: After that, he dropped the project. I've been reading everything I can find, but every time I pick up a sample I think about getting it wrong again.
-luna: What if we practice together? We can start with a few ordinary stones.
-aluca: The competition can wait. You can decide after we've practiced.
-yixiao: Let me think about it. Leave the book here, would you? I'd like to finish this page.
+luna: How about we train together?
+yixiao: Bring me a genuine jade sample from the Chasm. I'll show you what I overlooked back then.
 
 set {Story.visited_yixiao_at_library} = true
 leave --All--
