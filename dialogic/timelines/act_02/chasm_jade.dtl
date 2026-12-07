@@ -1,0 +1,9 @@
+join aluca (neutral) left
+join luna (neutral) right
+
+luna: Gilang and Mitro are both gone. Look, there's something on the ground.
+aluca: The jade. Let's take it back to Yixiao.
+
+set {Story.chasm_jade_collected} = true
+leave --All--
+[end_timeline]

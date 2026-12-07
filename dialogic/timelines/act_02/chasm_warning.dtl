@@ -1,0 +1,8 @@
+join aluca (neutral) left
+
+[b]Penjaga Tambang[/b] — Cari giok? Ada monster yang mengguncang lorong. Cuma satu toko yang masih buka di bawah. Tanya penjaganya sebelum kalian masuk lebih jauh.
+aluca: Kami akan cari toko itu.
+
+set {Story.heard_chasm_warning} = true
+leave --All--
+[end_timeline]

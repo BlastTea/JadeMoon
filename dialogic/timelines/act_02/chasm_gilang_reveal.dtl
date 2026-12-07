@@ -1,0 +1,10 @@
+join aluca (neutral) left
+
+aluca: Nusantara 25 Jam. You're the shopkeeper from Levant.
+[b]Shopkeeper[/b] — You remembered. The name's Gilang.
+join gilang (neutral) right
+gilang: I'll help you get the jade. That's Mitro down there. I beat him once. I'll do it again.
+
+set {Story.gilang_revealed} = true
+leave --All--
+[end_timeline]

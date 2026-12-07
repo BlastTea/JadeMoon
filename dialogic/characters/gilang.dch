@@ -1,0 +1,19 @@
+{
+"@path": "res://addons/dialogic/Resources/character.gd",
+"@subpath": NodePath(""),
+&"color": Color(1, 1, 1, 1),
+&"default_portrait": "neutral",
+&"display_name": "Gilang",
+&"portraits": {
+"neutral": {
+"export_overrides": {
+"image": "\"res://features/chasm/phase_two/assets/mc/Mr G (idle) 1.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+}
+},
+&"scale": 1
+}

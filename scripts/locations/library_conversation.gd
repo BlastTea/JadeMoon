@@ -2,6 +2,7 @@ extends Area2D
 
 @export_file("*.dtl") var timeline_path: String
 @export var required_story_flag: String
+@export var second_required_story_flag: String
 @export var completed_story_flag: String
 
 @onready var prompt: Label = $InteractionPrompt
@@ -22,5 +23,17 @@ func _can_interact() -> bool:
 		return false
 	for body in get_overlapping_bodies():
 		if body is AlucaPlayer and body.movement_enabled:
-			return (required_story_flag.is_empty() or Dialogic.VAR.get_variable(required_story_flag, false)) +				and not Dialogic.VAR.get_variable(completed_story_flag, false)
+			var requirement_met := (
+				required_story_flag.is_empty()
+				or bool(Dialogic.VAR.get_variable(required_story_flag, false))
+			)
+			var second_requirement_met := (
+				second_required_story_flag.is_empty()
+				or bool(Dialogic.VAR.get_variable(second_required_story_flag, false))
+			)
+			var is_completed := (
+				not completed_story_flag.is_empty()
+				and bool(Dialogic.VAR.get_variable(completed_story_flag, false))
+			)
+			return requirement_met and second_requirement_met and not is_completed
 	return false

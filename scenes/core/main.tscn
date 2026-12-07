@@ -1,8 +1,33 @@
 [gd_scene format=3 uid="uid://s20p6t0di8yn"]
 
 [ext_resource type="Script" uid="uid://7dd8qqulkfp3" path="res://scripts/core/main.gd" id="1_fgbdc"]
+[ext_resource type="Script" path="res://scripts/ui/dialogue_skip_button.gd" id="2_dialogue_skip"]
+
+[sub_resource type="InputEventKey" id="InputEventKey_skip"]
+physical_keycode = 75
+
+[sub_resource type="Shortcut" id="Shortcut_skip"]
+events = [SubResource("InputEventKey_skip")]
 
 [node name="Main" type="Node2D" unique_id=143473489]
 script = ExtResource("1_fgbdc")
 
 [node name="LocationRoot" type="Node2D" parent="." unique_id=1841800537]
+
+[node name="DialogueControls" type="CanvasLayer" parent="."]
+layer = 100
+
+[node name="SkipButton" type="Button" parent="DialogueControls"]
+visible = false
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -184.0
+offset_top = 16.0
+offset_right = -16.0
+offset_bottom = 52.0
+grow_horizontal = 0
+focus_mode = 0
+shortcut = SubResource("Shortcut_skip")
+text = "Skip [K]"
+script = ExtResource("2_dialogue_skip")

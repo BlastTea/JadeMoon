@@ -15,6 +15,8 @@
 [ext_resource type="PackedScene" uid="uid://rl6xkegbwdlm" path="res://scenes/characters/yixiao.tscn" id="yixiao"]
 [ext_resource type="PackedScene" uid="uid://dah81m4b8j68n" path="res://scenes/characters/zephyr.tscn" id="zephyr"]
 
+[ext_resource type="PackedScene" path="res://scenes/ui/levant_objective.tscn" id="levant_objective"]
+
 [sub_resource type="TileSetAtlasSource" id="Atlas_original"]
 texture = ExtResource("original")
 texture_region_size = Vector2i(32, 32)
@@ -446,12 +448,13 @@ shape = SubResource("ZephyrZone")
 [node name="InteractionPrompt" type="Label" parent="ZephyrConversation" unique_id=1173152444]
 visible = false
 z_index = 10
-offset_left = -12.0
+offset_left = -130.0
 offset_top = -66.0
-offset_right = 12.0
-offset_bottom = -46.0
+offset_right = 130.0
+offset_bottom = -44.0
+mouse_filter = 2
 theme_override_font_sizes/font_size = 14
-text = "[E]"
+text = "[E] Bicara dengan Zephyr"
 horizontal_alignment = 1
 
 [node name="YixiaoConversation" type="Area2D" parent="." unique_id=1892382217]
@@ -461,7 +464,7 @@ collision_mask = 2
 script = ExtResource("conversation")
 timeline_path = "res://dialogic/timelines/act_02/yixiao_reading_room.dtl"
 required_story_flag = "Story.met_zephyr_at_library"
-completed_story_flag = "Story.visited_yixiao_at_library"
+completed_story_flag = "Story.accepted_chasm_jade_request"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="YixiaoConversation" unique_id=1123986790]
 shape = SubResource("YixiaoZone")
@@ -469,12 +472,13 @@ shape = SubResource("YixiaoZone")
 [node name="InteractionPrompt" type="Label" parent="YixiaoConversation" unique_id=1160006664]
 visible = false
 z_index = 10
-offset_left = -12.0
+offset_left = -130.0
 offset_top = -66.0
-offset_right = 12.0
-offset_bottom = -46.0
+offset_right = 130.0
+offset_bottom = -44.0
+mouse_filter = 2
 theme_override_font_sizes/font_size = 14
-text = "[E]"
+text = "[E] Bicara dengan Yixiao"
 horizontal_alignment = 1
 
 [node name="LibraryExit" type="Area2D" parent="." unique_id=1973618606]
@@ -491,13 +495,17 @@ shape = SubResource("Exit")
 [node name="InteractionPrompt" type="Label" parent="LibraryExit" unique_id=1476203120]
 visible = false
 z_index = 10
-offset_left = -12.0
-offset_top = -66.0
-offset_right = 12.0
-offset_bottom = -46.0
+offset_left = -130.0
+offset_top = -44.0
+offset_right = 130.0
+offset_bottom = -22.0
+mouse_filter = 2
 theme_override_font_sizes/font_size = 14
-text = "[E]"
+text = "[E] Kembali ke Akademiya"
 horizontal_alignment = 1
+
+[node name="LevantObjective" parent="." instance=ExtResource("levant_objective")]
+inside_library = true
 
 [editable path="Actors/Zephyr"]
 [editable path="Actors/Yixiao"]
