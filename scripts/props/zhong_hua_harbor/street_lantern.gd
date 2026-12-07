@@ -30,10 +30,6 @@ func _process(_delta: float) -> void:
 
 	var glow_alpha := float(lerp(glow_alpha_min, glow_alpha_max, flicker))
 	var glow_scale := float(lerp(glow_scale_min, glow_scale_max, flicker))
-	var brightness := float(lerp(sprite_brightness_min, sprite_brightness_max, flicker))
 
 	glow.modulate.a = glow_alpha
 	glow.scale = Vector2.ONE * glow_scale
-
-	if global_position.y < -top_remove_margin:
-		queue_free()
