@@ -1,0 +1,13 @@
+join aluca (neutral) left
+join luna (neutral) center
+join zephyr (neutral) right
+
+aluca: Excuse me. We're looking for Yixiao. Yin Hua sent us.
+zephyr: See the small reading room on the left, beyond the shelves? She's at the desk by the window.
+luna: Has she been here long?
+zephyr: Since I got here. She said she was busy, but she might listen if you tell her who sent you.
+aluca: Thanks. We'll take it from here.
+
+set {Story.met_zephyr_at_library} = true
+leave --All--
+[end_timeline]

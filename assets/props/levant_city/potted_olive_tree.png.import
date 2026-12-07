@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://gqk43tg3n7h6"
-path="res://.godot/imported/stone_to_grass_32px.png-9b4ac8da32216be94b9cff7cd0852598.ctex"
+uid="uid://c11xyrt86jhv0"
+path="res://.godot/imported/potted_olive_tree.png-24fc8e5d4641abe991910ff84e45899e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/tilesets/levant_city/stone_to_grass_32px.png"
-dest_files=["res://.godot/imported/stone_to_grass_32px.png-9b4ac8da32216be94b9cff7cd0852598.ctex"]
+source_file="res://assets/props/levant_city/potted_olive_tree.png"
+dest_files=["res://.godot/imported/potted_olive_tree.png-24fc8e5d4641abe991910ff84e45899e.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=3
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0
