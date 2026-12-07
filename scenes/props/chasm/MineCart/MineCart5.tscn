@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://dgacm7kgc6gx6"]
+
+[ext_resource type="Texture2D" uid="uid://2rq8mggnou5t" path="res://assets/props/Chasm/mine cart/rusty_iron_mining_cart_filled_5.png" id="1_c4028"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bxm7v"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_c4028")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7hg8k"]
+size = Vector2(44, 36)
+
+[node name="Batu Giok 1" type="StaticBody2D" unique_id=1364432525]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=698690517]
+position = Vector2(24, 24)
+sprite_frames = SubResource("SpriteFrames_bxm7v")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=595150300]
+position = Vector2(24, 29)
+shape = SubResource("RectangleShape2D_7hg8k")
+debug_color = Color(1, 0.003921569, 0, 0.41960785)

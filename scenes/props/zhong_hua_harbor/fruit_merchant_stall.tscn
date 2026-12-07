@@ -5,6 +5,30 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1lses"]
 size = Vector2(120, 50)
 
+[sub_resource type="Gradient" id="Gradient_sbe8q"]
+offsets = PackedFloat32Array(0, 0.32822084, 0.63496935, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0.8, 0.8, 0.8, 1, 0.23137255, 0.23137255, 0.23137255, 1, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_sbe8q"]
+gradient = SubResource("Gradient_sbe8q")
+width = 256
+height = 256
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[sub_resource type="Gradient" id="Gradient_s8o6k"]
+offsets = PackedFloat32Array(0, 0.2791411, 0.64723927, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0.8, 0.8, 0.8, 1, 0.23137255, 0.23137255, 0.23137255, 1, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_s8o6k"]
+gradient = SubResource("Gradient_s8o6k")
+width = 256
+height = 256
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
 [node name="FruitMerchantStall" type="StaticBody2D" unique_id=1508207194]
 collision_mask = 3
 
@@ -16,3 +40,17 @@ texture = ExtResource("1_ffjxh")
 position = Vector2(-1, -25)
 shape = SubResource("RectangleShape2D_1lses")
 debug_color = Color(1, 0, 0, 0.41960785)
+
+[node name="LanternLightLeft" type="PointLight2D" parent="." unique_id=620224776]
+position = Vector2(-58, 0)
+color = Color(1, 0.8039216, 0.52156866, 1)
+energy = 0.55
+texture = SubResource("GradientTexture2D_sbe8q")
+texture_scale = 0.7
+
+[node name="LanternLightRight" type="PointLight2D" parent="." unique_id=870567980]
+position = Vector2(58, 0)
+color = Color(1, 0.8039216, 0.52156866, 1)
+energy = 0.55
+texture = SubResource("GradientTexture2D_s8o6k")
+texture_scale = 0.7
