@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://kwk24vofm4op"]
+
+[ext_resource type="Texture2D" uid="uid://c3n38pph3prso" path="res://assets/props/Chasm/Stones/One_loose_compact_rubble_arran.png" id="1_4lmpo"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bxm7v"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_4lmpo")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7hg8k"]
+size = Vector2(44, 34)
+
+[node name="Batu Giok 1" type="StaticBody2D" unique_id=1364432525]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=698690517]
+position = Vector2(24, 30.999998)
+scale = Vector2(0.48958334, 0.47916666)
+sprite_frames = SubResource("SpriteFrames_bxm7v")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=595150300]
+position = Vector2(24, 30)
+shape = SubResource("RectangleShape2D_7hg8k")
+debug_color = Color(1, 0.003921569, 0, 0.41960785)
