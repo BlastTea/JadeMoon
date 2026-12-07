@@ -34,10 +34,11 @@ directories/dch_directory={
 directories/dtl_directory={
 "competition_notice": "res://dialogic/timelines/act_01/competition_notice.dtl",
 "festival_intro": "res://dialogic/timelines/act_01/festival_intro.dtl",
+"inn_rest": "res://dialogic/timelines/act_01/inn_rest.dtl",
 "library_zephyr": "res://dialogic/timelines/act_02/library_zephyr.dtl",
 "we_have_just_arrived": "res://dialogic/timelines/act_01/we_have_just_arrived.dtl",
-"yixiao_reading_room": "res://dialogic/timelines/act_02/yixiao_reading_room.dtl",
-"yin_hua_directions": "res://dialogic/timelines/act_01/yin_hua_directions.dtl"
+"yin_hua_directions": "res://dialogic/timelines/act_01/yin_hua_directions.dtl",
+"yixiao_reading_room": "res://dialogic/timelines/act_02/yixiao_reading_room.dtl"
 }
 layout/style_directory={
 "": "res://dialogic/styles/default_style.tres",
@@ -48,12 +49,14 @@ layout/style_list=["res://dialogic/styles/default_style.tres"]
 layout/default_style="res://dialogic/styles/default_style.tres"
 variables={
 "Story": {
+"arrived_at_harbor": false,
 "asked_levant_directions": false,
 "explored_festival": false,
 "festival_intro_seen": false,
 "met_zephyr_at_library": false,
-"visited_yixiao_at_library": false,
-"visited_competition": false
+"rested_at_harbor_inn": false,
+"visited_competition": false,
+"visited_yixiao_at_library": false
 }
 }
 text/letter_speed=0.025

@@ -19,14 +19,22 @@
 [ext_resource type="PackedScene" uid="uid://ebscibhtt1k8" path="res://scenes/props/zhong_hua_harbor/street_lantern.tscn" id="16_aloux"]
 [ext_resource type="PackedScene" uid="uid://lsgfi2d2xaji" path="res://scenes/props/zhong_hua_harbor/wooden_mooring_post.tscn" id="17_6o4cx"]
 [ext_resource type="PackedScene" uid="uid://d3h8b68h0y43y" path="res://scenes/props/zhong_hua_harbor/courtyard_residence.tscn" id="17_sxa8h"]
+[ext_resource type="PackedScene" uid="uid://dfdx2f5e7wnqd" path="res://scenes/props/zhong_hua_harbor/wooden_bench_s.tscn" id="19_jhxm0"]
+[ext_resource type="PackedScene" uid="uid://k4cfi3w25vc6" path="res://scenes/props/zhong_hua_harbor/horizontal_festival_lantern.tscn" id="20_bvvay"]
 [ext_resource type="PackedScene" uid="uid://csq4c3lm5j63d" path="res://scenes/props/zhong_hua_harbor/two_storey_house.tscn" id="20_mxtha"]
 [ext_resource type="PackedScene" uid="uid://cg3kfia2ar05k" path="res://scenes/characters/npc_2.tscn" id="21_2sivc"]
+[ext_resource type="PackedScene" uid="uid://d2qhc6watdoh3" path="res://scenes/props/zhong_hua_harbor/inn.tscn" id="21_fola5"]
 [ext_resource type="PackedScene" uid="uid://b48qli4d4n7hu" path="res://scenes/characters/npc_1.tscn" id="21_ld6nr"]
+[ext_resource type="PackedScene" uid="uid://p1jktycheare" path="res://scenes/props/zhong_hua_harbor/house_east.tscn" id="22_hy574"]
 [ext_resource type="PackedScene" uid="uid://to4tc5dcr0hr" path="res://scenes/characters/npc_3.tscn" id="23_2sivc"]
+[ext_resource type="PackedScene" uid="uid://o4uvbua1ipxk" path="res://scenes/props/zhong_hua_harbor/house_west.tscn" id="23_gtuaq"]
 [ext_resource type="PackedScene" uid="uid://7v3fmqsyf4fc" path="res://scenes/characters/npc_4.tscn" id="23_x7vgq"]
 [ext_resource type="PackedScene" uid="uid://ddufisaopivsx" path="res://scenes/characters/npc_5.tscn" id="25_aui88"]
-
-[ext_resource type="Script" path="res://scripts/locations/location_exit.gd" id="Script_levant_departure"]
+[ext_resource type="PackedScene" uid="uid://ea8sy54mrxwv" path="res://scenes/props/zhong_hua_harbor/unfinished_stage.tscn" id="32_kqd0i"]
+[ext_resource type="PackedScene" uid="uid://dyh0ggylxx3uw" path="res://scenes/props/zhong_hua_harbor/water_fountain.tscn" id="33_fsxy0"]
+[ext_resource type="PackedScene" uid="uid://crbtievnvdoe7" path="res://scenes/characters/npc_6.tscn" id="npc6"]
+[ext_resource type="PackedScene" uid="uid://4lddweq3gbb7" path="res://scenes/characters/npc_7.tscn" id="npc7"]
+[ext_resource type="Script" uid="uid://hixmuobaylxj" path="res://scripts/locations/harbor_departure.gd" id="Script_levant_departure"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tg2qg"]
 texture = ExtResource("1_o63le")
@@ -1401,7 +1409,7 @@ size = Vector2(6, 744)
 size = Vector2(96, 20)
 
 [sub_resource type="RectangleShape2D" id="Shape_levant_departure"]
-size = Vector2(38, 13)
+size = Vector2(135, 34.5)
 
 [node name="ZhongHuaHarbor" type="Node2D" unique_id=1516742797]
 script = ExtResource("13_festival")
@@ -1441,7 +1449,7 @@ position = Vector2(-117, 25)
 texture = ExtResource("7_0foby")
 
 [node name="NoticeBoard" parent="Actors/Decorations" unique_id=1212958629 instance=ExtResource("9_0foby")]
-position = Vector2(-124, -929)
+position = Vector2(-361, -918)
 
 [node name="StreetLantern" parent="Actors/Decorations" unique_id=615774913 instance=ExtResource("16_aloux")]
 position = Vector2(224, -40)
@@ -1450,10 +1458,28 @@ position = Vector2(224, -40)
 position = Vector2(-224, -40)
 
 [node name="StreetLantern3" parent="Actors/Decorations" unique_id=1156384312 instance=ExtResource("16_aloux")]
-position = Vector2(-103, -335)
+position = Vector2(-103, -305)
+
+[node name="StreetLantern6" parent="Actors/Decorations" unique_id=203762692 instance=ExtResource("16_aloux")]
+position = Vector2(-270, -305)
+
+[node name="StreetLantern10" parent="Actors/Decorations" unique_id=1198372652 instance=ExtResource("16_aloux")]
+position = Vector2(-430, -305)
 
 [node name="StreetLantern4" parent="Actors/Decorations" unique_id=1302700213 instance=ExtResource("16_aloux")]
-position = Vector2(103, -335)
+position = Vector2(103, -305)
+
+[node name="StreetLantern7" parent="Actors/Decorations" unique_id=1644080371 instance=ExtResource("16_aloux")]
+position = Vector2(70, 10)
+
+[node name="StreetLantern8" parent="Actors/Decorations" unique_id=802995825 instance=ExtResource("16_aloux")]
+position = Vector2(-70, 10)
+
+[node name="StreetLantern5" parent="Actors/Decorations" unique_id=2062244525 instance=ExtResource("16_aloux")]
+position = Vector2(269, -305)
+
+[node name="StreetLantern9" parent="Actors/Decorations" unique_id=843814026 instance=ExtResource("16_aloux")]
+position = Vector2(429, -305)
 
 [node name="WoodenMooringPost" parent="Actors/Decorations" unique_id=1372513840 instance=ExtResource("17_6o4cx")]
 position = Vector2(-220, 11)
@@ -1467,8 +1493,14 @@ position = Vector2(-169, -278)
 [node name="TwoStoreyHouse" parent="Actors/Decorations" unique_id=530412506 instance=ExtResource("20_mxtha")]
 position = Vector2(-482, -940)
 
+[node name="TwoStoreyHouse2" parent="Actors/Decorations" unique_id=491827776 instance=ExtResource("20_mxtha")]
+position = Vector2(248, -940)
+
 [node name="CourtyardResidence" parent="Actors/Decorations" unique_id=1824967970 instance=ExtResource("17_sxa8h")]
-position = Vector2(-267, -940)
+position = Vector2(-250, -940)
+
+[node name="CourtyardResidence2" parent="Actors/Decorations" unique_id=668419493 instance=ExtResource("17_sxa8h")]
+position = Vector2(467, -940)
 
 [node name="OarBoatW" parent="Actors/Decorations" unique_id=283707155 instance=ExtResource("9_mkv7d")]
 z_index = 1
@@ -1477,6 +1509,91 @@ position = Vector2(-173, -270)
 [node name="SailBoatW" parent="Actors/Decorations" unique_id=1681487790 instance=ExtResource("16_3icc3")]
 z_index = 1
 position = Vector2(-12, 21)
+
+[node name="WoodenBenchS" parent="Actors/Decorations" unique_id=740498910 instance=ExtResource("19_jhxm0")]
+position = Vector2(-161, -305)
+
+[node name="WoodenBenchS4" parent="Actors/Decorations" unique_id=184091912 instance=ExtResource("19_jhxm0")]
+position = Vector2(-327, -305)
+
+[node name="WoodenBenchS6" parent="Actors/Decorations" unique_id=1905615179 instance=ExtResource("19_jhxm0")]
+position = Vector2(-487, -305)
+
+[node name="WoodenBenchS2" parent="Actors/Decorations" unique_id=758235287 instance=ExtResource("19_jhxm0")]
+position = Vector2(161, -305)
+
+[node name="WoodenBenchS3" parent="Actors/Decorations" unique_id=1711258642 instance=ExtResource("19_jhxm0")]
+position = Vector2(327, -305)
+
+[node name="WoodenBenchS5" parent="Actors/Decorations" unique_id=1981504259 instance=ExtResource("19_jhxm0")]
+position = Vector2(487, -305)
+
+[node name="Inn" parent="Actors/Decorations" unique_id=959389486 instance=ExtResource("21_fola5")]
+position = Vector2(0, -940)
+
+[node name="HorizontalFestivalLantern" parent="Actors/Decorations" unique_id=365866180 instance=ExtResource("20_bvvay")]
+z_index = 1
+position = Vector2(0, -348)
+
+[node name="HorizontalFestivalLantern2" parent="Actors/Decorations" unique_id=1448891808 instance=ExtResource("20_bvvay")]
+z_index = 1
+position = Vector2(0, -530)
+
+[node name="HorizontalFestivalLantern3" parent="Actors/Decorations" unique_id=1191632915 instance=ExtResource("20_bvvay")]
+z_index = 1
+position = Vector2(0, -557)
+
+[node name="HorizontalFestivalLantern4" parent="Actors/Decorations" unique_id=1748950489 instance=ExtResource("20_bvvay")]
+z_index = 1
+position = Vector2(0, -495)
+
+[node name="HouseEast" parent="Actors/Decorations" unique_id=1068807512 instance=ExtResource("22_hy574")]
+position = Vector2(-168, -485)
+
+[node name="HouseWest" parent="Actors/Decorations" unique_id=475989905 instance=ExtResource("23_gtuaq")]
+position = Vector2(168, -485)
+
+[node name="HorizontalFestivalLantern5" parent="Actors/Decorations" unique_id=866053995 instance=ExtResource("20_bvvay")]
+z_index = 1
+position = Vector2(0, -630)
+
+[node name="HorizontalFestivalLantern6" parent="Actors/Decorations" unique_id=1833119136 instance=ExtResource("20_bvvay")]
+z_index = 1
+position = Vector2(0, -657)
+
+[node name="HorizontalFestivalLantern7" parent="Actors/Decorations" unique_id=1649665472 instance=ExtResource("20_bvvay")]
+z_index = 1
+position = Vector2(0, -595)
+
+[node name="HouseEast2" parent="Actors/Decorations" unique_id=2059156484 instance=ExtResource("22_hy574")]
+position = Vector2(-168, -585)
+
+[node name="HouseWest2" parent="Actors/Decorations" unique_id=1666731291 instance=ExtResource("23_gtuaq")]
+position = Vector2(168, -585)
+
+[node name="HorizontalFestivalLantern8" parent="Actors/Decorations" unique_id=1116788762 instance=ExtResource("20_bvvay")]
+z_index = 1
+position = Vector2(0, -727)
+
+[node name="HorizontalFestivalLantern9" parent="Actors/Decorations" unique_id=1068898060 instance=ExtResource("20_bvvay")]
+z_index = 1
+position = Vector2(0, -754)
+
+[node name="HorizontalFestivalLantern10" parent="Actors/Decorations" unique_id=1792805483 instance=ExtResource("20_bvvay")]
+z_index = 1
+position = Vector2(0, -692)
+
+[node name="HouseEast3" parent="Actors/Decorations" unique_id=528779453 instance=ExtResource("22_hy574")]
+position = Vector2(-168, -682)
+
+[node name="HouseWest3" parent="Actors/Decorations" unique_id=1369289512 instance=ExtResource("23_gtuaq")]
+position = Vector2(168, -682)
+
+[node name="UnfinishedStage" parent="Actors/Decorations" unique_id=969721207 instance=ExtResource("32_kqd0i")]
+position = Vector2(-412, -662)
+
+[node name="WaterFountain" parent="Actors/Decorations" unique_id=1421800678 instance=ExtResource("33_fsxy0")]
+position = Vector2(389, -689)
 
 [node name="YinHua" parent="Actors" unique_id=192140633 instance=ExtResource("14_yin_hua")]
 visible = false
@@ -1496,6 +1613,72 @@ position = Vector2(394, -421)
 
 [node name="Npc5" parent="Actors" unique_id=50257249 instance=ExtResource("25_aui88")]
 position = Vector2(0, -502)
+route_path = NodePath("../../Npc5Route")
+
+[node name="Npc6" parent="Actors" unique_id=1192942464 instance=ExtResource("npc6")]
+position = Vector2(320, -820)
+route_path = NodePath("../../Npc6Route")
+
+[node name="Npc7" parent="Actors" unique_id=820902076 instance=ExtResource("npc7")]
+position = Vector2(-400, -820)
+route_path = NodePath("../../Npc7Route")
+
+[node name="Npc5Route" type="Node2D" parent="." unique_id=1978903794]
+
+[node name="MarketLane" type="Marker2D" parent="Npc5Route" unique_id=1760778262]
+position = Vector2(0, -368)
+
+[node name="SouthPlaza" type="Marker2D" parent="Npc5Route" unique_id=614695657]
+position = Vector2(0, -780)
+
+[node name="PlazaEast" type="Marker2D" parent="Npc5Route" unique_id=1405997352]
+position = Vector2(120, -780)
+
+[node name="InnEast" type="Marker2D" parent="Npc5Route" unique_id=38455425]
+position = Vector2(120, -840)
+
+[node name="InnWest" type="Marker2D" parent="Npc5Route" unique_id=1121064389]
+position = Vector2(-120, -840)
+
+[node name="PlazaWest" type="Marker2D" parent="Npc5Route" unique_id=1282493261]
+position = Vector2(-120, -780)
+
+[node name="PlazaReturn" type="Marker2D" parent="Npc5Route" unique_id=1018947047]
+position = Vector2(0, -780)
+
+[node name="Npc6Route" type="Node2D" parent="." unique_id=98312062]
+
+[node name="UpperQuay" type="Marker2D" parent="Npc6Route" unique_id=736543393]
+position = Vector2(500, -820)
+
+[node name="EastPromenade" type="Marker2D" parent="Npc6Route" unique_id=462957987]
+position = Vector2(500, -600)
+
+[node name="FountainSouth" type="Marker2D" parent="Npc6Route" unique_id=1672101518]
+position = Vector2(260, -600)
+
+[node name="FountainWest" type="Marker2D" parent="Npc6Route" unique_id=499863917]
+position = Vector2(260, -820)
+
+[node name="InnSide" type="Marker2D" parent="Npc6Route" unique_id=556901158]
+position = Vector2(320, -820)
+
+[node name="Npc7Route" type="Node2D" parent="." unique_id=726891965]
+
+[node name="UpperPromenade" type="Marker2D" parent="Npc7Route" unique_id=1588897595]
+position = Vector2(-540, -820)
+
+[node name="StageWest" type="Marker2D" parent="Npc7Route" unique_id=935018927]
+position = Vector2(-540, -560)
+
+[node name="StageSouth" type="Marker2D" parent="Npc7Route" unique_id=826573492]
+position = Vector2(-270, -560)
+
+[node name="StageEast" type="Marker2D" parent="Npc7Route" unique_id=645637783]
+position = Vector2(-270, -820)
+
+[node name="NoticeSide" type="Marker2D" parent="Npc7Route" unique_id=379668323]
+position = Vector2(-400, -820)
 
 [node name="SpawnPoints" type="Node2D" parent="." unique_id=1102122859]
 
@@ -1504,6 +1687,12 @@ position = Vector2(20, 0)
 
 [node name="DefaultLuna" type="Marker2D" parent="SpawnPoints" unique_id=1185360321]
 position = Vector2(-20, 0)
+
+[node name="AfterInn" type="Marker2D" parent="SpawnPoints" unique_id=1133833918]
+position = Vector2(0, -902)
+
+[node name="AfterInnLuna" type="Marker2D" parent="SpawnPoints" unique_id=1532640834]
+position = Vector2(-28, -890)
 
 [node name="WorldBounds" type="Node2D" parent="." unique_id=41535713]
 
@@ -1551,25 +1740,24 @@ position = Vector2(32, -296)
 [node name="YinHuaWaiting" type="Marker2D" parent="FestivalIntroPoints" unique_id=1473744035]
 position = Vector2(64, -285)
 
-[node name="LevantDeparture" type="Area2D" parent="."]
+[node name="LevantDeparture" type="Area2D" parent="." unique_id=798301343]
 collision_layer = 0
 collision_mask = 2
 script = ExtResource("Script_levant_departure")
 destination_path = "res://scenes/locations/levant_city.tscn"
-required_story_flag = "Story.asked_levant_directions"
+required_story_flag = "Story.rested_at_harbor_inn"
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="LevantDeparture"]
-position = Vector2(61, -20)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LevantDeparture" unique_id=606979]
+position = Vector2(0, -4)
 shape = SubResource("Shape_levant_departure")
 
-[node name="InteractionPrompt" type="Label" parent="LevantDeparture"]
+[node name="InteractionPrompt" type="Label" parent="LevantDeparture" unique_id=152835890]
 visible = false
 z_index = 10
-offset_left = 49.0
-offset_top = -88.0
-offset_right = 73.0
-offset_bottom = -68.0
-mouse_filter = 2
+offset_left = -11.0
+offset_top = -58.0
+offset_right = 13.0
+offset_bottom = -38.0
 theme_override_font_sizes/font_size = 14
 text = "[E]"
 horizontal_alignment = 1

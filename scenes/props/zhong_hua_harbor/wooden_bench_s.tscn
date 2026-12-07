@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dfdx2f5e7wnqd"]
+
+[ext_resource type="Texture2D" uid="uid://dp7pxx14vlj3q" path="res://assets/props/zhong_hua_harbor/wooden_bench_s.png" id="1_gnk5r"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1lses"]
+size = Vector2(78, 28)
+
+[node name="WoodenBenchS" type="StaticBody2D" unique_id=740498910]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1255300462]
+position = Vector2(0, -26)
+texture = ExtResource("1_gnk5r")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1366236233]
+position = Vector2(0, -14)
+shape = SubResource("RectangleShape2D_1lses")
+debug_color = Color(1, 0, 0, 0.41960785)
