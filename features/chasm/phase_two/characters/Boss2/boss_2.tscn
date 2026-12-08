@@ -1,18 +1,18 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://dpaa7kmk2mi4t"]
 
-[ext_resource type="Script" path="res://features/chasm/phase_two/characters/Boss2/mitro_cycle_2.gd" id="1"]
-[ext_resource type="Texture2D" path="res://features/chasm/phase_two/assets/boss/stage2/phase2_128.png" id="4"]
-[ext_resource type="Texture2D" path="res://features/chasm/phase_two/assets/stages/stage_2/effects/efek_mitro_emas.png" id="5"]
-[ext_resource type="Texture2D" path="res://features/chasm/phase_two/assets/stages/stage_2/effects/pecahan_emas.png" id="6"]
-[ext_resource type="Script" path="res://features/chasm/phase_two/addons/finite_state_machine/finite_state_machine.gd" id="9_fsm"]
-[ext_resource type="Script" path="res://features/chasm/phase_two/characters/Boss2/States/enter.gd" id="10_enter"]
-[ext_resource type="Script" path="res://features/chasm/phase_two/characters/Boss2/States/wander.gd" id="11_wander"]
-[ext_resource type="Script" path="res://features/chasm/phase_two/characters/Boss2/States/attack.gd" id="12_attack"]
-[ext_resource type="Script" path="res://features/chasm/phase_two/characters/Boss2/States/evaluate.gd" id="13_evaluate"]
-[ext_resource type="Script" path="res://features/chasm/phase_two/characters/Boss2/States/exit.gd" id="14_exit"]
-[ext_resource type="Script" path="res://features/chasm/phase_two/characters/Boss2/States/recovery.gd" id="15_recovery"]
-[ext_resource type="Script" path="res://features/chasm/phase_two/characters/Boss2/States/dash.gd" id="16_dash"]
-[ext_resource type="Texture2D" path="res://features/chasm/phase_two/assets/stages/stage_2/effects/efek_dash_mitro.png" id="17_dash_fx"]
+[ext_resource type="Script" uid="uid://cxv86f60g04gh" path="res://features/chasm/phase_two/characters/Boss2/mitro_cycle_2.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cmkiht8s3o0b4" path="res://features/chasm/phase_two/assets/boss/stage2/phase2_128.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://b8p4x5qq7qsb1" path="res://features/chasm/phase_two/assets/stages/stage_2/effects/efek_mitro_emas.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://bg8xio8slimg5" path="res://features/chasm/phase_two/assets/stages/stage_2/effects/pecahan_emas.png" id="6"]
+[ext_resource type="Script" uid="uid://c205n2wh716ld" path="res://features/chasm/phase_two/addons/finite_state_machine/finite_state_machine.gd" id="9_fsm"]
+[ext_resource type="Script" uid="uid://dth8520cal7gd" path="res://features/chasm/phase_two/characters/Boss2/States/enter.gd" id="10_enter"]
+[ext_resource type="Script" uid="uid://vnnm3l7t4jh" path="res://features/chasm/phase_two/characters/Boss2/States/wander.gd" id="11_wander"]
+[ext_resource type="Script" uid="uid://ctmperglhrgqt" path="res://features/chasm/phase_two/characters/Boss2/States/attack.gd" id="12_attack"]
+[ext_resource type="Script" uid="uid://bdwfpblwor7i7" path="res://features/chasm/phase_two/characters/Boss2/States/evaluate.gd" id="13_evaluate"]
+[ext_resource type="Script" uid="uid://df28ucmonrh2u" path="res://features/chasm/phase_two/characters/Boss2/States/exit.gd" id="14_exit"]
+[ext_resource type="Script" uid="uid://6sxpekg755lx" path="res://features/chasm/phase_two/characters/Boss2/States/recovery.gd" id="15_recovery"]
+[ext_resource type="Script" uid="uid://cnx2iuuup1l0b" path="res://features/chasm/phase_two/characters/Boss2/States/dash.gd" id="16_dash"]
+[ext_resource type="Texture2D" uid="uid://xerwq6vhjoeq" path="res://features/chasm/phase_two/assets/stages/stage_2/effects/efek_dash_mitro.png" id="17_dash_fx"]
 
 [sub_resource type="CircleShape2D" id="MitroBody"]
 radius = 29.0
@@ -29,8 +29,8 @@ shape = SubResource("MitroBody")
 
 [node name="Attack" type="Sprite2D" parent="." unique_id=1979646014]
 visible = false
-top_level = true
 modulate = Color(0.28, 1, 0.77, 1)
+top_level = true
 texture = ExtResource("5")
 region_enabled = true
 region_rect = Rect2(0, 0, 96, 96)
@@ -38,8 +38,8 @@ region_filter_clip_enabled = true
 
 [node name="Attack2" type="Sprite2D" parent="." unique_id=2097956855]
 visible = false
-top_level = true
 modulate = Color(0.28, 1, 0.77, 1)
+top_level = true
 texture = ExtResource("5")
 region_enabled = true
 region_rect = Rect2(0, 0, 96, 96)
@@ -47,8 +47,8 @@ region_filter_clip_enabled = true
 
 [node name="Attack3" type="Sprite2D" parent="." unique_id=159359592]
 visible = false
-top_level = true
 modulate = Color(0.28, 1, 0.77, 1)
+top_level = true
 texture = ExtResource("5")
 region_enabled = true
 region_rect = Rect2(0, 0, 96, 96)
@@ -56,8 +56,8 @@ region_filter_clip_enabled = true
 
 [node name="Attack4" type="Sprite2D" parent="." unique_id=498901683]
 visible = false
-top_level = true
 modulate = Color(0.28, 1, 0.77, 1)
+top_level = true
 texture = ExtResource("5")
 region_enabled = true
 region_rect = Rect2(0, 0, 96, 96)
@@ -65,8 +65,8 @@ region_filter_clip_enabled = true
 
 [node name="Followup" type="Sprite2D" parent="." unique_id=1425522075]
 visible = false
-top_level = true
 modulate = Color(0.28, 1, 0.77, 1)
+top_level = true
 texture = ExtResource("5")
 region_enabled = true
 region_rect = Rect2(0, 0, 96, 96)
@@ -74,8 +74,8 @@ region_filter_clip_enabled = true
 
 [node name="Rockfall" type="Sprite2D" parent="." unique_id=629757458]
 visible = false
-top_level = true
 modulate = Color(0.28, 1, 0.77, 1)
+top_level = true
 texture = ExtResource("5")
 region_enabled = true
 region_rect = Rect2(192, 0, 96, 96)
@@ -86,22 +86,22 @@ visible = false
 top_level = true
 
 [node name="RockA" type="Sprite2D" parent="RockDebris" unique_id=1725087606]
+modulate = Color(0.28, 1, 0.77, 1)
 position = Vector2(-22, -11)
 scale = Vector2(0.7, 0.7)
-modulate = Color(0.28, 1, 0.77, 1)
 texture = ExtResource("6")
 
 [node name="RockB" type="Sprite2D" parent="RockDebris" unique_id=2008098775]
+modulate = Color(0.28, 1, 0.77, 1)
 position = Vector2(19, 6)
 scale = Vector2(0.5, 0.5)
-modulate = Color(0.28, 1, 0.77, 1)
 texture = ExtResource("6")
 flip_h = true
 
 [node name="RockC" type="Sprite2D" parent="RockDebris" unique_id=839563010]
+modulate = Color(0.28, 1, 0.77, 1)
 position = Vector2(-4, 24)
 scale = Vector2(0.5, 0.5)
-modulate = Color(0.28, 1, 0.77, 1)
 texture = ExtResource("6")
 
 [node name="DashEffect" type="Sprite2D" parent="." unique_id=1844246686]
