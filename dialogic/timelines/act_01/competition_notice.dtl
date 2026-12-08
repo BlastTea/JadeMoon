@@ -2,52 +2,52 @@ join aluca (neutral) left
 join luna (neutral) right
 
 if {Story.festival_intro_seen}:
-	luna: Here it is. The Jade Moon Mineral Competition!
-	aluca: Let's see exactly what Yin Hua was inviting us into.
-	luna (neutral): Mineral identification... and an explanation of your findings. She wasn't exaggerating.
+	luna: Here it is. The Jade Moon Mineral Competition! #id:100
+	aluca: Let's see exactly what Yin Hua was inviting us into. #id:101
+	luna (neutral): Mineral identification... and an explanation of your findings. She wasn't exaggerating. #id:102
 else:
-	luna: Wait... The Jade Moon Mineral Competition?
-	aluca: Mineral competition?
-	luna (neutral): It says participants have to identify minerals and explain how they reached their answers.
-	aluca: Let's read the rest before you decide I'm entering.
+	luna: Wait... The Jade Moon Mineral Competition? #id:103
+	aluca: Mineral competition? #id:104
+	luna (neutral): It says participants have to identify minerals and explain how they reached their answers. #id:105
+	aluca: Let's read the rest before you decide I'm entering. #id:106
 
-(Aluca and Luna lean closer to read the smaller writing beneath the competition title)
+(Aluca and Luna lean closer to read the smaller writing beneath the competition title) #id:107
 
-aluca (neutral): Each participant will examine the specimens provided by the organizers. Answers must include the observations used to identify them.
-luna: So guessing the name isn't enough?
-aluca: Apparently not. They want to know why you think it's the right answer.
-luna (neutral): Color, shape... do those count as observations?
-aluca: They might. But I suspect there's more to it than that.
+aluca (neutral): Each participant will examine the specimens provided by the organizers. Answers must include the observations used to identify them. #id:108
+luna: So guessing the name isn't enough? #id:109
+aluca: Apparently not. They want to know why you think it's the right answer. #id:10a
+luna (neutral): Color, shape... do those count as observations? #id:10b
+aluca: They might. But I suspect there's more to it than that. #id:10c
 
-(Luna follows the next few lines with her finger and suddenly stops at the prize listing)
+(Luna follows the next few lines with her finger and suddenly stops at the prize listing) #id:10d
 
-luna (happy): Aluca. Look at the reward!
-aluca: I haven't finished reading the rules.
-luna: Bao and Tianbi... that much?! And there's a rare mineral specimen for the winner too!
-aluca (neutral): Let me see that.
-luna: That could pay for so many meals! And rooms! We could stop counting every coin before ordering dinner!
-aluca: You're already spending money we haven't won.
-luna (happy): I'm appreciating the possibilities!
-aluca: And the rare stone?
-luna: We could keep it! Imagine having something like that to remember the festival by.
-aluca: If it really is that rare, the people entering will probably know exactly what they're doing.
-luna (neutral): Which is why we should learn before the competition starts.
+luna (happy): Aluca. Look at the reward! #id:10e
+aluca: I haven't finished reading the rules. #id:10f
+luna: Bao and Tianbi... that much?! And there's a rare mineral specimen for the winner too! #id:110
+aluca (neutral): Let me see that. #id:111
+luna: That could pay for so many meals! And rooms! We could stop counting every coin before ordering dinner! #id:112
+aluca: You're already spending money we haven't won. #id:113
+luna (happy): I'm appreciating the possibilities! #id:114
+aluca: And the rare stone? #id:115
+luna: We could keep it! Imagine having something like that to remember the festival by. #id:116
+aluca: If it really is that rare, the people entering will probably know exactly what they're doing. #id:117
+luna (neutral): Which is why we should learn before the competition starts. #id:118
 
-(They read the remaining entry conditions and the instructions for participants)
+(They read the remaining entry conditions and the instructions for participants) #id:119
 
-aluca (neutral): There's more to this than I thought. I don't even know how to describe half the things they'd expect us to notice.
-luna: Then we find someone who does. We don't have to figure it all out on our own.
+aluca (neutral): There's more to this than I thought. I don't even know how to describe half the things they'd expect us to notice. #id:11a
+luna: Then we find someone who does. We don't have to figure it all out on our own. #id:11b
 if {Story.festival_intro_seen}:
-	luna (happy): Yang Yixiao, right? Yin Hua's junior who's visiting Levant Akademiya.
-	aluca: That's who Yin Hua mentioned. But she never told us how to get there, or where to find Yixiao once we arrive.
-	luna (neutral): She's waiting nearby. Let's go back and ask her.
-	aluca: Alright. Directions first. Then we can worry about telling one mineral from another.
-	luna (happy): And then the Bao, the Tianbi, and the rare stone!
-	aluca: One step at a time, Luna.
+	luna (happy): Yang Yixiao, right? Yin Hua's junior who's visiting Levant Akademiya. #id:11c
+	aluca: That's who Yin Hua mentioned. But she never told us how to get there, or where to find Yixiao once we arrive. #id:11d
+	luna (neutral): She's waiting nearby. Let's go back and ask her. #id:11e
+	aluca: Alright. Directions first. Then we can worry about telling one mineral from another. #id:11f
+	luna (happy): And then the Bao, the Tianbi, and the rare stone! #id:120
+	aluca: One step at a time, Luna. #id:121
 else:
-	luna (happy): Let's ask someone at the festival. There must be a person who knows about minerals.
-	aluca: Someone willing to teach a complete beginner, preferably.
-	luna: We'll start by finding out who to ask!
+	luna (happy): Let's ask someone at the festival. There must be a person who knows about minerals. #id:122
+	aluca: Someone willing to teach a complete beginner, preferably. #id:123
+	luna: We'll start by finding out who to ask! #id:124
 
 set {Story.visited_competition} = true
 leave --All--

@@ -2,46 +2,46 @@ join aluca (neutral) left
 join luna (neutral) center
 join yixiao (neutral) right
 
-aluca: Ini giok dari Chasm. Gilang membantu kami mendapatkannya.
-yixiao: Dulu Master Gyou-Li mengajakku meneliti giok langka dari tambang itu. Kami nyaris menyerah sampai aku menemukan batu yang tampak persis seperti giok.
-yixiao: Kami terlalu cepat membawanya ke pameran. Batu itu ternyata palsu. Master Gyou-Li menghentikan proyeknya, dan sejak itu aku takut mengulang kesalahan yang sama.
-luna: Kalau begitu kita mulai dari satu batu. Kami akan menemanimu berlatih.
-aluca: Kalau kamu mau ikut lomba, Bao dan Tianbi kita bagi dua. Batu langka hadiahnya untuk koleksimu.
+aluca: Ini giok dari Chasm. Gilang membantu kami mendapatkannya. #id:1b7
+yixiao: Dulu Master Gyou-Li mengajakku meneliti giok langka dari tambang itu. Kami nyaris menyerah sampai aku menemukan batu yang tampak persis seperti giok. #id:1b8
+yixiao: Kami terlalu cepat membawanya ke pameran. Batu itu ternyata palsu. Master Gyou-Li menghentikan proyeknya, dan sejak itu aku takut mengulang kesalahan yang sama. #id:1b9
+luna: Kalau begitu kita mulai dari satu batu. Kami akan menemanimu berlatih. #id:1ba
+aluca: Kalau kamu mau ikut lomba, Bao dan Tianbi kita bagi dua. Batu langka hadiahnya untuk koleksimu. #id:1bb
 join zephyr (neutral) rightmost
-zephyr: Aku dengar dari balik rak. Kalau perlu teman latihan, aku ikut.
+zephyr: Aku dengar dari balik rak. Kalau perlu teman latihan, aku ikut. #id:1bc
 leave zephyr
-yixiao: Baiklah. Aku mau mencoba mengamati giok ini bersama kalian.
+yixiao: Baiklah. Aku mau mencoba mengamati giok ini bersama kalian. #id:1bd
 
-Beberapa hari kemudian, Yixiao sudah bisa menjelaskan pengamatannya dan memeriksa ulang hasilnya sendiri. Kabar beredar bahwa Master Gyou-Li juga mendaftar lomba.
+Beberapa hari kemudian, Yixiao sudah bisa menjelaskan pengamatannya dan memeriksa ulang hasilnya sendiri. Kabar beredar bahwa Master Gyou-Li juga mendaftar lomba. #id:1be
 
-yixiao: Aku senang bisa meneliti lagi. Soal lomba, boleh kita tentukan sekarang?
-- Temani Yixiao mengikuti Lomba Mineral.
-	yixiao: Aku mau ikut. Kali ini aku akan menjelaskan bukti yang benar-benar kami periksa.
+yixiao: Aku senang bisa meneliti lagi. Soal lomba, boleh kita tentukan sekarang? #id:1bf
+- Temani Yixiao mengikuti Lomba Mineral. #id:1c0
+	yixiao: Aku mau ikut. Kali ini aku akan menjelaskan bukti yang benar-benar kami periksa. #id:1c1
 
-	Saat pemeriksaan akhir lomba, Gyou-Li mencoba menukar spesimen berlabel milik tim Yixiao. Luna melihatnya, dan catatan sampel Yixiao membuktikan bahwa spesimen itu telah ditukar.
+	Saat pemeriksaan akhir lomba, Gyou-Li mencoba menukar spesimen berlabel milik tim Yixiao. Luna melihatnya, dan catatan sampel Yixiao membuktikan bahwa spesimen itu telah ditukar. #id:1c2
 
 	join gyou_li (neutral) rightmost
-	gyou_li: Aku yang menukarnya. Aku takut semua orang mengungkit kejadian di pameran kalau tim kalian menang.
+	gyou_li: Aku yang menukarnya. Aku takut semua orang mengungkit kejadian di pameran kalau tim kalian menang. #id:1c3
 
-	Panitia memeriksa ulang sampel asli dan menetapkan tim Yixiao sebagai pemenang.
+	Panitia memeriksa ulang sampel asli dan menetapkan tim Yixiao sebagai pemenang. #id:1c4
 
-	yixiao: Kita sudah menang. Apa yang ingin kita lakukan dengan hadiahnya?
-	- Terima hadiah dan ungkap kecurangan Gyou-Li.
-		aluca: Kita terima hasil lomba. Panitia juga perlu mencatat apa yang terjadi supaya peserta lain tahu penilaiannya adil.
-		yixiao: Aku akan menyerahkan catatan sampelku. Bao dan Tianbi kita bagi, dan batu langka ini akan kupelajari.
+	yixiao: Kita sudah menang. Apa yang ingin kita lakukan dengan hadiahnya? #id:1c5
+	- Terima hadiah dan ungkap kecurangan Gyou-Li. #id:1c6
+		aluca: Kita terima hasil lomba. Panitia juga perlu mencatat apa yang terjadi supaya peserta lain tahu penilaiannya adil. #id:1c7
+		yixiao: Aku akan menyerahkan catatan sampelku. Bao dan Tianbi kita bagi, dan batu langka ini akan kupelajari. #id:1c8
 		set {Story.jade_moon_ending} = 1
-	- Tolak hadiah dan maafkan Gyou-Li.
-		yixiao: Aku memaafkanmu, Master. Kami tidak mengambil bagian uangnya. Kalau panitia mengizinkan, batu langka itu ingin kuberikan kepadamu sebagai permintaan maaf atas bagianku dalam kejadian dulu.
-		gyou_li: Aku menyesal sudah berbuat curang. Kali ini aku akan menerima keputusan panitia dan bertanggung jawab.
+	- Tolak hadiah dan maafkan Gyou-Li. #id:1c9
+		yixiao: Aku memaafkanmu, Master. Kami tidak mengambil bagian uangnya. Kalau panitia mengizinkan, batu langka itu ingin kuberikan kepadamu sebagai permintaan maaf atas bagianku dalam kejadian dulu. #id:1ca
+		gyou_li: Aku menyesal sudah berbuat curang. Kali ini aku akan menerima keputusan panitia dan bertanggung jawab. #id:1cb
 		set {Story.jade_moon_ending} = 2
-- Bantu persiapan Lantern Rite.
-	aluca: Kalau kabar itu membuatmu ragu, kita bisa membantu warga menyiapkan Lantern Rite.
-	yixiao: Itu yang kupilih. Aku ingin memakai apa yang kupelajari untuk membantu mereka.
-	luna: Ayo. Mereka masih butuh bantuan memasang lentera sebelum malam.
+- Bantu persiapan Lantern Rite. #id:1cc
+	aluca: Kalau kabar itu membuatmu ragu, kita bisa membantu warga menyiapkan Lantern Rite. #id:1cd
+	yixiao: Itu yang kupilih. Aku ingin memakai apa yang kupelajari untuk membantu mereka. #id:1ce
+	luna: Ayo. Mereka masih butuh bantuan memasang lentera sebelum malam. #id:1cf
 	set {Story.jade_moon_ending} = 3
-- Tetap berlatih di Levant tanpa ikut lomba.
-	aluca: Kalau yang kamu inginkan adalah terus belajar, kami akan tetap menemanimu di perpustakaan.
-	yixiao: Itu cukup bagiku. Aku ingin membuka buku karena penasaran lagi.
+- Tetap berlatih di Levant tanpa ikut lomba. #id:1d0
+	aluca: Kalau yang kamu inginkan adalah terus belajar, kami akan tetap menemanimu di perpustakaan. #id:1d1
+	yixiao: Itu cukup bagiku. Aku ingin membuka buku karena penasaran lagi. #id:1d2
 	set {Story.jade_moon_ending} = 4
 
 set {Story.jade_moon_completed} = true

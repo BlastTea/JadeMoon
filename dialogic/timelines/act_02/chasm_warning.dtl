@@ -1,9 +1,9 @@
 join aluca (neutral) left
 join mine_guard (neutral) right
 
-mine_guard: Kalian mencari giok? Monster di lorong atas membuat tambang berguncang.
-mine_guard: Hanya satu toko yang masih buka di lorong bawah. Bicaralah dengan penjaganya sebelum naik.
-aluca: Kami akan cari toko itu.
+mine_guard: Kalian mencari giok? Monster di lorong atas membuat tambang berguncang. #id:1ab
+mine_guard: Hanya satu toko yang masih buka di lorong bawah. Bicaralah dengan penjaganya sebelum naik. #id:1ac
+aluca: Kami akan cari toko itu. #id:1ad
 
 set {Story.heard_chasm_warning} = true
 leave --All--

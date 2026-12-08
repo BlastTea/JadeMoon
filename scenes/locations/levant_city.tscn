@@ -958,7 +958,7 @@ offset_top = -64.0
 offset_right = 130.0
 offset_bottom = -42.0
 theme_override_font_sizes/font_size = 14
-text = "[E] Masuk perpustakaan"
+text = "NAV_PROMPT_LIBRARY"
 horizontal_alignment = 1
 
 [node name="WorldBounds" type="StaticBody2D" parent="." unique_id=79246473]
@@ -994,7 +994,7 @@ theme_override_colors/font_color = Color(0.99, 0.88, 0.65, 1)
 theme_override_colors/font_outline_color = Color(0.17, 0.13, 0.11, 1)
 theme_override_constants/outline_size = 4
 theme_override_font_sizes/font_size = 12
-text = "[E] Bicara dengan penjaga toko"
+text = "NAV_PROMPT_STORE"
 horizontal_alignment = 1
 
 [node name="MineWatchConversation" type="Area2D" parent="." unique_id=1286197037]
@@ -1022,7 +1022,7 @@ theme_override_colors/font_color = Color(0.99, 0.88, 0.65, 1)
 theme_override_colors/font_outline_color = Color(0.17, 0.13, 0.11, 1)
 theme_override_constants/outline_size = 4
 theme_override_font_sizes/font_size = 12
-text = "[E] Bicara dengan penjaga tambang"
+text = "NAV_PROMPT_GUARD"
 horizontal_alignment = 1
 
 [node name="ChasmTrail" type="Area2D" parent="." unique_id=397783781]
@@ -1048,7 +1048,7 @@ theme_override_colors/font_color = Color(0.99, 0.88, 0.65, 1)
 theme_override_colors/font_outline_color = Color(0.17, 0.13, 0.11, 1)
 theme_override_constants/outline_size = 4
 theme_override_font_sizes/font_size = 12
-text = "[E] Ke Chasm"
+text = "NAV_PROMPT_CHASM"
 horizontal_alignment = 1
 
 [node name="ChasmTrailSign" type="Label" parent="." unique_id=1959752428]
@@ -1061,7 +1061,7 @@ theme_override_colors/font_color = Color(0.99, 0.88, 0.65, 1)
 theme_override_colors/font_outline_color = Color(0.17, 0.13, 0.11, 1)
 theme_override_constants/outline_size = 4
 theme_override_font_sizes/font_size = 12
-text = "Jalur ke Chasm"
+text = "NAV_SIGN_CHASM"
 horizontal_alignment = 1
 
 [node name="LevantObjective" parent="." unique_id=1141848151 instance=ExtResource("levant_objective")]

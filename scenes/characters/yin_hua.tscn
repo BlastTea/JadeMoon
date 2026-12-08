@@ -374,10 +374,10 @@ shape = SubResource("CircleShape2D_interaction")
 [node name="InteractionPrompt" type="Label" parent="."]
 visible = false
 z_index = 10
-offset_left = -12.0
+offset_left = -105.0
 offset_top = -68.0
-offset_right = 12.0
+offset_right = 105.0
 offset_bottom = -48.0
 theme_override_font_sizes/font_size = 14
-text = "[E]"
+text = "NAV_PROMPT_YIN_HUA"
 horizontal_alignment = 1

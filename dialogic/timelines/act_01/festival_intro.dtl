@@ -2,11 +2,11 @@
 join aluca (neutral) left
 join luna (happy) right
 
-luna: Now this feels like a festival! There are people everywhere.
-aluca: Try not to disappear into the crowd before we've worked out where we're going.
-luna: Me? You're the one who stopped to look at every stall.
+luna: Now this feels like a festival! There are people everywhere. #id:125
+aluca: Try not to disappear into the crowd before we've worked out where we're going. #id:126
+luna: Me? You're the one who stopped to look at every stall. #id:127
 
-(Footsteps approach along the boardwalk on the right)
+(Footsteps approach along the boardwalk on the right) #id:128
 leave --All--
 do Main.current_location.bring_yin_hua()
 
@@ -15,45 +15,45 @@ join aluca (neutral) left
 join luna (neutral) center
 join yin_hua (neutral) right
 
-yin_hua: Good evening, Aluca. Luna. Back in Zhong Hua for the festival?
-aluca: We wouldn't want to miss it.
-yin_hua (happy): I thought I recognized you two admiring the stalls.
-luna (happy): See? You're not the only one who noticed!
-aluca: It's good to see you again, Yin Hua.
-yin_hua (neutral): Welcome back. I hope you have time to enjoy the Jade Moon Festival.
+yin_hua: Good evening, Aluca. Luna. Back in Zhong Hua for the festival? #id:129
+aluca: We wouldn't want to miss it. #id:12a
+yin_hua (happy): I thought I recognized you two admiring the stalls. #id:12b
+luna (happy): See? You're not the only one who noticed! #id:12c
+aluca: It's good to see you again, Yin Hua. #id:12d
+yin_hua (neutral): Welcome back. I hope you have time to enjoy the Jade Moon Festival. #id:12e
 
-luna: Are you taking part in the festivities too?
-yin_hua: In a way. I was hoping to find a few more participants for the Jade Moon Mineral Competition.
-yin_hua (happy): Would either of you be interested?
-aluca (neutral): A mineral competition? We came to enjoy the festival. I don't think we're the people you're looking for.
-luna (neutral): What do the participants have to do?
-yin_hua (neutral): Identify minerals and gemstones, then explain the observations behind their answers.
-aluca: That sounds like something for a researcher.
-luna (happy): You've picked up interesting stones on our travels before!
-aluca: Noticing a stone and knowing what it is are two very different things.
+luna: Are you taking part in the festivities too? #id:12f
+yin_hua: In a way. I was hoping to find a few more participants for the Jade Moon Mineral Competition. #id:130
+yin_hua (happy): Would either of you be interested? #id:131
+aluca (neutral): A mineral competition? We came to enjoy the festival. I don't think we're the people you're looking for. #id:132
+luna (neutral): What do the participants have to do? #id:133
+yin_hua (neutral): Identify minerals and gemstones, then explain the observations behind their answers. #id:134
+aluca: That sounds like something for a researcher. #id:135
+luna (happy): You've picked up interesting stones on our travels before! #id:136
+aluca: Noticing a stone and knowing what it is are two very different things. #id:137
 
-yin_hua: You don't need to be an expert to enter. Though a little preparation would certainly help.
-aluca: I think we'll leave it to the people who know what they're doing.
-yin_hua (happy): A pity. The winner receives a substantial amount of Bao and Tianbi, along with a rare stone.
-aluca: ...How valuable?
-luna (happy): Oh, now you're interested!
-aluca: I'm asking a perfectly reasonable question.
-yin_hua: The full announcement is on the notice board farther up the harbor. You can judge for yourself.
+yin_hua: You don't need to be an expert to enter. Though a little preparation would certainly help. #id:138
+aluca: I think we'll leave it to the people who know what they're doing. #id:139
+yin_hua (happy): A pity. The winner receives a substantial amount of Bao and Tianbi, along with a rare stone. #id:13a
+aluca: ...How valuable? #id:13b
+luna (happy): Oh, now you're interested! #id:13c
+aluca: I'm asking a perfectly reasonable question. #id:13d
+yin_hua: The full announcement is on the notice board farther up the harbor. You can judge for yourself. #id:13e
 
-aluca (neutral): Even if we entered, I'd need someone who actually knows how to assess minerals.
-yin_hua (neutral): Then consider hiring a mineral specialist to help you.
-aluca: Zhuang Liang comes to mind, but he's probably busy at Wansheng Funeral Parlor preparing for the festival.
-yin_hua: Then you might want to speak with Yang Yixiao. She's a junior from my college and an excellent mineral specialist.
-luna (neutral): A junior from your college? Is she still a student?
-yin_hua: Yes. She studies at Zhong Hua's College of Economics. She's visiting Levant Akademiya at the moment.
-luna (neutral): Would she help us?
-yin_hua: She's earned quite a reputation for her skill with minerals. I can tell you where to find her once you've read the rules.
-aluca: Alright. We'll take a closer look. I'm not promising we'll win anything.
-yin_hua (happy): Looking is a good place to begin.
-luna (happy): Come on, Aluca! Let's find that notice board!
-aluca (happy): And read the rules before you start planning how to spend the prize.
-luna: I haven't planned all of it yet!
-yin_hua (neutral): I'll wait just over there while you read it. Come back if you'd like to know more about Levant Akademiya.
+aluca (neutral): Even if we entered, I'd need someone who actually knows how to assess minerals. #id:13f
+yin_hua (neutral): Then consider hiring a mineral specialist to help you. #id:140
+aluca: Zhuang Liang comes to mind, but he's probably busy at Wansheng Funeral Parlor preparing for the festival. #id:141
+yin_hua: Then you might want to speak with Yang Yixiao. She's a junior from my college and an excellent mineral specialist. #id:142
+luna (neutral): A junior from your college? Is she still a student? #id:143
+yin_hua: Yes. She studies at Zhong Hua's College of Economics. She's visiting Levant Akademiya at the moment. #id:144
+luna (neutral): Would she help us? #id:145
+yin_hua: She's earned quite a reputation for her skill with minerals. I can tell you where to find her once you've read the rules. #id:146
+aluca: Alright. We'll take a closer look. I'm not promising we'll win anything. #id:147
+yin_hua (happy): Looking is a good place to begin. #id:148
+luna (happy): Come on, Aluca! Let's find that notice board! #id:149
+aluca (happy): And read the rules before you start planning how to spend the prize. #id:14a
+luna: I haven't planned all of it yet! #id:14b
+yin_hua (neutral): I'll wait just over there while you read it. Come back if you'd like to know more about Levant Akademiya. #id:14c
 
 set {Story.festival_intro_seen} = true
 leave --All--

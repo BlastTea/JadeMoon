@@ -1755,12 +1755,12 @@ shape = SubResource("Shape_levant_departure")
 [node name="InteractionPrompt" type="Label" parent="LevantDeparture" unique_id=152835890]
 visible = false
 z_index = 10
-offset_left = -11.0
+offset_left = -105.0
 offset_top = -58.0
-offset_right = 13.0
+offset_right = 105.0
 offset_bottom = -38.0
 theme_override_font_sizes/font_size = 14
-text = "[E]"
+text = "NAV_PROMPT_BOAT"
 horizontal_alignment = 1
 
 [node name="NightTint" type="CanvasModulate" parent="." unique_id=1421933207]

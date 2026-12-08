@@ -16,20 +16,20 @@ const LANTERN := preload("res://assets/ui/main_menu/lantern.png")
 
 const ENDINGS := {
 	1: [
-		["Lomba Mineral JadeMoon", "Di meja lomba, Luna melihat Gyou-Li menukar sampel. Yixiao membuka catatannya dan menunjukkan perbedaan pada label spesimen.", "competition", [YIXIAO, GYOU_LI]],
-		["Juara Lomba Mineral", "Panitia memeriksa sampel asli, mendiskualifikasi Gyou-Li, dan menetapkan tim Yixiao sebagai juara. Mereka membagi Bao dan Tianbi, sementara batu langka menjadi awal penelitian baru Yixiao.", "festival", [ALUCA, YIXIAO]],
+		["STORY_FRAME_01_TITLE", "STORY_FRAME_01_NARRATION", "competition", [YIXIAO, GYOU_LI]],
+		["STORY_FRAME_02_TITLE", "STORY_FRAME_02_NARRATION", "festival", [ALUCA, YIXIAO]],
 	],
 	2: [
-		["Pengakuan Gyou-Li", "Catatan tim membuktikan pertukaran sampel. Setelah panitia menetapkan tim Yixiao sebagai pemenang, Gyou-Li mengakui perbuatannya dan menerima keputusan panitia.", "competition", [YIXIAO, GYOU_LI]],
-		["Batu untuk Sang Guru", "Tim menolak hadiah uang. Dengan izin panitia, Yixiao menyerahkan batu langka kepada Gyou-Li. Ia pulang dengan hubungan yang mulai pulih.", "library", [YIXIAO, GYOU_LI]],
+		["STORY_FRAME_03_TITLE", "STORY_FRAME_03_NARRATION", "competition", [YIXIAO, GYOU_LI]],
+		["STORY_FRAME_04_TITLE", "STORY_FRAME_04_NARRATION", "library", [YIXIAO, GYOU_LI]],
 	],
 	3: [
-		["Persiapan Lantern Rite", "Yixiao menghabiskan sore bersama warga, menyiapkan lentera dan membantu memasangnya sebelum perayaan dimulai.", "lanterns", [YIXIAO, LUNA]],
-		["Lentera Perayaan", "Malam itu, Aluca dan Luna menemani Yixiao melihat lentera menyala. Ia menemukan cara lain untuk ikut merayakan hasil belajarnya.", "festival", [YIXIAO, LUNA]],
+		["STORY_FRAME_05_TITLE", "STORY_FRAME_05_NARRATION", "lanterns", [YIXIAO, LUNA]],
+		["STORY_FRAME_06_TITLE", "STORY_FRAME_06_NARRATION", "festival", [YIXIAO, LUNA]],
 	],
 	4: [
-		["Kembali ke Meja Belajar", "Aluca dan Luna tetap menemani Yixiao. Mereka membandingkan spesimen, saling memeriksa catatan, dan memperbaiki kesimpulan bersama.", "competition", [ALUCA, YIXIAO]],
-		["Belajar Bersama di Levant", "Saat latihan berakhir, Yixiao menutup buku dengan puas. Ia sudah berani mempercayai pengamatannya dan tahu cara memeriksanya lagi.", "library", [LUNA, YIXIAO]],
+		["STORY_FRAME_07_TITLE", "STORY_FRAME_07_NARRATION", "competition", [ALUCA, YIXIAO]],
+		["STORY_FRAME_08_TITLE", "STORY_FRAME_08_NARRATION", "library", [LUNA, YIXIAO]],
 	],
 }
 
@@ -44,14 +44,14 @@ var _index := 0
 
 func play_victory() -> void:
 	_play([
-		["Sesudah Pertarungan", "Pelindung giok Mitro pecah. Cahaya hijau menelan Mitro dan Gilang, lalu keduanya mulai menghilang.", "vanishing", []],
-		["Yang Tertinggal", "Saat cahaya surut, Mitro dan Gilang sudah menghilang. Di lantai, satu pecahan giok masih berkilau.", "jade", []],
+		["STORY_FRAME_09_TITLE", "STORY_FRAME_09_NARRATION", "vanishing", []],
+		["STORY_FRAME_10_TITLE", "STORY_FRAME_10_NARRATION", "jade", []],
 	])
 
 
 func play_approach() -> void:
 	_play([
-		["Mitro Kembali", "Gilang melangkah ke arena. Mitro bangkit dari balik bongkahan giok dan menutup jalan menuju batu yang mereka cari.", "arrival", []],
+		["STORY_FRAME_11_TITLE", "STORY_FRAME_11_NARRATION", "arrival", []],
 	])
 
 
@@ -81,12 +81,12 @@ func _render_frame() -> void:
 		art.remove_child(layer)
 		layer.queue_free()
 	var frame: Array = _frames[_index]
-	title.text = frame[0]
-	narration.text = frame[1]
+	title.text = tr(frame[0])
+	narration.text = tr(frame[1])
 	if frame[2] == "arrival":
-		next.text = "Mulai bertarung"
+		next.text = tr("STORY_START_FIGHT")
 	else:
-		next.text = "Selesai" if _index == _frames.size() - 1 else "Lanjut"
+		next.text = tr("STORY_FINISH") if _index == _frames.size() - 1 else tr("UI_CONTINUE")
 	match frame[2]:
 		"arrival":
 			_picture(MITRO_ARRIVAL, Vector2.ZERO, Vector2.ONE)

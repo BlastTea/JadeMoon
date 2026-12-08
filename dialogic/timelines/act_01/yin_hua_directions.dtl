@@ -3,52 +3,52 @@ join luna (neutral) center
 join yin_hua (neutral) right
 
 if not {Story.visited_competition}:
-	yin_hua: Back already? Have you had a chance to read the announcement?
-	aluca: Not yet. We were just looking around.
-	yin_hua (happy): Take your time. The notice board farther up the harbor has the rules and the prize listing.
-	luna (happy): We'd better read it before Aluca finds a reason to walk past it!
-	aluca: I said we'd take a look, didn't I?
-	yin_hua (neutral): I'll be here when you're ready. We can talk about finding Yixiao afterward.
+	yin_hua: Back already? Have you had a chance to read the announcement? #id:173
+	aluca: Not yet. We were just looking around. #id:174
+	yin_hua (happy): Take your time. The notice board farther up the harbor has the rules and the prize listing. #id:175
+	luna (happy): We'd better read it before Aluca finds a reason to walk past it! #id:176
+	aluca: I said we'd take a look, didn't I? #id:177
+	yin_hua (neutral): I'll be here when you're ready. We can talk about finding Yixiao afterward. #id:178
 elif {Story.asked_levant_directions}:
-	aluca: Just to make sure, which way was Levant Akademiya?
-	yin_hua: Take the passenger boat from this pier to Levant City, then follow the road inland to Levant Akademiya.
-	yin_hua: Ask at the Akademiya library for Yang Yixiao, the visiting student from Zhong Hua. She spends a great deal of time there.
+	aluca: Just to make sure, which way was Levant Akademiya? #id:179
+	yin_hua: Take the passenger boat from this pier to Levant City, then follow the road inland to Levant Akademiya. #id:17a
+	yin_hua: Ask at the Akademiya library for Yang Yixiao, the visiting student from Zhong Hua. She spends a great deal of time there. #id:17b
 	if not {Story.rested_at_harbor_inn}:
-		yin_hua: The boat leaves in the morning. Rest at the inn at the north end of the harbor first.
-	luna (happy): The Akademiya library, then Yixiao. Got it!
-	aluca: Thank you. I'd rather ask twice than get us lost.
+		yin_hua: The boat leaves in the morning. Rest at the inn at the north end of the harbor first. #id:17c
+	luna (happy): The Akademiya library, then Yixiao. Got it! #id:17d
+	aluca: Thank you. I'd rather ask twice than get us lost. #id:17e
 else:
-	yin_hua (happy): You've finished reading, then. Has the competition caught your interest?
-	luna (happy): There are so many Bao and Tianbi in the reward! And that rare mineral!
-	aluca: She's very interested. I'm still trying to understand what we'd have to learn.
-	yin_hua (neutral): A sensible place to start. Was there something you wanted to ask?
-	aluca: You said Yixiao studies in Zhong Hua. Why is she at Levant Akademiya?
-	yin_hua: She studied there on an exchange program. Her exchange has finished, but she still returns to borrow books and visit her friends and former teachers.
-	luna (neutral): So she's visiting, rather than studying there now?
-	yin_hua (neutral): Exactly. Although lately she's been quieter than usual. She's been spending hours studying in the Akademiya library.
-	aluca (neutral): That doesn't sound like an ordinary visit. Where can we find the Akademiya?
-	yin_hua: It's inland from Levant City's port. Take the passenger boat from this pier to Levant City, then follow the signs for Levant Akademiya.
-	luna (neutral): And when we get there? I imagine it's a little bigger than a market stall.
-	yin_hua (happy): Considerably. Ask for the Akademiya library once you arrive.
-	yin_hua (neutral): Tell them you're looking for Yang Yixiao, a student from Zhong Hua who used to study there on exchange.
-	aluca: Would we be interrupting her studies?
-	yin_hua: Approach her politely and ask. She's been absorbed in her books recently, so be patient with her.
-	luna: Can we tell her you sent us?
-	yin_hua (happy): Of course. Tell her Yin Hua suggested speaking with her about the festival competition.
-	aluca (neutral): And you think she'd be willing to let us hire her to help with the competition?
-	yin_hua (neutral): I think she knows the subject well. Explain what you're hoping to learn, and let her decide for herself.
-	luna (happy): We can do that! Explain why we've come, ask politely, and no pretending we're already experts.
-	aluca: I wasn't planning to pretend.
-	yin_hua (happy): Then you're already approaching this more sensibly than some competitors.
-	aluca (happy): A boat to Levant City, the road to the Akademiya, then look for Yixiao in the library. Thank you, Yin Hua.
-	yin_hua (neutral): You're welcome. I hope you find the help you're looking for.
-	yin_hua: One more thing. The next passenger boat leaves in the morning, so don't wait on the pier all night.
-	yin_hua: There's an inn at the north end of the harbor. Get some rest there and return to this pier after breakfast.
-	aluca (neutral): An early start will be easier after a proper night's sleep.
-	luna (happy): A bed, breakfast, and then our future rare stone. That sounds like a plan!
-	yin_hua (happy): Enjoy your stay. Levant will still be there tomorrow.
-	luna (happy): Come on, Aluca. Our future rare stone isn't going to identify itself!
-	aluca: We haven't even entered yet.
+	yin_hua (happy): You've finished reading, then. Has the competition caught your interest? #id:17f
+	luna (happy): There are so many Bao and Tianbi in the reward! And that rare mineral! #id:180
+	aluca: She's very interested. I'm still trying to understand what we'd have to learn. #id:181
+	yin_hua (neutral): A sensible place to start. Was there something you wanted to ask? #id:182
+	aluca: You said Yixiao studies in Zhong Hua. Why is she at Levant Akademiya? #id:183
+	yin_hua: She studied there on an exchange program. Her exchange has finished, but she still returns to borrow books and visit her friends and former teachers. #id:184
+	luna (neutral): So she's visiting, rather than studying there now? #id:185
+	yin_hua (neutral): Exactly. Although lately she's been quieter than usual. She's been spending hours studying in the Akademiya library. #id:186
+	aluca (neutral): That doesn't sound like an ordinary visit. Where can we find the Akademiya? #id:187
+	yin_hua: It's inland from Levant City's port. Take the passenger boat from this pier to Levant City, then follow the signs for Levant Akademiya. #id:188
+	luna (neutral): And when we get there? I imagine it's a little bigger than a market stall. #id:189
+	yin_hua (happy): Considerably. Ask for the Akademiya library once you arrive. #id:18a
+	yin_hua (neutral): Tell them you're looking for Yang Yixiao, a student from Zhong Hua who used to study there on exchange. #id:18b
+	aluca: Would we be interrupting her studies? #id:18c
+	yin_hua: Approach her politely and ask. She's been absorbed in her books recently, so be patient with her. #id:18d
+	luna: Can we tell her you sent us? #id:18e
+	yin_hua (happy): Of course. Tell her Yin Hua suggested speaking with her about the festival competition. #id:18f
+	aluca (neutral): And you think she'd be willing to let us hire her to help with the competition? #id:190
+	yin_hua (neutral): I think she knows the subject well. Explain what you're hoping to learn, and let her decide for herself. #id:191
+	luna (happy): We can do that! Explain why we've come, ask politely, and no pretending we're already experts. #id:192
+	aluca: I wasn't planning to pretend. #id:193
+	yin_hua (happy): Then you're already approaching this more sensibly than some competitors. #id:194
+	aluca (happy): A boat to Levant City, the road to the Akademiya, then look for Yixiao in the library. Thank you, Yin Hua. #id:195
+	yin_hua (neutral): You're welcome. I hope you find the help you're looking for. #id:196
+	yin_hua: One more thing. The next passenger boat leaves in the morning, so don't wait on the pier all night. #id:197
+	yin_hua: There's an inn at the north end of the harbor. Get some rest there and return to this pier after breakfast. #id:198
+	aluca (neutral): An early start will be easier after a proper night's sleep. #id:199
+	luna (happy): A bed, breakfast, and then our future rare stone. That sounds like a plan! #id:19a
+	yin_hua (happy): Enjoy your stay. Levant will still be there tomorrow. #id:19b
+	luna (happy): Come on, Aluca. Our future rare stone isn't going to identify itself! #id:19c
+	aluca: We haven't even entered yet. #id:19d
 	set {Story.asked_levant_directions} = true
 
 leave --All--

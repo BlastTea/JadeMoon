@@ -26,4 +26,4 @@ func _stop_skipping() -> void:
 
 
 func _update_label(skipping: bool) -> void:
-	text = "Stop skipping [K]" if skipping else "Skip [K]"
+	text = "DIALOGUE_STOP_SKIP_SHORTCUT" if skipping else "DIALOGUE_SKIP_SHORTCUT"

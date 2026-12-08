@@ -1,15 +1,15 @@
 join aluca (neutral) left
 join luna (neutral) right
 
-aluca: This must be the inn Yin Hua mentioned. We should get some sleep before the morning boat.
-luna (happy): A real bed! My legs have been looking forward to this since we stepped off the pier.
-aluca (happy): I thought they were looking forward to visiting every food stall.
-luna: They can look forward to more than one thing.
-aluca (neutral): We'll head to Levant City tomorrow, then find Yixiao at the Akademiya.
-luna (happy): And come back knowing enough about minerals to make that prize a little less impossible!
-aluca: Let's start by making it to breakfast on time.
+aluca: This must be the inn Yin Hua mentioned. We should get some sleep before the morning boat. #id:14d
+luna (happy): A real bed! My legs have been looking forward to this since we stepped off the pier. #id:14e
+aluca (happy): I thought they were looking forward to visiting every food stall. #id:14f
+luna: They can look forward to more than one thing. #id:150
+aluca (neutral): We'll head to Levant City tomorrow, then find Yixiao at the Akademiya. #id:151
+luna (happy): And come back knowing enough about minerals to make that prize a little less impossible! #id:152
+aluca: Let's start by making it to breakfast on time. #id:153
 
-(They rent a room at the inn and settle in for the night, while the festival slowly grows quiet outside)
+(They rent a room at the inn and settle in for the night, while the festival slowly grows quiet outside) #id:154
 
 leave --All--
 do Main.current_location.rest_at_inn()
@@ -17,12 +17,12 @@ do Main.current_location.rest_at_inn()
 join aluca (neutral) left
 join luna (happy) right
 
-(Morning light fills the harbor as Aluca and Luna step outside the inn)
+(Morning light fills the harbor as Aluca and Luna step outside the inn) #id:155
 
-luna: Everything looks different without the lantern light.
-aluca: And the pier should be easier to see this time.
-luna (happy): Then let's catch that boat. Yixiao isn't going to find us standing outside the inn!
-aluca (happy): Back to the pier, then. Levant City first, the Akademiya after that.
+luna: Everything looks different without the lantern light. #id:156
+aluca: And the pier should be easier to see this time. #id:157
+luna (happy): Then let's catch that boat. Yixiao isn't going to find us standing outside the inn! #id:158
+aluca (happy): Back to the pier, then. Levant City first, the Akademiya after that. #id:159
 
 leave --All--
 [end_timeline]

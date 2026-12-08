@@ -56,8 +56,9 @@ shape = SubResource("RectangleShape2D_67ipp")
 
 [node name="InteractionPrompt" type="Label" parent="." unique_id=1484591308]
 visible = false
-offset_left = -11.0
+offset_left = -105.0
 offset_top = -62.0
-offset_right = 29.0
+offset_right = 105.0
 offset_bottom = -39.0
-text = "[E]"
+text = "NAV_PROMPT_INN"
+horizontal_alignment = 1

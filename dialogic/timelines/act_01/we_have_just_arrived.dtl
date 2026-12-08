@@ -1,63 +1,63 @@
 # Arrival at Zhong Hua Harbor
 
-(Aluca and Luna step off the boat onto the pier. Water laps softly beneath the wooden planks, and warm light spills from the cabin windows)
+(Aluca and Luna step off the boat onto the pier. Water laps softly beneath the wooden planks, and warm light spills from the cabin windows) #id:15a
 
 do Main.current_location.depart_arrival_boat()
 
-(With its passengers safely ashore, the sailboat pulls away to the west and disappears beyond the harbor)
+(With its passengers safely ashore, the sailboat pulls away to the west and disappears beyond the harbor) #id:15b
 
 join aluca (neutral) left
 join luna (happy) right
 
-luna: Solid ground! I was beginning to think the whole world moved up and down.
+luna: Solid ground! I was beginning to think the whole world moved up and down. #id:15c
 
-aluca: Give it a moment. Your legs haven't noticed we've stopped.
+aluca: Give it a moment. Your legs haven't noticed we've stopped. #id:15d
 
-luna (upset): They could have noticed a little sooner.
+luna (upset): They could have noticed a little sooner. #id:15e
 
-aluca (happy): Careful. The pier is less forgiving than the deck.
+aluca (happy): Careful. The pier is less forgiving than the deck. #id:15f
 
 # Returning for the festival
 
-(A cool breeze carries the smell of salt and cooking food. Somewhere beyond the pier, music mingles with the voices of the festival crowd)
+(A cool breeze carries the smell of salt and cooking food. Somewhere beyond the pier, music mingles with the voices of the festival crowd) #id:160
 
-aluca (neutral): It's good to be back in Zhong Hua Harbor.
+aluca (neutral): It's good to be back in Zhong Hua Harbor. #id:161
 
-luna (happy): Look at the lanterns! Even the water's glowing.
+luna (happy): Look at the lanterns! Even the water's glowing. #id:162
 
-aluca: I thought we'd be arriving after everyone had gone to sleep.
+aluca: I thought we'd be arriving after everyone had gone to sleep. #id:163
 
-luna: During the Jade Moon Festival? Not a chance!
+luna: During the Jade Moon Festival? Not a chance! #id:164
 
-luna (neutral): We should take a look around. There's still so much going on!
+luna (neutral): We should take a look around. There's still so much going on! #id:165
 
-aluca: We should find somewhere to stay before we get distracted.
+aluca: We should find somewhere to stay before we get distracted. #id:166
 
-luna (upset): Somewhere to stay? Aluca, we only just got here!
+luna (upset): Somewhere to stay? Aluca, we only just got here! #id:167
 
-aluca: I said find an inn. I didn't say we had to go to bed.
+aluca: I said find an inn. I didn't say we had to go to bed. #id:168
 
-luna (happy): Oh! Then let's find one that serves dinner.
+luna (happy): Oh! Then let's find one that serves dinner. #id:169
 
-aluca (happy): That was a remarkably quick compromise.
+aluca (happy): That was a remarkably quick compromise. #id:16a
 
-luna: I can be very reasonable when there's food involved.
+luna: I can be very reasonable when there's food involved. #id:16b
 
 # Head into the harbor
 
-(A brief cheer rises farther along the waterfront. Luna turns toward the lantern-lit walkway)
+(A brief cheer rises farther along the waterfront. Luna turns toward the lantern-lit walkway) #id:16c
 
-luna: Hear that? Come on, we're missing everything!
+luna: Hear that? Come on, we're missing everything! #id:16d
 
-aluca (neutral): This pier leads straight into town. Let's start there.
+aluca (neutral): This pier leads straight into town. Let's start there. #id:16e
 
-luna (neutral): All right. I'll stay close.
+luna (neutral): All right. I'll stay close. #id:16f
 
-aluca: And watch your step. The water's right beside us.
+aluca: And watch your step. The water's right beside us. #id:170
 
-luna (happy): Then you watch the water, and I'll watch the lanterns.
+luna (happy): Then you watch the water, and I'll watch the lanterns. #id:171
 
-aluca (happy): Fair enough. Let's go.
+aluca (happy): Fair enough. Let's go. #id:172
 
 leave --All--
 [end_timeline]

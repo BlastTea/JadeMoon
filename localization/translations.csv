@@ -29,3 +29,300 @@ ACT01_COMPETITION_01,A mineral competition? That sounds interesting.,Kompetisi m
 ACT01_COMPETITION_02,I heard the winner receives a rare gemstones!,Aku dengar pemenangnya dapat batu langka!
 ACT01_FESTIVAL_01,We came here for the festival. Let's explore first.,Kita datang untuk festival. Ayo berkeliling dahulu.
 ACT01_FESTIVAL_02,Alright! but don't forget about the competition!,Oke! Tapi jangan lupa soal kompetisinya!
+Text/100/text,Here it is. The Jade Moon Mineral Competition!,Ini dia. Lomba Mineral Jade Moon!
+Text/101/text,Let's see exactly what Yin Hua was inviting us into.,Mari kita lihat lomba apa yang Yin Hua tawarkan tadi.
+Text/102/text,Mineral identification... and an explanation of your findings. She wasn't exaggerating.,Identifikasi mineral... dan penjelasan hasil pengamatan. Dia tidak melebih-lebihkan.
+Text/103/text,Wait... The Jade Moon Mineral Competition?,Tunggu... Lomba Mineral Jade Moon?
+Text/104/text,Mineral competition?,Lomba mineral?
+Text/105/text,It says participants have to identify minerals and explain how they reached their answers.,Katanya peserta harus mengenali mineral dan menjelaskan cara mereka sampai pada jawabannya.
+Text/106/text,Let's read the rest before you decide I'm entering.,Ayo baca sisanya sebelum kamu memutuskan aku ikut.
+Text/107/text,(Aluca and Luna lean closer to read the smaller writing beneath the competition title),(Aluca dan Luna mendekat untuk membaca tulisan kecil di bawah judul lomba)
+Text/108/text,Each participant will examine the specimens provided by the organizers. Answers must include the observations used to identify them.,Setiap peserta akan memeriksa spesimen dari panitia. Jawaban harus menyertakan hasil pengamatan yang dipakai untuk mengenali spesimen.
+Text/109/text,So guessing the name isn't enough?,Jadi menebak namanya saja belum cukup?
+Text/10a/text,Apparently not. They want to know why you think it's the right answer.,Sepertinya begitu. Mereka ingin tahu kenapa kita yakin jawabannya benar.
+Text/10b/text,"Color, shape... do those count as observations?","Warna, bentuk... itu termasuk pengamatan?"
+Text/10c/text,They might. But I suspect there's more to it than that.,Mungkin. Tapi kurasa ada hal lain juga.
+Text/10d/text,(Luna follows the next few lines with her finger and suddenly stops at the prize listing),"(Luna menyusuri beberapa baris dengan jarinya, lalu berhenti saat melihat daftar hadiah)"
+Text/10e/text,Aluca. Look at the reward!,Aluca. Lihat hadiahnya!
+Text/10f/text,I haven't finished reading the rules.,Aku belum selesai baca aturannya.
+Text/110/text,Bao and Tianbi... that much?! And there's a rare mineral specimen for the winner too!,Bao dan Tianbi... sebanyak itu?! Pemenangnya juga dapat spesimen mineral langka!
+Text/111/text,Let me see that.,Coba kulihat.
+Text/112/text,That could pay for so many meals! And rooms! We could stop counting every coin before ordering dinner!,Itu bisa buat makan berkali-kali! Dan sewa kamar! Kita bisa pesan makan malam tanpa menghitung tiap koin!
+Text/113/text,You're already spending money we haven't won.,Kamu sudah menghabiskan uang yang belum kita menangkan.
+Text/114/text,I'm appreciating the possibilities!,Aku cuma membayangkan kemungkinannya!
+Text/115/text,And the rare stone?,Kalau batu langkanya?
+Text/116/text,We could keep it! Imagine having something like that to remember the festival by.,Kita bisa menyimpannya! Bayangkan punya kenang-kenangan festival seperti itu.
+Text/117/text,"If it really is that rare, the people entering will probably know exactly what they're doing.","Kalau benar selangka itu, para peserta pasti sudah ahli."
+Text/118/text,Which is why we should learn before the competition starts.,Makanya kita perlu belajar sebelum lomba dimulai.
+Text/119/text,(They read the remaining entry conditions and the instructions for participants),(Mereka membaca sisa syarat pendaftaran dan petunjuk untuk peserta)
+Text/11a/text,There's more to this than I thought. I don't even know how to describe half the things they'd expect us to notice.,Ini lebih rumit dari dugaanku. Separuh hal yang perlu diamati saja aku tidak tahu cara menjelaskannya.
+Text/11b/text,Then we find someone who does. We don't have to figure it all out on our own.,Kalau begitu kita cari orang yang tahu. Kita bisa minta bantuan.
+Text/11c/text,"Yang Yixiao, right? Yin Hua's junior who's visiting Levant Akademiya.","Yang Yixiao, kan? Adik tingkat Yin Hua yang sedang berkunjung ke Levant Akademiya."
+Text/11d/text,"That's who Yin Hua mentioned. But she never told us how to get there, or where to find Yixiao once we arrive.","Iya, dia yang disebut Yin Hua. Tapi kita belum tahu cara ke sana atau di mana mencarinya setelah tiba."
+Text/11e/text,She's waiting nearby. Let's go back and ask her.,Yin Hua masih menunggu di dekat sini. Ayo kita tanya.
+Text/11f/text,Alright. Directions first. Then we can worry about telling one mineral from another.,Baiklah. Tanya jalan dulu. Setelah itu baru belajar membedakan mineral.
+Text/120/text,"And then the Bao, the Tianbi, and the rare stone!","Lalu Bao, Tianbi, dan batu langka!"
+Text/121/text,"One step at a time, Luna.","Satu per satu, Luna."
+Text/122/text,Let's ask someone at the festival. There must be a person who knows about minerals.,Ayo tanya orang di festival. Pasti ada yang paham soal mineral.
+Text/123/text,"Someone willing to teach a complete beginner, preferably.","Kalau bisa, yang mau mengajari pemula dari nol."
+Text/124/text,We'll start by finding out who to ask!,Kita cari tahu dulu siapa yang bisa ditanya!
+Text/125/text,Now this feels like a festival! There are people everywhere.,"Nah, ini baru terasa seperti festival! Ramai sekali."
+Text/126/text,Try not to disappear into the crowd before we've worked out where we're going.,Jangan sampai hilang di kerumunan sebelum kita tahu mau ke mana.
+Text/127/text,Me? You're the one who stopped to look at every stall.,Aku? Kamu yang tadi berhenti di setiap kios.
+Text/128/text,(Footsteps approach along the boardwalk on the right),(Terdengar langkah kaki mendekat lewat jalur papan di sebelah kanan)
+Text/129/text,"Good evening, Aluca. Luna. Back in Zhong Hua for the festival?","Selamat malam, Aluca. Luna. Kembali ke Zhong Hua untuk festival?"
+Text/12a/text,We wouldn't want to miss it.,Tentu. Mana mungkin kami melewatkannya?
+Text/12b/text,I thought I recognized you two admiring the stalls.,Rasanya tadi aku melihat kalian berdua melihat-lihat kios.
+Text/12c/text,See? You're not the only one who noticed!,"Tuh, kan? Bukan cuma kamu yang memperhatikan!"
+Text/12d/text,"It's good to see you again, Yin Hua.","Senang bertemu lagi, Yin Hua."
+Text/12e/text,Welcome back. I hope you have time to enjoy the Jade Moon Festival.,Selamat datang kembali. Semoga kalian sempat menikmati Festival Jade Moon.
+Text/12f/text,Are you taking part in the festivities too?,Kamu juga ikut meramaikan festival?
+Text/130/text,In a way. I was hoping to find a few more participants for the Jade Moon Mineral Competition.,Bisa dibilang begitu. Aku sedang mencari beberapa peserta lagi untuk Lomba Mineral Jade Moon.
+Text/131/text,Would either of you be interested?,Ada yang berminat?
+Text/132/text,A mineral competition? We came to enjoy the festival. I don't think we're the people you're looking for.,Lomba mineral? Kami datang untuk menikmati festival. Kurasa kami bukan orang yang kamu cari.
+Text/133/text,What do the participants have to do?,Pesertanya harus melakukan apa?
+Text/134/text,"Identify minerals and gemstones, then explain the observations behind their answers.","Mengenali mineral dan batu permata, lalu menjelaskan pengamatan yang mendasari jawabannya."
+Text/135/text,That sounds like something for a researcher.,Kedengarannya seperti pekerjaan peneliti.
+Text/136/text,You've picked up interesting stones on our travels before!,Kamu kan pernah memungut batu menarik saat kita bepergian!
+Text/137/text,Noticing a stone and knowing what it is are two very different things.,Melihat batu dan mengetahui jenisnya itu dua hal yang berbeda.
+Text/138/text,You don't need to be an expert to enter. Though a little preparation would certainly help.,"Kalian bisa mendaftar tanpa jadi ahli. Meski begitu, persiapan pasti membantu."
+Text/139/text,I think we'll leave it to the people who know what they're doing.,Sepertinya lebih baik kami serahkan pada orang yang sudah paham.
+Text/13a/text,"A pity. The winner receives a substantial amount of Bao and Tianbi, along with a rare stone.","Sayang sekali. Pemenangnya dapat banyak Bao dan Tianbi, serta sebuah batu langka."
+Text/13b/text,...How valuable?,...Seberapa berharga?
+Text/13c/text,"Oh, now you're interested!","Nah, sekarang kamu tertarik!"
+Text/13d/text,I'm asking a perfectly reasonable question.,"Aku cuma bertanya, wajar kan?"
+Text/13e/text,The full announcement is on the notice board farther up the harbor. You can judge for yourself.,Pengumuman lengkapnya ada di papan di bagian atas pelabuhan. Kalian bisa membacanya sendiri.
+Text/13f/text,"Even if we entered, I'd need someone who actually knows how to assess minerals.","Kalau ikut pun, aku butuh bantuan orang yang tahu cara menilai mineral."
+Text/140/text,Then consider hiring a mineral specialist to help you.,"Kalau begitu, coba cari ahli mineral untuk membantu kalian."
+Text/141/text,"Zhuang Liang comes to mind, but he's probably busy at Wansheng Funeral Parlor preparing for the festival.","Aku kepikiran Zhuang Liang, tapi dia mungkin sibuk menyiapkan festival di Rumah Duka Wansheng."
+Text/142/text,Then you might want to speak with Yang Yixiao. She's a junior from my college and an excellent mineral specialist.,"Kalau begitu, coba temui Yang Yixiao. Dia adik tingkatku dan sangat ahli soal mineral."
+Text/143/text,A junior from your college? Is she still a student?,Adik tingkatmu? Dia masih kuliah?
+Text/144/text,Yes. She studies at Zhong Hua's College of Economics. She's visiting Levant Akademiya at the moment.,Iya. Dia kuliah di Sekolah Tinggi Ekonomi Zhong Hua. Saat ini dia sedang berkunjung ke Levant Akademiya.
+Text/145/text,Would she help us?,Apa dia mau membantu kami?
+Text/146/text,She's earned quite a reputation for her skill with minerals. I can tell you where to find her once you've read the rules.,"Namanya cukup dikenal karena keahliannya. Setelah kalian baca aturan lomba, aku bisa beri tahu di mana kalian bisa menemuinya."
+Text/147/text,Alright. We'll take a closer look. I'm not promising we'll win anything.,"Baiklah. Akan kami lihat. Soal menang, aku tak bisa janji."
+Text/148/text,Looking is a good place to begin.,Melihat dulu sudah cukup untuk memulai.
+Text/149/text,"Come on, Aluca! Let's find that notice board!","Ayo, Aluca! Kita cari papan pengumumannya!"
+Text/14a/text,And read the rules before you start planning how to spend the prize.,Baca aturannya dulu sebelum merencanakan cara menghabiskan hadiah.
+Text/14b/text,I haven't planned all of it yet!,"Aku belum merencanakan semuanya, kok!"
+Text/14c/text,I'll wait just over there while you read it. Come back if you'd like to know more about Levant Akademiya.,"Aku tunggu di sebelah sana. Kalau ingin tahu lebih banyak tentang Levant Akademiya, temui aku lagi."
+Text/14d/text,This must be the inn Yin Hua mentioned. We should get some sleep before the morning boat.,Pasti ini penginapan yang disebut Yin Hua. Kita sebaiknya tidur sebelum naik kapal pagi.
+Text/14e/text,A real bed! My legs have been looking forward to this since we stepped off the pier.,Kasur sungguhan! Kakiku sudah menantikannya sejak turun di dermaga.
+Text/14f/text,I thought they were looking forward to visiting every food stall.,Kukira kakimu lebih ingin mampir ke semua kios makanan.
+Text/150/text,They can look forward to more than one thing.,Kakiku bisa menantikan dua hal sekaligus.
+Text/151/text,"We'll head to Levant City tomorrow, then find Yixiao at the Akademiya.","Besok kita berangkat ke Kota Levant, lalu cari Yixiao di Akademiya."
+Text/152/text,And come back knowing enough about minerals to make that prize a little less impossible!,Dan nanti kita pulang dengan pengetahuan soal mineral yang cukup untuk punya peluang menang!
+Text/153/text,Let's start by making it to breakfast on time.,Kita mulai dengan bangun tepat waktu untuk sarapan.
+Text/154/text,"(They rent a room at the inn and settle in for the night, while the festival slowly grows quiet outside)","(Mereka menyewa kamar dan beristirahat. Di luar, suasana festival perlahan mereda)"
+Text/155/text,(Morning light fills the harbor as Aluca and Luna step outside the inn),(Cahaya pagi menyinari pelabuhan saat Aluca dan Luna keluar dari penginapan)
+Text/156/text,Everything looks different without the lantern light.,Semuanya terlihat berbeda tanpa cahaya lentera.
+Text/157/text,And the pier should be easier to see this time.,Dermaga juga mestinya lebih mudah terlihat sekarang.
+Text/158/text,Then let's catch that boat. Yixiao isn't going to find us standing outside the inn!,Ayo kejar kapalnya. Yixiao tidak akan menemukan kita kalau kita berdiri saja di depan penginapan!
+Text/159/text,"Back to the pier, then. Levant City first, the Akademiya after that.","Kembali ke dermaga. Kota Levant dulu, lalu Akademiya."
+Text/15a/text,"(Aluca and Luna step off the boat onto the pier. Water laps softly beneath the wooden planks, and warm light spills from the cabin windows)","(Aluca dan Luna turun dari kapal ke dermaga. Air beriak pelan di bawah papan kayu, dan cahaya hangat keluar dari jendela kabin)"
+Text/15b/text,"(With its passengers safely ashore, the sailboat pulls away to the west and disappears beyond the harbor)","(Setelah semua penumpang turun, kapal layar bergerak ke barat dan menghilang di balik pelabuhan)"
+Text/15c/text,Solid ground! I was beginning to think the whole world moved up and down.,Akhirnya daratan! Kukira seluruh dunia bergerak naik turun.
+Text/15d/text,Give it a moment. Your legs haven't noticed we've stopped.,Tunggu sebentar. Kakimu belum sadar kita sudah berhenti.
+Text/15e/text,They could have noticed a little sooner.,Harusnya mereka sadar lebih cepat.
+Text/15f/text,Careful. The pier is less forgiving than the deck.,Hati-hati. Dermaga lebih keras daripada geladak.
+Text/160/text,"(A cool breeze carries the smell of salt and cooking food. Somewhere beyond the pier, music mingles with the voices of the festival crowd)",(Angin sejuk membawa aroma laut dan masakan. Dari balik dermaga terdengar musik bercampur suara pengunjung festival)
+Text/161/text,It's good to be back in Zhong Hua Harbor.,Senang bisa kembali ke Pelabuhan Zhong Hua.
+Text/162/text,Look at the lanterns! Even the water's glowing.,Lihat lenteranya! Airnya sampai ikut berkilau.
+Text/163/text,I thought we'd be arriving after everyone had gone to sleep.,Kukira kita akan tiba setelah semua orang tidur.
+Text/164/text,During the Jade Moon Festival? Not a chance!,Saat Festival Jade Moon? Mana mungkin!
+Text/165/text,We should take a look around. There's still so much going on!,Ayo lihat-lihat. Masih banyak yang berlangsung!
+Text/166/text,We should find somewhere to stay before we get distracted.,Kita cari tempat menginap sebelum perhatian kita teralihkan.
+Text/167/text,"Somewhere to stay? Aluca, we only just got here!","Tempat menginap? Aluca, kita baru saja sampai!"
+Text/168/text,I said find an inn. I didn't say we had to go to bed.,Aku bilang cari penginapan. Aku tidak menyuruhmu langsung tidur.
+Text/169/text,Oh! Then let's find one that serves dinner.,Oh! Kalau begitu cari yang menyediakan makan malam.
+Text/16a/text,That was a remarkably quick compromise.,Cepat juga kamu setuju.
+Text/16b/text,I can be very reasonable when there's food involved.,"Kalau soal makanan, aku bisa diajak kompromi."
+Text/16c/text,(A brief cheer rises farther along the waterfront. Luna turns toward the lantern-lit walkway),(Terdengar sorakan dari kejauhan. Luna menoleh ke jalan yang diterangi lentera)
+Text/16d/text,"Hear that? Come on, we're missing everything!","Dengar itu? Ayo, nanti kita ketinggalan semuanya!"
+Text/16e/text,This pier leads straight into town. Let's start there.,Dermaga ini langsung menuju kota. Kita mulai dari sana.
+Text/16f/text,All right. I'll stay close.,Baiklah. Aku akan tetap di dekatmu.
+Text/170/text,And watch your step. The water's right beside us.,Hati-hati melangkah. Airnya tepat di sebelah kita.
+Text/171/text,"Then you watch the water, and I'll watch the lanterns.","Kalau begitu kamu perhatikan airnya, aku perhatikan lenteranya."
+Text/172/text,Fair enough. Let's go.,Boleh juga. Ayo.
+Text/173/text,Back already? Have you had a chance to read the announcement?,Sudah kembali? Kalian sempat baca pengumumannya?
+Text/174/text,Not yet. We were just looking around.,Belum. Kami baru lihat-lihat.
+Text/175/text,Take your time. The notice board farther up the harbor has the rules and the prize listing.,Santai saja. Di papan pengumuman di bagian atas pelabuhan ada aturan lomba dan daftar hadiah.
+Text/176/text,We'd better read it before Aluca finds a reason to walk past it!,Sebaiknya kita baca sebelum Aluca cari alasan untuk melewatinya!
+Text/177/text,"I said we'd take a look, didn't I?","Aku sudah bilang kita akan lihat, kan?"
+Text/178/text,I'll be here when you're ready. We can talk about finding Yixiao afterward.,Aku di sini kalau kalian sudah siap. Setelah itu kita bisa membahas cara menemui Yixiao.
+Text/179/text,"Just to make sure, which way was Levant Akademiya?","Untuk memastikan saja, tadi arah ke Levant Akademiya lewat mana?"
+Text/17a/text,"Take the passenger boat from this pier to Levant City, then follow the road inland to Levant Akademiya.","Naik kapal penumpang dari dermaga ini ke Kota Levant, lalu ikuti jalan ke arah daratan menuju Levant Akademiya."
+Text/17b/text,"Ask at the Akademiya library for Yang Yixiao, the visiting student from Zhong Hua. She spends a great deal of time there.",Tanyakan Yang Yixiao di perpustakaan Akademiya. Dia mahasiswa tamu dari Zhong Hua dan sering berada di sana.
+Text/17c/text,The boat leaves in the morning. Rest at the inn at the north end of the harbor first.,Kapal berangkat pagi. Istirahat dulu di penginapan di ujung utara pelabuhan.
+Text/17d/text,"The Akademiya library, then Yixiao. Got it!","Perpustakaan Akademiya, lalu Yixiao. Paham!"
+Text/17e/text,Thank you. I'd rather ask twice than get us lost.,Terima kasih. Lebih baik aku tanya dua kali daripada kita tersesat.
+Text/17f/text,"You've finished reading, then. Has the competition caught your interest?",Kalian sudah selesai baca. Apa lombanya menarik?
+Text/180/text,There are so many Bao and Tianbi in the reward! And that rare mineral!,Hadiahnya banyak sekali Bao dan Tianbi! Belum lagi mineral langkanya!
+Text/181/text,She's very interested. I'm still trying to understand what we'd have to learn.,Dia sangat tertarik. Aku masih mencoba memahami apa saja yang harus kami pelajari.
+Text/182/text,A sensible place to start. Was there something you wanted to ask?,Itu awal yang baik. Ada yang ingin kalian tanyakan?
+Text/183/text,You said Yixiao studies in Zhong Hua. Why is she at Levant Akademiya?,Katamu Yixiao kuliah di Zhong Hua. Kenapa sekarang dia di Levant Akademiya?
+Text/184/text,"She studied there on an exchange program. Her exchange has finished, but she still returns to borrow books and visit her friends and former teachers.","Dia pernah ikut pertukaran pelajar di sana. Programnya sudah selesai, tapi dia masih sering kembali untuk meminjam buku dan menemui teman serta mantan gurunya."
+Text/185/text,"So she's visiting, rather than studying there now?",Jadi sekarang dia cuma berkunjung?
+Text/186/text,Exactly. Although lately she's been quieter than usual. She's been spending hours studying in the Akademiya library.,Betul. Belakangan dia lebih pendiam dari biasanya. Dia sering belajar berjam-jam di perpustakaan Akademiya.
+Text/187/text,That doesn't sound like an ordinary visit. Where can we find the Akademiya?,Kedengarannya ini bukan kunjungan biasa. Di mana Akademiya?
+Text/188/text,"It's inland from Levant City's port. Take the passenger boat from this pier to Levant City, then follow the signs for Levant Akademiya.","Letaknya ke arah daratan dari pelabuhan Kota Levant. Naik kapal penumpang dari sini ke Kota Levant, lalu ikuti papan petunjuk ke Levant Akademiya."
+Text/189/text,And when we get there? I imagine it's a little bigger than a market stall.,Kalau sudah sampai? Kurasa tempatnya lebih besar dari kios pasar.
+Text/18a/text,Considerably. Ask for the Akademiya library once you arrive.,Jauh lebih besar. Tanyakan arah ke perpustakaan Akademiya begitu sampai.
+Text/18b/text,"Tell them you're looking for Yang Yixiao, a student from Zhong Hua who used to study there on exchange.","Bilang kalian mencari Yang Yixiao, mahasiswa Zhong Hua yang dulu ikut pertukaran di sana."
+Text/18c/text,Would we be interrupting her studies?,Apa kami akan mengganggu belajarnya?
+Text/18d/text,"Approach her politely and ask. She's been absorbed in her books recently, so be patient with her.","Dekati dengan sopan dan tanyakan langsung. Belakangan dia asyik membaca, jadi bersabarlah."
+Text/18e/text,Can we tell her you sent us?,Boleh kami bilang kamu yang menyuruh kami datang?
+Text/18f/text,Of course. Tell her Yin Hua suggested speaking with her about the festival competition.,Tentu. Bilang Yin Hua menyarankan kalian bicara dengannya soal lomba festival.
+Text/190/text,And you think she'd be willing to let us hire her to help with the competition?,Menurutmu dia mau kami ajak membantu untuk lomba?
+Text/191/text,"I think she knows the subject well. Explain what you're hoping to learn, and let her decide for herself.","Dia paham bidangnya. Jelaskan apa yang ingin kalian pelajari, lalu biarkan dia memutuskan sendiri."
+Text/192/text,"We can do that! Explain why we've come, ask politely, and no pretending we're already experts.","Bisa! Jelaskan tujuan kita, tanya baik-baik, dan jangan pura-pura sudah ahli."
+Text/193/text,I wasn't planning to pretend.,Aku juga tidak berniat pura-pura.
+Text/194/text,Then you're already approaching this more sensibly than some competitors.,Berarti cara kalian sudah lebih masuk akal daripada beberapa peserta lain.
+Text/195/text,"A boat to Levant City, the road to the Akademiya, then look for Yixiao in the library. Thank you, Yin Hua.","Naik kapal ke Kota Levant, ikuti jalan ke Akademiya, lalu cari Yixiao di perpustakaan. Terima kasih, Yin Hua."
+Text/196/text,You're welcome. I hope you find the help you're looking for.,Sama-sama. Semoga kalian menemukan bantuan yang dibutuhkan.
+Text/197/text,"One more thing. The next passenger boat leaves in the morning, so don't wait on the pier all night.","Satu hal lagi. Kapal penumpang berikutnya berangkat pagi, jadi jangan tunggu di dermaga semalaman."
+Text/198/text,There's an inn at the north end of the harbor. Get some rest there and return to this pier after breakfast.,"Ada penginapan di ujung utara pelabuhan. Istirahat di sana, lalu kembali ke dermaga ini setelah sarapan."
+Text/199/text,An early start will be easier after a proper night's sleep.,Lebih mudah berangkat pagi kalau tidur cukup.
+Text/19a/text,"A bed, breakfast, and then our future rare stone. That sounds like a plan!","Kasur, sarapan, lalu batu langka milik kita. Bagus juga rencananya!"
+Text/19b/text,Enjoy your stay. Levant will still be there tomorrow.,Selamat beristirahat. Levant masih ada di sana besok.
+Text/19c/text,"Come on, Aluca. Our future rare stone isn't going to identify itself!","Ayo, Aluca. Batu langka kita tidak akan mengenali dirinya sendiri!"
+Text/19d/text,We haven't even entered yet.,Kita bahkan belum mendaftar.
+Text/19e/text,"So this is the little shop the mine guard told us about. You're the merchant from Levant, aren't you?","Jadi toko kecil ini yang dimaksud penjaga tambang. Kamu pedagang dari Levant itu, kan?"
+Text/19f/text,"That's right. My name is Gilang. In Levant, I chose to stay in the shadows.",Betul. Namaku Gilang. Di Levant aku memilih bersembunyi di balik bayangan.
+Text/1a0/text,What brought you all the way from Nusantara?,Apa yang membawamu jauh-jauh dari Nusantara?
+Text/1a1/text,"I used to travel, and I once held public office. I saw those in power mistreat people, and I chose to stay silent.","Dulu aku musafir dan pernah memegang jabatan. Aku melihat kezaliman para pemimpin, tetapi memilih diam."
+Text/1a2/text,"I resigned and left Nusantara to make amends. The cooperative I helped build fell apart, too.",Aku mundur dan meninggalkan Nusantara untuk menebus dosa. Koperasi yang pernah kubangun juga mangkrak.
+Text/1a3/text,So you opened several 25-Hour Nusantara Shops in Levant?,Jadi kamu membuka beberapa Toko Nusantara 25 Jam di Levant?
+Text/1a4/text,"Yes. They sell cigars, palm products, Sangpisang, and ground coffee. I wanted to make a better start.","Ya. Ada yang menjual cerutu, sawit, Sangpisang, dan bubuk kopi. Aku ingin memulai lagi dengan cara yang lebih baik."
+Text/1a5/text,But there's a monster guarding the jade in the upper passage.,Tapi ada monster menjaga giok di lorong atas.
+Text/1a6/text,Its name is Mitro. I defeated it once before. Help me face it again.,Namanya Mitro. Aku pernah mengalahkannya. Bantu aku menghadapinya sekali lagi.
+Text/1a7/text,We're with you. The arena is up ahead. Let's get that jade together.,Kami ikut. Jalur ke arena ada di atas. Kita ambil giok itu bersama.
+Text/1a8/text,"Use J to slash, K to shoot your bow, and Space to dodge.","Gunakan J untuk tebasan, K untuk busur, dan Space untuk menghindar."
+Text/1a9/text,"Gilang and Mitro are gone. Look, there's something on the ground.","Gilang dan Mitro menghilang. Lihat, ada sesuatu di tanah."
+Text/1aa/text,The jade is covered in mine dust. Let's go down through the big gate. There's a table and a cloth near the entrance. We'll clean the stone before we head back to Levant.,Gioknya tertutup debu tambang. Ayo turun lewat gerbang besar. Ada meja dan serbet dekat pintu masuk. Kita bersihkan batunya dulu sebelum kembali ke Levant.
+Text/1ab/text,Looking for jade? A monster in the upper passage is shaking the whole mine.,Kalian mencari giok? Monster di lorong atas membuat tambang berguncang.
+Text/1ac/text,Only one shop is still open in the lower passage. Talk to the shopkeeper before you go up.,Hanya satu toko yang masih buka di lorong bawah. Bicaralah dengan penjaganya sebelum naik.
+Text/1ad/text,We'll find it.,Kami akan cari toko itu.
+Text/1ae/text,Excuse me. We're looking for Yixiao. Yin Hua sent us.,Permisi. Kami mencari Yixiao. Yin Hua yang mengarahkan kami ke sini.
+Text/1af/text,Yixiao? We've been friends since her exchange here. She's been coming back to the library a lot lately.,Yixiao? Kami berteman sejak dia ikut pertukaran di sini. Belakangan dia sering kembali ke perpustakaan.
+Text/1b0/text,"See the small reading room on the left, beyond the shelves? She's at the desk by the window.","Lihat ruang baca kecil di sebelah kiri, lewat rak-rak itu? Dia ada di meja dekat jendela."
+Text/1b1/text,Has she been here long?,Sudah lama dia di sini?
+Text/1b2/text,"Since I got here. She said she was busy, but she might listen if you tell her who sent you.","Sejak aku datang. Katanya dia sibuk, tapi mungkin mau mendengarkan kalau kalian sebut siapa yang mengutus kalian."
+Text/1b3/text,Thanks. We'll take it from here.,Terima kasih. Kami akan menemuinya.
+Text/1b4/text,"Three shops, all open twenty-five hours?","Tiga toko, semuanya buka dua puluh lima jam?"
+Text/1b5/text,"[b]Shopkeeper[/b] — One hour longer than I gave the Nusantara Cooperative. I helped start it, then left it to fall apart.","[b]Penjaga Toko[/b] — Satu jam lebih lama dari waktu yang kuberikan untuk Koperasi Nusantara. Aku ikut mendirikannya, lalu membiarkannya mangkrak."
+Text/1b6/text,"[b]Shopkeeper[/b] — I used to travel. After I took office, I stayed silent while those in power mistreated people. I resigned and left Nusantara. I'm trying to make amends here.","[b]Penjaga Toko[/b] — Dulu aku musafir. Setelah dapat jabatan, aku diam saat para pemimpin menzalimi orang. Aku mundur dan meninggalkan Nusantara. Di sini aku mencoba menebusnya."
+Text/1b7/text,Here's the jade from the Chasm. Gilang helped us get it.,Ini giok dari Chasm. Gilang membantu kami mendapatkannya.
+Text/1b8/text,Master Gyou-Li once asked me to study rare jade from that mine with him. We nearly gave up until I found a stone that looked exactly like jade.,Dulu Master Gyou-Li mengajakku meneliti giok langka dari tambang itu. Kami nyaris menyerah sampai aku menemukan batu yang tampak persis seperti giok.
+Text/1b9/text,"We rushed it to an exhibition. The stone turned out to be fake. Master Gyou-Li called off the project, and I've been afraid of making the same mistake ever since.","Kami terlalu cepat membawanya ke pameran. Batu itu ternyata palsu. Master Gyou-Li menghentikan proyeknya, dan sejak itu aku takut mengulang kesalahan yang sama."
+Text/1ba/text,Then let's start with one stone. We'll practice with you.,Kalau begitu kita mulai dari satu batu. Kami akan menemanimu berlatih.
+Text/1bb/text,"If you'd like to enter the competition, we can split the Bao and Tianbi. The rare stone can go in your collection.","Kalau kamu mau ikut lomba, Bao dan Tianbi kita bagi dua. Batu langka hadiahnya untuk koleksimu."
+Text/1bc/text,"I heard you from behind the shelves. If you need a study partner, I'm in.","Aku dengar dari balik rak. Kalau perlu teman latihan, aku ikut."
+Text/1bd/text,All right. I'd like to examine this jade with you.,Baiklah. Aku mau mencoba mengamati giok ini bersama kalian.
+Text/1be/text,"A few days later, Yixiao can explain her observations and check her findings on her own. Word gets around that Master Gyou-Li has entered the competition too.","Beberapa hari kemudian, Yixiao sudah bisa menjelaskan pengamatannya dan memeriksa ulang hasilnya sendiri. Kabar beredar bahwa Master Gyou-Li juga mendaftar lomba."
+Text/1bf/text,I'm glad I can do research again. Can we decide what to do about the competition?,"Aku senang bisa meneliti lagi. Soal lomba, boleh kita tentukan sekarang?"
+Choice/1c0/text,Join Yixiao in the Mineral Competition.,Temani Yixiao mengikuti Lomba Mineral.
+Text/1c1/text,"I want to enter. This time, I'll explain the evidence we actually examined.",Aku mau ikut. Kali ini aku akan menjelaskan bukti yang benar-benar kami periksa.
+Text/1c2/text,"During the final inspection, Gyou-Li tries to swap the labeled specimen belonging to Yixiao's team. Luna sees him, and Yixiao's sample notes prove the specimen was swapped.","Saat pemeriksaan akhir lomba, Gyou-Li mencoba menukar spesimen berlabel milik tim Yixiao. Luna melihatnya, dan catatan sampel Yixiao membuktikan bahwa spesimen itu telah ditukar."
+Text/1c3/text,I switched it. I was afraid everyone would bring up the exhibition again if your team won.,Aku yang menukarnya. Aku takut semua orang mengungkit kejadian di pameran kalau tim kalian menang.
+Text/1c4/text,The organizers recheck the original sample and declare Yixiao's team the winner.,Panitia memeriksa ulang sampel asli dan menetapkan tim Yixiao sebagai pemenang.
+Text/1c5/text,We won. What should we do with the prize?,Kita sudah menang. Apa yang ingin kita lakukan dengan hadiahnya?
+Choice/1c6/text,Accept the prize and report Gyou-Li's cheating.,Terima hadiah dan ungkap kecurangan Gyou-Li.
+Text/1c7/text,Let's accept the result. The organizers should document what happened so the other contestants know the judging was fair.,Kita terima hasil lomba. Panitia juga perlu mencatat apa yang terjadi supaya peserta lain tahu penilaiannya adil.
+Text/1c8/text,"I'll hand in my sample notes. We'll share the Bao and Tianbi, and I'll study this rare stone.","Aku akan menyerahkan catatan sampelku. Bao dan Tianbi kita bagi, dan batu langka ini akan kupelajari."
+Choice/1c9/text,Decline the prize and forgive Gyou-Li.,Tolak hadiah dan maafkan Gyou-Li.
+Text/1ca/text,"I forgive you, Master. We won't take the money. If the organizers allow it, I'd like to give you the rare stone as an apology for my part in what happened back then.","Aku memaafkanmu, Master. Kami tidak mengambil bagian uangnya. Kalau panitia mengizinkan, batu langka itu ingin kuberikan kepadamu sebagai permintaan maaf atas bagianku dalam kejadian dulu."
+Text/1cb/text,I regret cheating. This time I'll accept the organizers' decision and take responsibility.,Aku menyesal sudah berbuat curang. Kali ini aku akan menerima keputusan panitia dan bertanggung jawab.
+Choice/1cc/text,Help prepare for Lantern Rite.,Bantu persiapan Lantern Rite.
+Text/1cd/text,"If that news makes you unsure, we could help the townspeople prepare for Lantern Rite.","Kalau kabar itu membuatmu ragu, kita bisa membantu warga menyiapkan Lantern Rite."
+Text/1ce/text,That's what I'd like to do. I want to use what I've learned to help them.,Itu yang kupilih. Aku ingin memakai apa yang kupelajari untuk membantu mereka.
+Text/1cf/text,Let's go. They still need help hanging lanterns before nightfall.,Ayo. Mereka masih butuh bantuan memasang lentera sebelum malam.
+Choice/1d0/text,Keep practicing in Levant without entering the competition.,Tetap berlatih di Levant tanpa ikut lomba.
+Text/1d1/text,"If you'd rather keep learning, we'll stay with you in the library.","Kalau yang kamu inginkan adalah terus belajar, kami akan tetap menemanimu di perpustakaan."
+Text/1d2/text,That's enough for me. I want to open a book out of curiosity again.,Itu cukup bagiku. Aku ingin membuka buku karena penasaran lagi.
+Text/1d3/text,"If you're here for the books, I'll put them back when I'm done.","Kalau kalian mencari buku-buku ini, akan kukembalikan setelah selesai."
+Text/1d4/text,I'm Aluca. Yin Hua told us you'd be here.,Aku Aluca. Yin Hua bilang kami bisa menemuimu di sini.
+Text/1d5/text,Aluca? The traveler who helped Zhong Hua? I'm sorry. I didn't realize it was you.,"Aluca? Pengelana yang membantu Zhong Hua? Maaf, aku tidak mengenalimu."
+Text/1d6/text,We're entering the mineral competition back at the harbor. We were hoping you'd help us.,Kami mau ikut lomba mineral di pelabuhan. Kami berharap kamu mau membantu.
+Text/1d7/text,I can't. Please ask someone else.,Aku tidak bisa. Tolong cari orang lain.
+Text/1d8/text,Yin Hua said you knew more about minerals than anyone she could think of.,Yin Hua bilang kamu orang yang paling paham soal mineral di antara semua kenalannya.
+Text/1d9/text,Then she hasn't heard what happened. Sit down. It might take a while.,Berarti dia belum dengar apa yang terjadi. Duduklah. Ceritanya agak panjang.
+Text/1da/text,Master Gyou-Li and I took a stone to an exhibition. We were certain it was rare jade. It turned out to be a fake.,Master Gyou-Li dan aku membawa sebuah batu ke pameran. Kami yakin itu giok langka. Ternyata palsu.
+Text/1db/text,"After that, he dropped the project. I've been reading everything I can find, but every time I pick up a sample I think about getting it wrong again.","Setelah itu, dia menghentikan proyeknya. Aku sudah membaca semua yang bisa kutemukan, tapi setiap memegang sampel aku takut salah lagi."
+Text/1dc/text,How about we train together?,Bagaimana kalau kita latihan bersama?
+Text/1dd/text,Bring me a genuine jade sample from the Chasm. I'll show you what I overlooked back then.,Bawakan aku sampel giok asli dari Chasm. Akan kutunjukkan apa yang dulu kulewatkan.
+STORY_FRAME_01_TITLE,JadeMoon Mineral Competition,Lomba Mineral JadeMoon
+STORY_FRAME_01_NARRATION,"At the competition table, Luna sees Gyou-Li switch the samples. Yixiao opens her notes and points out the difference on the specimen label.","Di meja lomba, Luna melihat Gyou-Li menukar sampel. Yixiao membuka catatannya dan menunjukkan perbedaan pada label spesimen."
+STORY_FRAME_02_TITLE,Mineral Competition Champion,Juara Lomba Mineral
+STORY_FRAME_02_NARRATION,"The organizers examine the original sample, disqualify Gyou-Li, and declare Yixiao's team the winner. They share the Bao and Tianbi, and the rare stone becomes the start of Yixiao's next study.","Panitia memeriksa sampel asli, mendiskualifikasi Gyou-Li, dan menetapkan tim Yixiao sebagai juara. Mereka membagi Bao dan Tianbi, sementara batu langka menjadi awal penelitian baru Yixiao."
+STORY_FRAME_03_TITLE,Gyou-Li's Confession,Pengakuan Gyou-Li
+STORY_FRAME_03_NARRATION,"The team's notes prove the samples were switched. After the organizers name Yixiao's team the winner, Gyou-Li admits what he did and accepts their decision.","Catatan tim membuktikan pertukaran sampel. Setelah panitia menetapkan tim Yixiao sebagai pemenang, Gyou-Li mengakui perbuatannya dan menerima keputusan panitia."
+STORY_FRAME_04_TITLE,A Stone for the Master,Batu untuk Sang Guru
+STORY_FRAME_04_NARRATION,"The team declines the prize money. With the organizers' permission, Yixiao gives Gyou-Li the rare stone. He goes home, and their relationship begins to mend.","Tim menolak hadiah uang. Dengan izin panitia, Yixiao menyerahkan batu langka kepada Gyou-Li. Ia pulang dengan hubungan yang mulai pulih."
+STORY_FRAME_05_TITLE,Preparing for Lantern Rite,Persiapan Lantern Rite
+STORY_FRAME_05_NARRATION,"Yixiao spends the afternoon with the townspeople, preparing lanterns and helping hang them before the celebration begins.","Yixiao menghabiskan sore bersama warga, menyiapkan lentera dan membantu memasangnya sebelum perayaan dimulai."
+STORY_FRAME_06_TITLE,Lantern Celebration,Lentera Perayaan
+STORY_FRAME_06_NARRATION,"That evening, Aluca and Luna join Yixiao to watch the lanterns light up. She finds another way to celebrate what she has learned.","Malam itu, Aluca dan Luna menemani Yixiao melihat lentera menyala. Ia menemukan cara lain untuk ikut merayakan hasil belajarnya."
+STORY_FRAME_07_TITLE,Back at the Study Table,Kembali ke Meja Belajar
+STORY_FRAME_07_NARRATION,"Aluca and Luna stay with Yixiao. They compare specimens, check one another's notes, and refine their conclusions together.","Aluca dan Luna tetap menemani Yixiao. Mereka membandingkan spesimen, saling memeriksa catatan, dan memperbaiki kesimpulan bersama."
+STORY_FRAME_08_TITLE,Learning Together in Levant,Belajar Bersama di Levant
+STORY_FRAME_08_NARRATION,"When practice ends, Yixiao closes her book with a smile. She can trust her observations again and knows how to double-check them.","Saat latihan berakhir, Yixiao menutup buku dengan puas. Ia sudah berani mempercayai pengamatannya dan tahu cara memeriksanya lagi."
+STORY_FRAME_09_TITLE,After the Battle,Sesudah Pertarungan
+STORY_FRAME_09_NARRATION,"Mitro's jade armor shatters. Green light engulfs Mitro and Gilang, and both begin to fade.","Pelindung giok Mitro pecah. Cahaya hijau menelan Mitro dan Gilang, lalu keduanya mulai menghilang."
+STORY_FRAME_10_TITLE,What Remains,Yang Tertinggal
+STORY_FRAME_10_NARRATION,"As the light fades, Mitro and Gilang are gone. A single jade fragment still glints on the floor.","Saat cahaya surut, Mitro dan Gilang sudah menghilang. Di lantai, satu pecahan giok masih berkilau."
+STORY_FRAME_11_TITLE,Mitro Returns,Mitro Kembali
+STORY_FRAME_11_NARRATION,Gilang steps into the arena. Mitro rises from behind a jade outcrop and blocks the path to the stone they're looking for.,Gilang melangkah ke arena. Mitro bangkit dari balik bongkahan giok dan menutup jalan menuju batu yang mereka cari.
+Character/1de/name,Mine Guard,Penjaga Tambang
+Character/1df/name,(me),(aku)
+STORY_START_FIGHT,Start Battle,Mulai Bertarung
+STORY_FINISH,Done,Selesai
+STORY_THE_END,The End,Tamat
+STORY_MAIN_MENU,Return to Main Menu,Kembali ke Menu Utama
+STORY_NEXT_MORNING,The next morning,Keesokan paginya
+STORY_LOADING_LOCATION,Loading location…,Memuat lokasi…
+DIALOGUE_SKIP_SHORTCUT,Skip [K],Lewati [K]
+DIALOGUE_STOP_SKIP_SHORTCUT,Stop skipping [K],Berhenti melewati [K]
+NAV_HARBOR_FESTIVAL,Head into the festival to meet Yin Hua.,Masuk ke area festival untuk menemui Yin Hua.
+NAV_HARBOR_NOTICE,Read the Mineral Competition notice.,Baca papan pengumuman Lomba Mineral.
+NAV_HARBOR_YIN_HUA,Ask Yin Hua how to reach Levant.,Tanya Yin Hua cara menuju Levant.
+NAV_HARBOR_INN,Rest at the inn before sailing.,Istirahat di penginapan sebelum berlayar.
+NAV_HARBOR_BOAT,Go to the pier and press E to sail to Levant.,"Ke dermaga, lalu tekan E untuk berlayar ke Levant."
+NAV_CHASM_EXIT,Leave the Chasm and bring the jade to Yixiao.,Keluar dari Chasm dan bawa giok ke Yixiao.
+NAV_CHASM_DESCEND,Go down through the big gate.,Turun lewat gerbang besar.
+NAV_CHASM_POLISH,Polish the jade at the table near the entrance.,Poles giok di meja dekat pintu masuk.
+NAV_CHASM_JADE,Pick up the jade in the upper passage.,Ambil giok yang tertinggal di lorong atas.
+NAV_CHASM_ARENA,Enter the arena through the big gate.,Masuk ke arena lewat gerbang besar.
+NAV_CHASM_STORE,Meet the shopkeeper at the 25-Hour Nusantara Shop.,Temui penjaga Toko Nusantara 25 Jam.
+NAV_LIBRARY_DELIVER,Give the jade to Yixiao in the reading room.,Serahkan giok ke Yixiao di ruang baca.
+NAV_LIBRARY_POLISH,Leave the library and return to the Chasm to polish the jade.,Keluar dari perpustakaan dan kembali ke Chasm untuk memoles giok.
+NAV_LIBRARY_TO_CHASM,"Leave the library, then follow the eastern trail to the Chasm.","Keluar dari perpustakaan, lalu masuk ke Chasm lewat jalur timur."
+NAV_LIBRARY_TO_STORE,Leave the library and meet the Nusantara shopkeeper in the bazaar.,Keluar dari perpustakaan dan temui penjaga Toko Nusantara di bazar.
+NAV_LIBRARY_TO_GUARD,Leave the library and meet the mine guard east of the market.,Keluar dari perpustakaan dan temui penjaga tambang di timur pasar.
+NAV_LIBRARY_YIXIAO,Meet Yixiao in the reading room on the left.,Temui Yixiao di ruang baca sebelah kiri.
+NAV_LIBRARY_ZEPHYR,Talk to Zephyr near the catalogue desk.,Bicara dengan Zephyr di dekat meja katalog.
+NAV_CITY_DELIVER,Bring the jade to the Akademiya library.,Bawa giok ke perpustakaan Akademiya.
+NAV_CITY_POLISH,Return to the Chasm and polish the jade near the entrance.,Kembali ke Chasm dan poles giok dekat pintu masuk.
+NAV_CITY_CHASM,Take the eastern trail to the Chasm.,Masuk ke Chasm lewat jalur timur.
+NAV_CITY_STORE,Meet the shopkeeper at the 25-Hour Nusantara Shop in the bazaar.,Temui penjaga Toko Nusantara 25 Jam di bazar.
+NAV_CITY_LIBRARY,Find Yixiao in the Akademiya library.,Cari Yixiao di perpustakaan Akademiya.
+NAV_CITY_GUARD,Talk to the mine guard east of the market.,Bicara dengan penjaga tambang di timur pasar.
+NAV_PROMPT_NOTICE,[E] Read the notice,[E] Baca pengumuman
+NAV_PROMPT_YIN_HUA,[E] Talk to Yin Hua,[E] Bicara dengan Yin Hua
+NAV_PROMPT_INN,[E] Rest at the inn,[E] Istirahat di penginapan
+NAV_PROMPT_BOAT,[E] Sail to Levant,[E] Berlayar ke Levant
+NAV_PROMPT_LIBRARY,[E] Enter the library,[E] Masuk perpustakaan
+NAV_PROMPT_STORE,[E] Talk to the shopkeeper,[E] Bicara dengan penjaga toko
+NAV_PROMPT_GUARD,[E] Talk to the mine guard,[E] Bicara dengan penjaga tambang
+NAV_PROMPT_CHASM,[E] Enter the Chasm,[E] Ke Chasm
+NAV_PROMPT_ZEPHYR,[E] Talk to Zephyr,[E] Bicara dengan Zephyr
+NAV_PROMPT_YIXIAO,[E] Talk to Yixiao,[E] Bicara dengan Yixiao
+NAV_PROMPT_DELIVER,[E] Give Yixiao the jade,[E] Serahkan giok ke Yixiao
+NAV_PROMPT_LEAVE_LIBRARY,[E] Return to the Akademiya,[E] Kembali ke Akademiya
+NAV_PROMPT_ARENA,[E] Enter the arena,[E] Masuk Arena
+NAV_PROMPT_DESCEND,[E] Go down to the lower passage,[E] Turun ke lorong bawah
+NAV_PROMPT_JADE,[E] Pick up the jade,[E] Ambil giok
+NAV_PROMPT_RETURN,[E] Return to Levant,[E] Kembali ke Levant
+NAV_PROMPT_POLISH,[E] Polish the jade,[E] Poles Giok
+NAV_SIGN_CHASM,Trail to the Chasm,Jalur ke Chasm
+NAV_SIGN_LEVANT,Levant City,Kota Levant

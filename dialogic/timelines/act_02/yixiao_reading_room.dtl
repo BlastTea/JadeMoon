@@ -2,17 +2,17 @@ join aluca (neutral) left
 join luna (neutral) center
 join yixiao (neutral) right
 
-yixiao: If you're here for the books, I'll put them back when I'm done.
-aluca: I'm Aluca. Yin Hua told us you'd be here.
-yixiao: Aluca? The traveler who helped Zhong Hua? I'm sorry. I didn't realize it was you.
-luna: We're entering the mineral competition back at the harbor. We were hoping you'd help us.
-yixiao: I can't. Please ask someone else.
-aluca: Yin Hua said you knew more about minerals than anyone she could think of.
-yixiao: Then she hasn't heard what happened. Sit down. It might take a while.
-yixiao: Master Gyou-Li and I took a stone to an exhibition. We were certain it was rare jade. It turned out to be a fake.
-yixiao: After that, he dropped the project. I've been reading everything I can find, but every time I pick up a sample I think about getting it wrong again.
-luna: How about we train together?
-yixiao: Bring me a genuine jade sample from the Chasm. I'll show you what I overlooked back then.
+yixiao: If you're here for the books, I'll put them back when I'm done. #id:1d3
+aluca: I'm Aluca. Yin Hua told us you'd be here. #id:1d4
+yixiao: Aluca? The traveler who helped Zhong Hua? I'm sorry. I didn't realize it was you. #id:1d5
+luna: We're entering the mineral competition back at the harbor. We were hoping you'd help us. #id:1d6
+yixiao: I can't. Please ask someone else. #id:1d7
+aluca: Yin Hua said you knew more about minerals than anyone she could think of. #id:1d8
+yixiao: Then she hasn't heard what happened. Sit down. It might take a while. #id:1d9
+yixiao: Master Gyou-Li and I took a stone to an exhibition. We were certain it was rare jade. It turned out to be a fake. #id:1da
+yixiao: After that, he dropped the project. I've been reading everything I can find, but every time I pick up a sample I think about getting it wrong again. #id:1db
+luna: How about we train together? #id:1dc
+yixiao: Bring me a genuine jade sample from the Chasm. I'll show you what I overlooked back then. #id:1dd
 
 set {Story.visited_yixiao_at_library} = true
 set {Story.accepted_chasm_jade_request} = true

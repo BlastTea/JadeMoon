@@ -464,7 +464,7 @@ offset_top = -66.0
 offset_right = 130.0
 offset_bottom = -44.0
 theme_override_font_sizes/font_size = 14
-text = "[E] Bicara dengan Zephyr"
+text = "NAV_PROMPT_ZEPHYR"
 horizontal_alignment = 1
 
 [node name="YixiaoConversation" type="Area2D" parent="." unique_id=1892382217]
@@ -478,7 +478,7 @@ completed_story_flag = "Story.accepted_chasm_jade_request"
 follow_up_timeline_path = "res://dialogic/timelines/act_02/yixiao_finale.dtl"
 follow_up_required_story_flag = "Story.chasm_jade_polished"
 follow_up_completed_story_flag = "Story.jade_moon_completed"
-follow_up_prompt = "[E] Serahkan giok ke Yixiao"
+follow_up_prompt = "NAV_PROMPT_DELIVER"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="YixiaoConversation" unique_id=1123986790]
 position = Vector2(2, 16)
@@ -492,7 +492,7 @@ offset_top = -66.0
 offset_right = 130.0
 offset_bottom = -44.0
 theme_override_font_sizes/font_size = 14
-text = "[E] Bicara dengan Yixiao"
+text = "NAV_PROMPT_YIXIAO"
 horizontal_alignment = 1
 
 [node name="LibraryExit" type="Area2D" parent="." unique_id=1973618606]
@@ -514,7 +514,7 @@ offset_top = -44.0
 offset_right = 130.0
 offset_bottom = -22.0
 theme_override_font_sizes/font_size = 14
-text = "[E] Kembali ke Akademiya"
+text = "NAV_PROMPT_LEAVE_LIBRARY"
 horizontal_alignment = 1
 
 [node name="LevantObjective" parent="." unique_id=1153904194 instance=ExtResource("levant_objective")]
