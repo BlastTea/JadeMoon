@@ -31,3 +31,6 @@ static func ensure_defaults() -> void:
 	defaults["Story"] = story
 	ProjectSettings.set_setting("dialogic/variables", defaults)
 	Dialogic.VAR.var_storage = Dialogic.VAR.merge_folder(Dialogic.VAR.var_storage, defaults.duplicate(true))
+	# The older Yixiao timeline recorded the visit after giving the same request.
+	if Dialogic.VAR.get_variable("Story.visited_yixiao_at_library", false) and not Dialogic.VAR.get_variable("Story.accepted_chasm_jade_request", false):
+		Dialogic.VAR.set_variable("Story.accepted_chasm_jade_request", true)

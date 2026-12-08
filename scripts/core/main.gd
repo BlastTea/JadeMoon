@@ -1,5 +1,7 @@
 extends Node2D
 
+signal location_transition_finished
+
 const PLAYER_SCENE := preload("res://scenes/characters/aluca.tscn")
 const LUNA_SCENE := preload("res://scenes/characters/luna.tscn")
 const STORY_VARIABLES := preload("res://scripts/core/story_variables.gd")
@@ -23,11 +25,11 @@ const ENDING_TITLES := {
 var player: AlucaPlayer
 var luna: LunaFollower
 var current_location: Node2D
+var location_transition_active := false
 var _cinematic_active := false
 var _dialogue_active := false
 
 func _ready() -> void:
-	STORY_VARIABLES.ensure_defaults()
 	Dialogic.timeline_started.connect(_on_dialogue_started)
 	Dialogic.timeline_ended.connect(_on_dialogue_ended)
 	$Ending/Backdrop/Center/Content/MainMenu.pressed.connect(_return_to_main_menu)
@@ -63,6 +65,7 @@ func change_location(scene: PackedScene, spawn_name: StringName = &"Default") ->
 		push_error("The location needs Actors and spawn markers: %s, %sLuna." % [spawn_name, spawn_name])
 		return false
 
+	STORY_VARIABLES.ensure_defaults()
 	if not is_instance_valid(player):
 		player = PLAYER_SCENE.instantiate() as AlucaPlayer
 	if not is_instance_valid(luna):
@@ -122,15 +125,17 @@ func fade_to_black(caption: String = "") -> void:
 	await tween.finished
 	transition_caption.visible = not caption.is_empty()
 
-func fade_from_black() -> void:
-	transition_caption.hide()
+func fade_from_black(keep_caption := false) -> void:
+	if not keep_caption:
+		transition_caption.hide()
 	var tween := create_tween()
 	tween.tween_property(transition_overlay, "modulate:a", 0.0, fade_duration)
 	await tween.finished
+	transition_caption.hide()
 	transition_layer.hide()
 
-func travel_by_boat(scene: PackedScene, spawn_name: StringName = &"Default") -> bool:
-	if scene == null or Dialogic.current_timeline != null:
+func travel_by_boat(path: String, spawn_name: StringName = &"Default") -> bool:
+	if path.is_empty() or Dialogic.current_timeline != null:
 		return false
 	if not is_instance_valid(current_location) or not current_location.has_method("prepare_boat_departure"):
 		return false
@@ -142,18 +147,43 @@ func travel_by_boat(scene: PackedScene, spawn_name: StringName = &"Default") -> 
 		end_cinematic()
 		return false
 
-	# This coroutine belongs to Main, so freeing the harbor cannot interrupt the fade.
-	await fade_to_black()
-	var changed := change_location(scene, spawn_name)
+	var changed := await _load_location(path, spawn_name)
 	if not changed and current_location.has_method("cancel_boat_departure"):
 		current_location.call(&"cancel_boat_departure")
-	await get_tree().process_frame
-	await fade_from_black()
 	end_cinematic()
 	return changed
 
+func travel_to_location(path: String, spawn_name: StringName = &"Default") -> bool:
+	if path.is_empty() or Dialogic.current_timeline != null or not begin_cinematic():
+		return false
+	var changed := await _load_location(path, spawn_name)
+	end_cinematic()
+	return changed
+
+func _load_location(path: String, spawn_name: StringName) -> bool:
+	location_transition_active = true
+	var load_error := ResourceLoader.load_threaded_request(path, "PackedScene")
+	await fade_to_black("Memuat lokasi…")
+	var scene: PackedScene
+	if load_error == OK:
+		var status := ResourceLoader.load_threaded_get_status(path)
+		while status == ResourceLoader.THREAD_LOAD_IN_PROGRESS:
+			await get_tree().process_frame
+			status = ResourceLoader.load_threaded_get_status(path)
+		if status == ResourceLoader.THREAD_LOAD_LOADED:
+			scene = ResourceLoader.load_threaded_get(path) as PackedScene
+	else:
+		push_error("Could not request location: %s (%s)." % [path, error_string(load_error)])
+	var changed := change_location(scene, spawn_name)
+	await get_tree().process_frame
+	await fade_from_black(true)
+	location_transition_active = false
+	location_transition_finished.emit()
+	return changed
+
 func _refresh_party_movement() -> void:
-	_set_party_movement(not _cinematic_active and not _dialogue_active)
+	var party_in_control := not is_instance_valid(current_location) or not current_location.is_in_group(&"combat_arena")
+	_set_party_movement(party_in_control and not _cinematic_active and not _dialogue_active)
 
 func _set_party_movement(enabled: bool) -> void:
 	if is_instance_valid(player):

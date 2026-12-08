@@ -7,4 +7,4 @@ func _unhandled_input(event: InputEvent) -> void:
 	var main := get_tree().current_scene
 	if is_instance_valid(main) and main.has_method("travel_by_boat"):
 		get_viewport().set_input_as_handled()
-		main.call(&"travel_by_boat", load(destination_path) as PackedScene, destination_spawn)
+		main.call(&"travel_by_boat", destination_path, destination_spawn)

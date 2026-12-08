@@ -6,8 +6,8 @@ const MINE := preload("res://assets/tilesets/chasm/rocky_mining_to_deep_32px.png
 const LIBRARY := preload("res://assets/props/levant_city/akademiya_grand_library.png")
 const TABLE := preload("res://assets/minigames/mineral_inspection/levant_akademiya_workbench.png")
 const FESTIVAL := preload("res://assets/backgrounds/zhong_hua_harbor/festival_harbor_night.png")
-const GILANG := preload("res://features/chasm/phase_two/assets/mc/Mr G (idle) 1.png")
-const MITRO := preload("res://features/chasm/phase_two/assets/boss/stage2/phase2_128.png")
+const MITRO_ARRIVAL := preload("res://assets/backgrounds/chasm/mitro_arrival.png")
+const MITRO_VANISHING := preload("res://assets/backgrounds/chasm/mitro_vanishing.png")
 const ALUCA := preload("res://assets/characters/aluca/portraits/neutral.png")
 const LUNA := preload("res://assets/characters/luna/portraits/happy.png")
 const YIXIAO := preload("res://assets/characters/yixiao/portraits/happy.png")
@@ -44,14 +44,14 @@ var _index := 0
 
 func play_victory() -> void:
 	_play([
-		["Sesudah Pertarungan", "Serangan terakhir Gilang memecah pelindung giok Mitro. Cahaya hijau memenuhi lorong.", "vanishing", [GILANG, MITRO]],
+		["Sesudah Pertarungan", "Pelindung giok Mitro pecah. Cahaya hijau menelan Mitro dan Gilang, lalu keduanya mulai menghilang.", "vanishing", []],
 		["Yang Tertinggal", "Saat cahaya surut, Mitro dan Gilang sudah menghilang. Di lantai, satu pecahan giok masih berkilau.", "jade", []],
 	])
 
 
 func play_approach() -> void:
 	_play([
-		["Lorong Giok", "Gilang melangkah ke arena. Mitro bangkit dari balik bongkahan giok dan menutup jalan menuju batu yang mereka cari.", "mine", [GILANG, MITRO]],
+		["Mitro Kembali", "Gilang melangkah ke arena. Mitro bangkit dari balik bongkahan giok dan menutup jalan menuju batu yang mereka cari.", "arrival", []],
 	])
 
 
@@ -83,8 +83,15 @@ func _render_frame() -> void:
 	var frame: Array = _frames[_index]
 	title.text = frame[0]
 	narration.text = frame[1]
-	next.text = "Selesai" if _index == _frames.size() - 1 else "Lanjut"
+	if frame[2] == "arrival":
+		next.text = "Mulai bertarung"
+	else:
+		next.text = "Selesai" if _index == _frames.size() - 1 else "Lanjut"
 	match frame[2]:
+		"arrival":
+			_picture(MITRO_ARRIVAL, Vector2.ZERO, Vector2.ONE)
+		"vanishing":
+			_picture(MITRO_VANISHING, Vector2.ZERO, Vector2.ONE)
 		"festival":
 			_picture(FESTIVAL, Vector2.ZERO, Vector2.ONE, true)
 		"competition":
@@ -115,12 +122,9 @@ func _render_frame() -> void:
 	for i in range(frame[3].size()):
 		var left := 0.07 + 0.48 * i
 		var portrait := _picture(frame[3][i], Vector2(left, 0.04), Vector2(left + 0.38, 1.0))
-		var shadow := Color(0.75, 0.9, 0.83) if frame[2] in ["mine", "vanishing"] else Color.WHITE
-		portrait.modulate = Color(shadow, 0.0)
+		portrait.modulate.a = 0.0
 		var tween := create_tween()
-		tween.tween_property(portrait, "modulate", shadow, 0.4)
-		if frame[2] == "vanishing":
-			tween.tween_property(portrait, "modulate:a", 0.0, 1.2).set_delay(0.35)
+		tween.tween_property(portrait, "modulate:a", 1.0, 0.4)
 
 
 func _picture(texture: Texture2D, top_left: Vector2, bottom_right: Vector2, cover := false) -> TextureRect:

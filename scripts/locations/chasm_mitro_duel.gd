@@ -24,11 +24,20 @@ func _ready() -> void:
 	health.max_value = gilang.health
 	energy.max_value = gilang.MAX_ENERGY
 	boss_health.max_value = mitro.boss_hp
-	call_deferred("_suspend_party")
+	add_to_group(&"combat_arena")
+	_showing_intro = true
+	$Actors.process_mode = Node.PROCESS_MODE_DISABLED
+	call_deferred("_start_encounter")
+
+
+func _start_encounter() -> void:
+	_suspend_party()
+	if is_instance_valid(_main) and _main.location_transition_active:
+		await _main.location_transition_finished
 	if not Dialogic.VAR.get_variable(INTRO_SEEN, false):
-		_showing_intro = true
-		$Actors.process_mode = Node.PROCESS_MODE_DISABLED
-		call_deferred("_show_intro")
+		await _show_intro()
+	$Actors.process_mode = Node.PROCESS_MODE_INHERIT
+	_showing_intro = false
 
 
 func _show_intro() -> void:
@@ -37,8 +46,6 @@ func _show_intro() -> void:
 	story.play_approach()
 	await story.finished
 	Dialogic.VAR.set_variable(INTRO_SEEN, true)
-	$Actors.process_mode = Node.PROCESS_MODE_INHERIT
-	_showing_intro = false
 
 
 func _suspend_party() -> void:
@@ -100,7 +107,7 @@ func _finish_victory() -> void:
 	await story.finished
 	if is_instance_valid(_main):
 		Dialogic.VAR.set_variable(MITRO_DEFEATED, true)
-		_main.change_location(load(CHASM), &"FromArena")
+		_main.travel_to_location(CHASM, &"FromArena")
 
 
 func _unhandled_key_input(event: InputEvent) -> void:
@@ -110,9 +117,9 @@ func _unhandled_key_input(event: InputEvent) -> void:
 		if event.physical_keycode == KEY_R:
 			_retry()
 		elif event.physical_keycode == KEY_ESCAPE:
-			_main.change_location(load(CHASM), &"ArenaRetreat")
+			_main.travel_to_location(CHASM, &"ArenaRetreat")
 
 
 func _retry() -> void:
 	if _finished and gilang.health <= 0 and is_instance_valid(_main):
-		_main.change_location(load(scene_file_path))
+		_main.travel_to_location(scene_file_path)
