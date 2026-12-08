@@ -64,12 +64,14 @@ func _unhandled_input(event: InputEvent) -> void:
 	var main := get_tree().current_scene
 	_polishing = true
 	main._set_party_movement(false)
+	main.location_music.play_cue(&"polishing")
 	var minigame := POLISHING.instantiate()
 	$PolishingOverlay.add_child(minigame)
 	var polished: bool = await minigame.finished
 	if polished:
 		Dialogic.VAR.set_variable(JADE_POLISHED, true)
 	_polishing = false
+	main.location_music.play_location(scene_file_path)
 	main._set_party_movement(true)
 
 

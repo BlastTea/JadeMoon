@@ -31,6 +31,13 @@ scene = ExtResource("5_keh7l")
 [sub_resource type="Resource" id="Resource_keh7l"]
 script = ExtResource("2_lnquy")
 scene = ExtResource("6_0jqo0")
+overrides = {
+"typing_sounds_enabled": "true",
+"typing_sounds_every_nths_character": "2",
+"typing_sounds_pitch_variance": "0.08",
+"typing_sounds_sounds_folder": "res://assets/audio/sfx/ui/dialogue_typewriter.ogg",
+"typing_sounds_volume": "-12.0"
+}
 
 [sub_resource type="Resource" id="Resource_0jqo0"]
 script = ExtResource("2_lnquy")

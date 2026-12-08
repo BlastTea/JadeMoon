@@ -4,6 +4,15 @@ const CHASM := "res://scenes/locations/chasm.tscn"
 const MITRO_DEFEATED := "Story.chasm_mitro_defeated"
 const INTRO_SEEN := "Story.chasm_mitro_intro_seen"
 const STORY_FRAMES := preload("res://scenes/ui/story_frames.tscn")
+const COMBAT_SFX := {
+	&"slash": [preload("res://assets/audio/sfx/chasm/sword_swing.wav"), -12.0],
+	&"bow": [preload("res://assets/audio/sfx/chasm/bow_release.wav"), -12.0],
+	&"dash": [preload("res://assets/audio/sfx/chasm/jokowi saya akan lawan - Meme Effect Sound.mp3"), -10.0],
+	&"charge": [preload("res://assets/audio/sfx/chasm/jade_charge.wav"), -15.0],
+	&"impact": [preload("res://assets/audio/sfx/chasm/jade_impact.wav"), -9.0],
+	&"cave_in": [preload("res://assets/audio/sfx/chasm/cave_in.wav"), -13.0],
+	&"hit": [preload("res://assets/audio/sfx/chasm/confirmed_hit.wav"), -14.0],
+}
 
 @onready var gilang: CharacterBody2D = $Actors/Gilang
 @onready var mitro: CharacterBody2D = $Actors/Mitro
@@ -17,9 +26,20 @@ var _main: Node
 var _party_collision: Dictionary[CharacterBody2D, Vector2i] = {}
 var _finished := false
 var _showing_intro := false
+var _sfx_player: AudioStreamPlayer
+var _sfx_rng := RandomNumberGenerator.new()
+var _dash_voice_id := -1
 
 
 func _ready() -> void:
+	_sfx_player = AudioStreamPlayer.new()
+	var polyphonic := AudioStreamPolyphonic.new()
+	polyphonic.polyphony = 12
+	_sfx_player.stream = polyphonic
+	_sfx_player.bus = &"SFX"
+	add_child(_sfx_player)
+	gilang.connect(&"combat_sound", _play_combat_sound)
+	mitro.connect(&"combat_sound", _play_combat_sound)
 	retry_button.pressed.connect(_retry)
 	health.max_value = gilang.health
 	energy.max_value = gilang.MAX_ENERGY
@@ -30,12 +50,30 @@ func _ready() -> void:
 	call_deferred("_start_encounter")
 
 
+func _play_combat_sound(cue: StringName) -> void:
+	if _showing_intro or _finished or not COMBAT_SFX.has(cue):
+		return
+	if not _sfx_player.playing:
+		_sfx_player.play()
+	var playback := _sfx_player.get_stream_playback() as AudioStreamPlaybackPolyphonic
+	if playback != null:
+		var sound: Array = COMBAT_SFX[cue]
+		if cue == &"dash":
+			if _dash_voice_id != -1 and playback.is_stream_playing(_dash_voice_id):
+				playback.stop_stream(_dash_voice_id)
+			_dash_voice_id = playback.play_stream(sound[0], 0.0, sound[1])
+		else:
+			playback.play_stream(sound[0], 0.0, sound[1], _sfx_rng.randf_range(0.96, 1.04))
+
+
 func _start_encounter() -> void:
 	_suspend_party()
 	if is_instance_valid(_main) and _main.location_transition_active:
 		await _main.location_transition_finished
 	if not Dialogic.VAR.get_variable(INTRO_SEEN, false):
 		await _show_intro()
+	if is_instance_valid(_main):
+		_main.location_music.play_cue(&"duel")
 	$Actors.process_mode = Node.PROCESS_MODE_INHERIT
 	_showing_intro = false
 
@@ -87,6 +125,8 @@ func _process(_delta: float) -> void:
 	elif gilang.health <= 0:
 		_finished = true
 		$Actors.process_mode = Node.PROCESS_MODE_DISABLED
+		if is_instance_valid(_main):
+			_main.location_music.play_cue(&"chasm")
 		status.text = "Gilang tumbang. [Esc] Kembali"
 		retry_button.show()
 		retry_button.grab_focus()
@@ -101,6 +141,8 @@ func _finish_victory() -> void:
 	gilang.can_move = false
 	$Actors.process_mode = Node.PROCESS_MODE_DISABLED
 	status.text = "Mitro defeated"
+	if is_instance_valid(_main):
+		_main.location_music.play_cue(&"chasm")
 	var story := STORY_FRAMES.instantiate()
 	add_child(story)
 	story.play_victory()

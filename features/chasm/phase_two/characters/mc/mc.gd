@@ -1,5 +1,7 @@
 extends CharacterBody2D
 
+signal combat_sound(cue: StringName)
+
 @onready var anim_player = $AnimationPlayer
 @onready var anim_sprite = $AnimatedSprite2D
 @onready var melee_shape: CollisionShape2D = $MeleeArea/CollisionShape2D
@@ -104,6 +106,7 @@ func _physics_process(delta: float) -> void:
 			if dash_remaining <= 0.0 and _spend_energy(DASH_ENERGY_COST):
 				dash_direction = Vector2(shoot_direction).normalized()
 				dash_remaining = DASH_DURATION
+				combat_sound.emit(&"dash")
 	moving()
 
 func _play_action(clip: String) -> void:
@@ -126,6 +129,7 @@ func _on_sprite_frame_changed() -> void:
 		return
 
 	arrow_pending = false
+	combat_sound.emit(&"bow")
 	var arrow := ARROW_SCENE.instantiate()
 	get_parent().add_child(arrow)
 	arrow.launch(global_position, Vector2(shoot_direction), self)
@@ -159,6 +163,7 @@ func _check_melee_hit() -> void:
 		return
 
 	melee_pending = false
+	combat_sound.emit(&"slash")
 	var query := PhysicsShapeQueryParameters2D.new()
 	query.shape = melee_shape.shape
 	query.transform = melee_shape.global_transform

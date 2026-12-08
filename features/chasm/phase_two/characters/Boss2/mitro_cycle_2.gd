@@ -1,5 +1,7 @@
 extends CharacterBody2D
 
+signal combat_sound(cue: StringName)
+
 const Policy = preload("cycle_2_policy.gd")
 const EFFECT_FRAME_SIZE := 96
 enum Effect { STONE, STOMP, ROCKFALL }
@@ -102,6 +104,7 @@ func take_damage(amount: int) -> void:
 	if not is_instance_valid(target) or action < 0 or boss_hp <= 0 or player_hp() <= 0 or amount <= 0:
 		return
 	boss_hp = maxi(0, boss_hp - amount)
+	combat_sound.emit(&"hit")
 	if boss_hp == 0:
 		fsm.transition("Evaluate")
 
@@ -113,10 +116,12 @@ func advance_attack(delta: float) -> bool:
 	if previous < FOLLOWUP_TARGET_TIME and elapsed >= FOLLOWUP_TARGET_TIME:
 		followup_center = target.global_position
 	if previous < FOLLOWUP_IMPACT_TIME and elapsed >= FOLLOWUP_IMPACT_TIME:
+		combat_sound.emit(&"impact")
 		if target.global_position.distance_to(followup_center) <= FOLLOWUP_RADIUS:
 			target.take_damage(12)
 	if action >= FIRST_ROCKFALL_ACTION and elapsed >= next_rockfall_impact:
 		next_rockfall_impact += ROCKFALL_TICK
+		combat_sound.emit(&"cave_in")
 		if target.global_position.distance_to(rockfall_center) <= ROCKFALL_RADIUS:
 			target.take_damage(8)
 
@@ -155,6 +160,7 @@ func begin_attack() -> void:
 	if aim == Vector2.ZERO:
 		aim = Vector2.DOWN
 	_prepare_primary_impacts(target_position, aim)
+	combat_sound.emit(&"charge")
 	# Rockfall covers the approach side and leaves the opposite side open.
 	rockfall_center = _arena_point(global_position + aim * 78.0, ROCKFALL_RADIUS)
 	if action >= FIRST_ROCKFALL_ACTION:
@@ -186,9 +192,13 @@ func _prepare_primary_impacts(target_position: Vector2, aim: Vector2) -> void:
 
 func _apply_primary_impacts(previous: float) -> void:
 	var radius: float = PRIMARY_RADII[primary_attack]
+	var impact_played := false
 	for index in range(impact_centers.size()):
 		var impact_time := impact_times[index]
 		if previous < impact_time and elapsed >= impact_time:
+			if not impact_played:
+				combat_sound.emit(&"impact")
+				impact_played = true
 			if target.global_position.distance_to(impact_centers[index]) <= radius:
 				target.take_damage(PRIMARY_DAMAGE[primary_attack])
 				if primary_attack == Attack.CROSS:

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://1kb4gf0lnwvp"
+path="res://.godot/imported/jokowi saya akan lawan - Meme Effect Sound.mp3-705dee0c6a54f3b892e33d4adc5ae157.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/sfx/chasm/jokowi saya akan lawan - Meme Effect Sound.mp3"
+dest_files=["res://.godot/imported/jokowi saya akan lawan - Meme Effect Sound.mp3-705dee0c6a54f3b892e33d4adc5ae157.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

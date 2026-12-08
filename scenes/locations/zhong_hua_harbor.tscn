@@ -3,7 +3,6 @@
 [ext_resource type="Texture2D" uid="uid://c42fhyf2obcg8" path="res://assets/tilesets/zhong_hua_harbor/water_to_vertical_plank_32px.png" id="1_o63le"]
 [ext_resource type="PackedScene" uid="uid://cacy0a1qdf6g0" path="res://scenes/props/zhong_hua_harbor/fruit_merchant_stall.tscn" id="2_20xly"]
 [ext_resource type="Texture2D" uid="uid://qmnbh2c5w0si" path="res://assets/tilesets/zhong_hua_harbor/vertical_plank_to_stone_32px.png" id="2_hvask"]
-[ext_resource type="AudioStream" uid="uid://c51qob01sskyx" path="res://assets/audio/bgm/lanterns_on_the_water.ogg" id="2_tg2qg"]
 [ext_resource type="Texture2D" uid="uid://pjmqq0g4l2qf" path="res://assets/tilesets/zhong_hua_harbor/herringbone_stone_to_water_32px.png" id="3_bwppf"]
 [ext_resource type="PackedScene" uid="uid://diqwch1437h4c" path="res://scenes/props/zhong_hua_harbor/bun_merchant_stall.tscn" id="3_oght2"]
 [ext_resource type="Texture2D" uid="uid://od7o6dg6b3q4" path="res://assets/tilesets/zhong_hua_harbor/stone_quay_wall_extension_32px.png" id="4_aloux"]
@@ -1717,10 +1716,6 @@ debug_color = Color(1, 0, 0, 0.41960785)
 position = Vector2(578, -657)
 shape = SubResource("RectangleShape2D_kyd0r")
 debug_color = Color(1, 0, 0, 0.41960785)
-
-[node name="Music" type="AudioStreamPlayer2D" parent="." unique_id=193010863]
-stream = ExtResource("2_tg2qg")
-volume_db = -12.0
 
 [node name="FestivalIntroArea" type="Area2D" parent="." unique_id=1802923120]
 position = Vector2(0, -272)

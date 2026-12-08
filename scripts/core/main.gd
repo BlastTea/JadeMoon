@@ -6,6 +6,7 @@ const PLAYER_SCENE := preload("res://scenes/characters/aluca.tscn")
 const LUNA_SCENE := preload("res://scenes/characters/luna.tscn")
 const STORY_VARIABLES := preload("res://scripts/core/story_variables.gd")
 const STORY_FRAMES := preload("res://scenes/ui/story_frames.tscn")
+const LOCATION_MUSIC := preload("res://scripts/core/location_music.gd")
 const ENDING_TITLES := {
 	1: "STORY_FRAME_02_TITLE",
 	2: "STORY_FRAME_04_TITLE",
@@ -25,11 +26,14 @@ const ENDING_TITLES := {
 var player: AlucaPlayer
 var luna: LunaFollower
 var current_location: Node2D
+var location_music: LOCATION_MUSIC
 var location_transition_active := false
 var _cinematic_active := false
 var _dialogue_active := false
 
 func _ready() -> void:
+	location_music = LOCATION_MUSIC.new()
+	add_child(location_music)
 	Dialogic.timeline_started.connect(_on_dialogue_started)
 	Dialogic.timeline_ended.connect(_on_dialogue_ended)
 	$Ending/Backdrop/Center/Content/MainMenu.pressed.connect(_return_to_main_menu)
@@ -85,6 +89,7 @@ func change_location(scene: PackedScene, spawn_name: StringName = &"Default") ->
 
 	location_root.add_child(instance)
 	current_location = instance as Node2D
+	location_music.play_location(current_location.scene_file_path)
 
 	if player.get_parent() == null:
 		actors.add_child(player)
@@ -200,6 +205,7 @@ func _on_dialogue_ended() -> void:
 	if Dialogic.VAR.get_variable("Story.jade_moon_completed", false):
 		_cinematic_active = true
 		_refresh_party_movement()
+		location_music.play_cue(&"ending")
 		var ending := int(Dialogic.VAR.get_variable("Story.jade_moon_ending", 0))
 		if ENDING_TITLES.has(ending):
 			var story := STORY_FRAMES.instantiate()
