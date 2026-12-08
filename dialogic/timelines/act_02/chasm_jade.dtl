@@ -1,7 +1,7 @@
 join aluca (neutral) left
 join luna (neutral) right
 
-luna: Gilang dan Mitro menghilang. Lihat, ada sesuatu di tanah. #id:1a9
+luna: Gilang dan Mitro menghilang terbawa kekuatan giok. Lihat, ada sesuatu di tanah. #id:1a9
 aluca: Gioknya tertutup debu tambang. Ayo turun lewat gerbang besar. Ada meja dan serbet dekat pintu masuk. Kita bersihkan batunya dulu sebelum kembali ke Levant. #id:1aa
 
 set {Story.chasm_jade_collected} = true
