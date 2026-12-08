@@ -15,5 +15,6 @@ luna: How about we train together?
 yixiao: Bring me a genuine jade sample from the Chasm. I'll show you what I overlooked back then.
 
 set {Story.visited_yixiao_at_library} = true
+set {Story.accepted_chasm_jade_request} = true
 leave --All--
 [end_timeline]

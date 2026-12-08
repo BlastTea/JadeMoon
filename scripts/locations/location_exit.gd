@@ -13,13 +13,13 @@ func _process(_delta: float) -> void:
 
 
 func _unhandled_input(event: InputEvent) -> void:
-	if not event.is_action_pressed("interact") or not _can_interact():
+	if event.is_echo() or not event.is_action_pressed("interact") or not _can_interact():
 		return
 
 	var main := get_tree().current_scene
-	if is_instance_valid(main) and main.has_method("change_location"):
+	if is_instance_valid(main) and main.has_method("travel_to_location"):
 		get_viewport().set_input_as_handled()
-		main.call(&"change_location", load(destination_path) as PackedScene, destination_spawn)
+		main.call(&"travel_to_location", destination_path, destination_spawn)
 
 
 func _can_interact() -> bool:

@@ -1,0 +1,19 @@
+join aluca (neutral) left
+join luna (neutral) center
+join gilang (neutral) right
+
+aluca: Jadi toko kecil ini yang dimaksud penjaga tambang. Kamu pedagang dari Levant itu, kan?
+gilang: Betul. Namaku Gilang. Di Levant aku memilih bersembunyi di balik bayangan.
+luna: Apa yang membawamu jauh-jauh dari Nusantara?
+gilang: Dulu aku musafir dan pernah memegang jabatan. Aku melihat kezaliman para pemimpin, tetapi memilih diam.
+gilang: Aku mundur dan meninggalkan Nusantara untuk menebus dosa. Koperasi yang pernah kubangun juga mangkrak.
+aluca: Jadi kamu membuka beberapa Toko Nusantara 25 Jam di Levant?
+gilang: Ya. Ada yang menjual cerutu, sawit, Sangpisang, dan bubuk kopi. Aku ingin memulai lagi dengan cara yang lebih baik.
+gilang: Tapi ada monster menjaga giok di lorong atas.
+gilang: Namanya Mitro. Aku pernah mengalahkannya. Bantu aku menghadapinya sekali lagi.
+luna: Kami ikut. Jalur ke arena ada di atas. Kita ambil giok itu bersama.
+gilang: Gunakan J untuk tebasan, K untuk busur, dan Space untuk menghindar.
+
+set {Story.gilang_revealed} = true
+leave --All--
+[end_timeline]

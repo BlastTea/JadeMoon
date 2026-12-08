@@ -1,0 +1,10 @@
+join aluca (neutral) left
+join mine_guard (neutral) right
+
+mine_guard: Kalian mencari giok? Monster di lorong atas membuat tambang berguncang.
+mine_guard: Hanya satu toko yang masih buka di lorong bawah. Bicaralah dengan penjaganya sebelum naik.
+aluca: Kami akan cari toko itu.
+
+set {Story.heard_chasm_warning} = true
+leave --All--
+[end_timeline]
