@@ -1,8 +1,8 @@
 join aluca (neutral) left
 
-aluca: Tiga toko, semuanya buka dua puluh lima jam?
-[b]Penjaga Toko[/b] — Satu jam lebih lama dari waktu yang kuberikan untuk Koperasi Nusantara. Aku ikut mendirikannya, lalu membiarkannya mangkrak.
-[b]Penjaga Toko[/b] — Dulu aku musafir. Setelah dapat jabatan, aku diam saat para pemimpin menzalimi orang. Aku mundur dan meninggalkan Nusantara. Di sini aku mencoba menebusnya.
+aluca: Tiga toko, semuanya buka dua puluh lima jam? #id:1b4
+[b]Penjaga Toko[/b] — Satu jam lebih lama dari waktu yang kuberikan untuk Koperasi Nusantara. Aku ikut mendirikannya, lalu membiarkannya mangkrak. #id:1b5
+[b]Penjaga Toko[/b] — Dulu aku musafir. Setelah dapat jabatan, aku diam saat para pemimpin menzalimi orang. Aku mundur dan meninggalkan Nusantara. Di sini aku mencoba menebusnya. #id:1b6
 
 set {Story.met_nusantara_merchant} = true
 leave --All--

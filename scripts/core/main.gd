@@ -7,10 +7,10 @@ const LUNA_SCENE := preload("res://scenes/characters/luna.tscn")
 const STORY_VARIABLES := preload("res://scripts/core/story_variables.gd")
 const STORY_FRAMES := preload("res://scenes/ui/story_frames.tscn")
 const ENDING_TITLES := {
-	1: "Juara Lomba Mineral",
-	2: "Batu untuk Sang Guru",
-	3: "Lentera Perayaan",
-	4: "Belajar Bersama di Levant",
+	1: "STORY_FRAME_02_TITLE",
+	2: "STORY_FRAME_04_TITLE",
+	3: "STORY_FRAME_06_TITLE",
+	4: "STORY_FRAME_08_TITLE",
 }
 
 @export var starting_location: PackedScene = preload("res://scenes/locations/zhong_hua_harbor.tscn")
@@ -163,7 +163,7 @@ func travel_to_location(path: String, spawn_name: StringName = &"Default") -> bo
 func _load_location(path: String, spawn_name: StringName) -> bool:
 	location_transition_active = true
 	var load_error := ResourceLoader.load_threaded_request(path, "PackedScene")
-	await fade_to_black("Memuat lokasi…")
+	await fade_to_black(tr("STORY_LOADING_LOCATION"))
 	var scene: PackedScene
 	if load_error == OK:
 		var status := ResourceLoader.load_threaded_get_status(path)
@@ -206,7 +206,7 @@ func _on_dialogue_ended() -> void:
 			add_child(story)
 			story.play_ending(ending)
 			await story.finished
-		$Ending/Backdrop/Center/Content/Conclusion.text = "Tamat\n" + str(ENDING_TITLES.get(ending, ""))
+		$Ending/Backdrop/Center/Content/Conclusion.text = tr("STORY_THE_END") + "\n" + tr(ENDING_TITLES.get(ending, ""))
 		$Ending.show()
 		$Ending/Backdrop/Center/Content/MainMenu.grab_focus()
 		return

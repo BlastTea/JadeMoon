@@ -40,4 +40,4 @@ autowrap_mode = 2
 [node name="Next" type="Button" parent="Screen/Caption"]
 custom_minimum_size = Vector2(150, 38)
 size_flags_horizontal = 8
-text = "Lanjut"
+text = "UI_CONTINUE"

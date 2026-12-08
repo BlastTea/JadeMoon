@@ -1822,15 +1822,15 @@ shape = SubResource("QuestZone")
 [node name="InteractionPrompt" type="Label" parent="GilangReveal" unique_id=57809272]
 visible = false
 z_index = 12
-offset_left = -12.0
+offset_left = -105.0
 offset_top = -23.0
-offset_right = 12.0
+offset_right = 105.0
 offset_bottom = -1.0
 theme_override_colors/font_color = Color(0.99, 0.88, 0.65, 1)
 theme_override_colors/font_outline_color = Color(0.17, 0.13, 0.11, 1)
 theme_override_constants/outline_size = 4
 theme_override_font_sizes/font_size = 12
-text = "[E]"
+text = "NAV_PROMPT_STORE"
 horizontal_alignment = 1
 
 [node name="ArenaEntrance" type="Area2D" parent="." unique_id=468790471]
@@ -1855,7 +1855,7 @@ theme_override_colors/font_color = Color(0.99, 0.88, 0.65, 1)
 theme_override_colors/font_outline_color = Color(0.17, 0.13, 0.11, 1)
 theme_override_constants/outline_size = 4
 theme_override_font_sizes/font_size = 12
-text = "[E] Masuk Arena"
+text = "NAV_PROMPT_ARENA"
 horizontal_alignment = 1
 
 [node name="TakeJade" type="Area2D" parent="." unique_id=1490263749]
@@ -1873,15 +1873,15 @@ shape = SubResource("QuestZone")
 [node name="InteractionPrompt" type="Label" parent="TakeJade" unique_id=89766221]
 visible = false
 z_index = 12
-offset_left = -12.0
+offset_left = -105.0
 offset_top = -23.0
-offset_right = 12.0
+offset_right = 105.0
 offset_bottom = -1.0
 theme_override_colors/font_color = Color(0.99, 0.88, 0.65, 1)
 theme_override_colors/font_outline_color = Color(0.17, 0.13, 0.11, 1)
 theme_override_constants/outline_size = 4
 theme_override_font_sizes/font_size = 12
-text = "[E]"
+text = "NAV_PROMPT_JADE"
 horizontal_alignment = 1
 
 [node name="ReturnToLevant" type="Area2D" parent="." unique_id=482991662]
@@ -1907,7 +1907,7 @@ theme_override_colors/font_color = Color(0.99, 0.88, 0.65, 1)
 theme_override_colors/font_outline_color = Color(0.17, 0.13, 0.11, 1)
 theme_override_constants/outline_size = 4
 theme_override_font_sizes/font_size = 12
-text = "[E] Kembali ke Levant"
+text = "NAV_PROMPT_RETURN"
 horizontal_alignment = 1
 
 [node name="PolishingTable" type="Area2D" parent="." unique_id=1921547408]
@@ -1929,7 +1929,7 @@ theme_override_colors/font_color = Color(0.99, 0.88, 0.65, 1)
 theme_override_colors/font_outline_color = Color(0.17, 0.13, 0.11, 1)
 theme_override_constants/outline_size = 4
 theme_override_font_sizes/font_size = 14
-text = "[E] Poles Giok"
+text = "NAV_PROMPT_POLISH"
 horizontal_alignment = 1
 
 [node name="PolishingOverlay" type="CanvasLayer" parent="." unique_id=1348331145]
@@ -1948,7 +1948,7 @@ theme_override_colors/font_color = Color(0.99, 0.88, 0.65, 1)
 theme_override_colors/font_outline_color = Color(0.17, 0.13, 0.11, 1)
 theme_override_constants/outline_size = 4
 theme_override_font_sizes/font_size = 12
-text = "Levant City"
+text = "NAV_SIGN_LEVANT"
 horizontal_alignment = 1
 
 [node name="SpiceStall" type="Sprite2D" parent="." unique_id=406399618]

@@ -113,6 +113,8 @@ text/absolute_autopauses=false
 text/autocolor_names=false
 animations/join_default="Fade In Up"
 extensions_folder="res://addons/dialogic_additions"
+translation/enabled=true
+translation/id_counter=479
 
 [display]
 

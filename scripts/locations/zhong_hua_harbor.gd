@@ -79,7 +79,7 @@ func rest_at_inn() -> void:
 	if is_instance_valid(layout):
 		layout.hide()
 
-	await main.call(&"fade_to_black", "The next morning")
+	await main.call(&"fade_to_black", tr("STORY_NEXT_MORNING"))
 	await get_tree().create_timer(overnight_pause).timeout
 	Dialogic.VAR.set_variable(RESTED_AT_INN, true)
 	_apply_morning_lighting()

@@ -39,7 +39,7 @@ func _update_encounter() -> void:
 		$ArenaEntrance.destination_path = scene_file_path
 		$ArenaEntrance.destination_spawn = &"ArenaRetreat"
 		$ArenaEntrance.required_story_flag = JADE_COLLECTED
-		$ArenaEntrance/InteractionPrompt.text = "[E] Turun ke lorong bawah"
+		$ArenaEntrance/InteractionPrompt.text = "NAV_PROMPT_DESCEND"
 		gate_shape.set_deferred("shape", $ReturnToLevant/CollisionShape2D.shape)
 		gate_shape.set_deferred("position", Vector2(0, -101))
 		$ArenaEntrance/InteractionPrompt.position.y = -133.0
@@ -47,7 +47,7 @@ func _update_encounter() -> void:
 		$ArenaEntrance.destination_path = "" if defeated else "res://scenes/locations/chasm_mitro_arena.tscn"
 		$ArenaEntrance.destination_spawn = &"Default"
 		$ArenaEntrance.required_story_flag = REVEALED
-		$ArenaEntrance/InteractionPrompt.text = "[E] Masuk Arena"
+		$ArenaEntrance/InteractionPrompt.text = "NAV_PROMPT_ARENA"
 		gate_shape.set_deferred("shape", entrance_shape)
 		gate_shape.set_deferred("position", entrance_offset)
 		$ArenaEntrance/InteractionPrompt.position.y = -23.0
